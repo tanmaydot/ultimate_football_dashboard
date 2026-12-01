@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season_start": "2026-08-21",
-  "updated_at": "2026-11-30T03:36:50+00:00",
+  "updated_at": "2026-12-01T11:01:29+00:00",
   "results": {
     "560542": {
       "date": "2026-08-21",
@@ -101901,7 +101901,7 @@
   },
   "io_stats": {
     "57": {
-      "fetched_at": "2026-11-30T03:36:37+00:00",
+      "fetched_at": "2026-12-01T11:01:16+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -102160,11 +102160,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "58": {
-      "fetched_at": "2026-11-30T03:36:38+00:00",
+      "fetched_at": "2026-12-01T11:01:17+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -102423,11 +102423,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "61": {
-      "fetched_at": "2026-11-30T03:36:39+00:00",
+      "fetched_at": "2026-12-01T11:01:17+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -102686,11 +102686,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 33
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "62": {
-      "fetched_at": "2026-11-30T03:36:40+00:00",
+      "fetched_at": "2026-12-01T11:01:18+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -102949,11 +102949,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 0
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "63": {
-      "fetched_at": "2026-11-30T03:36:40+00:00",
+      "fetched_at": "2026-12-01T11:01:19+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -103080,12 +103080,12 @@
           "recorded_matches": 12,
           "shots_total": 153,
           "shots_per_match": 12.75,
-          "shots_on_target_total": 54,
-          "shots_on_target_per_match": 4.5,
+          "shots_on_target_total": 53,
+          "shots_on_target_per_match": 4.42,
           "shot_conversion_rate": 8
         },
         "xg": {
-          "xg_for": 18.15,
+          "xg_for": 18.08,
           "xg_against": 17.92,
           "xg_for_per_match": 1.51,
           "xg_against_per_match": 1.49
@@ -103212,11 +103212,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "64": {
-      "fetched_at": "2026-11-30T03:36:41+00:00",
+      "fetched_at": "2026-12-01T11:01:19+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -103475,11 +103475,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "65": {
-      "fetched_at": "2026-11-30T03:36:42+00:00",
+      "fetched_at": "2026-12-01T11:01:20+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -103738,11 +103738,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "66": {
-      "fetched_at": "2026-11-30T03:36:42+00:00",
+      "fetched_at": "2026-12-01T11:01:21+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -104001,11 +104001,11 @@
           "won_per_match": 0.17,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "67": {
-      "fetched_at": "2026-11-30T03:36:43+00:00",
+      "fetched_at": "2026-12-01T11:01:21+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -104138,9 +104138,9 @@
         },
         "xg": {
           "xg_for": 15.36,
-          "xg_against": 21.75,
+          "xg_against": 21.81,
           "xg_for_per_match": 1.28,
-          "xg_against_per_match": 1.81
+          "xg_against_per_match": 1.82
         },
         "possession": {
           "average": 48,
@@ -104264,11 +104264,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "71": {
-      "fetched_at": "2026-11-30T03:36:44+00:00",
+      "fetched_at": "2026-12-01T11:01:22+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -104527,11 +104527,11 @@
           "won_per_match": 0.25,
           "match_with_penalty_percentage": 33
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "73": {
-      "fetched_at": "2026-11-30T03:36:45+00:00",
+      "fetched_at": "2026-12-01T11:01:23+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -104790,11 +104790,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 0
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "322": {
-      "fetched_at": "2026-11-30T03:36:45+00:00",
+      "fetched_at": "2026-12-01T11:01:23+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -105053,11 +105053,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "341": {
-      "fetched_at": "2026-11-30T03:36:46+00:00",
+      "fetched_at": "2026-12-01T11:01:24+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -105316,11 +105316,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "349": {
-      "fetched_at": "2026-11-30T03:36:47+00:00",
+      "fetched_at": "2026-12-01T11:01:25+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -105579,11 +105579,11 @@
           "won_per_match": 0.17,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "351": {
-      "fetched_at": "2026-11-30T03:36:47+00:00",
+      "fetched_at": "2026-12-01T11:01:25+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -105842,11 +105842,11 @@
           "won_per_match": 0.17,
           "match_with_penalty_percentage": 17
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "354": {
-      "fetched_at": "2026-11-30T03:36:48+00:00",
+      "fetched_at": "2026-12-01T11:01:26+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -106105,11 +106105,11 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 8
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "397": {
-      "fetched_at": "2026-11-30T03:36:48+00:00",
+      "fetched_at": "2026-12-01T11:01:27+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -106234,14 +106234,14 @@
         },
         "shots": {
           "recorded_matches": 12,
-          "shots_total": 209,
-          "shots_per_match": 17.42,
+          "shots_total": 210,
+          "shots_per_match": 17.5,
           "shots_on_target_total": 68,
           "shots_on_target_per_match": 5.67,
           "shot_conversion_rate": 12
         },
         "xg": {
-          "xg_for": 22.76,
+          "xg_for": 22.82,
           "xg_against": 14.32,
           "xg_for_per_match": 1.9,
           "xg_against_per_match": 1.19
@@ -106368,11 +106368,11 @@
           "won_per_match": 0.17,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "402": {
-      "fetched_at": "2026-11-30T03:36:49+00:00",
+      "fetched_at": "2026-12-01T11:01:27+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -106631,11 +106631,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "1044": {
-      "fetched_at": "2026-11-30T03:36:50+00:00",
+      "fetched_at": "2026-12-01T11:01:28+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -106768,9 +106768,9 @@
         },
         "xg": {
           "xg_for": 19.04,
-          "xg_against": 14.71,
+          "xg_against": 14.64,
           "xg_for_per_match": 1.59,
-          "xg_against_per_match": 1.23
+          "xg_against_per_match": 1.22
         },
         "possession": {
           "average": 48,
@@ -106894,11 +106894,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 17
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     },
     "1076": {
-      "fetched_at": "2026-11-30T03:36:50+00:00",
+      "fetched_at": "2026-12-01T11:01:29+00:00",
       "played": 12,
       "data": {
         "team": {
@@ -107157,7 +107157,7 @@
           "won_per_match": 0.08,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-11-30 03:00:23"
+        "last_updated": "2026-12-01 11:00:22"
       }
     }
   },
@@ -194096,7 +194096,7 @@
   "meta": {
     "pitchapi_league_id": "l_4WFCIZ",
     "io_directory": {
-      "fetched_at": "2026-11-24T06:12:52+00:00",
+      "fetched_at": "2026-12-01T11:01:15+00:00",
       "league_id": 15,
       "season_id": 103535,
       "teams": [
@@ -194118,39 +194118,13 @@
           "standing": {
             "table_position": 1,
             "performance_rank": 1,
-            "risk": 45
+            "risk": 50
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1886"
-        },
-        {
-          "team_id": 180,
-          "team_name": "Brighton Hove Albion FC",
-          "team_name_clean": "Brighton &amp; Hove Albion",
-          "team_name_english": "Brighton Hove Albion FC",
-          "short_name": "brighton-hove-albion-fc",
-          "full_name": "Brighton & Hove Albion FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/brighton-hove-albion-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 2,
-            "performance_rank": 2,
-            "risk": 82
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1901"
         },
         {
           "team_id": 87,
@@ -194168,15 +194142,41 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 3,
-            "performance_rank": 3,
-            "risk": 91
+            "table_position": 2,
+            "performance_rank": 2,
+            "risk": 92
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1880"
+        },
+        {
+          "team_id": 180,
+          "team_name": "Brighton Hove Albion FC",
+          "team_name_clean": "Brighton &amp; Hove Albion",
+          "team_name_english": "Brighton Hove Albion FC",
+          "short_name": "brighton-hove-albion-fc",
+          "full_name": "Brighton & Hove Albion FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/brighton-hove-albion-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 3,
+            "performance_rank": 3,
+            "risk": 75
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1901"
         },
         {
           "team_id": 135,
@@ -194196,7 +194196,7 @@
           "standing": {
             "table_position": 4,
             "performance_rank": 4,
-            "risk": 73
+            "risk": 75
           },
           "stadium": {
             "name": null,
@@ -194222,13 +194222,39 @@
           "standing": {
             "table_position": 5,
             "performance_rank": 5,
-            "risk": 73
+            "risk": 75
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1899"
+        },
+        {
+          "team_id": 189,
+          "team_name": "Brentford FC",
+          "team_name_clean": "Brentford",
+          "team_name_english": "Brentford FC",
+          "short_name": "brentford-fc",
+          "full_name": "Brentford FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/brentford-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 6,
+            "performance_rank": 6,
+            "risk": 58
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1889"
         },
         {
           "team_id": 193,
@@ -194246,15 +194272,67 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 6,
-            "performance_rank": 6,
-            "risk": 73
+            "table_position": 7,
+            "performance_rank": 7,
+            "risk": 75
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1919"
+        },
+        {
+          "team_id": 86,
+          "team_name": "Tottenham Hotspur FC",
+          "team_name_clean": "Tottenham Hotspur",
+          "team_name_english": "Tottenham Hotspur FC",
+          "short_name": "tottenham-hotspur-fc",
+          "full_name": "Tottenham Hotspur FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/tottenham-hotspur-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 8,
+            "performance_rank": 8,
+            "risk": 25
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1882"
+        },
+        {
+          "team_id": 134,
+          "team_name": "Hull City AFC",
+          "team_name_clean": "Hull City",
+          "team_name_english": "Hull City AFC",
+          "short_name": "hull-city-afc",
+          "full_name": "Hull City AFC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/hull-city-afc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 9,
+            "performance_rank": 9,
+            "risk": 67
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1904"
         },
         {
           "team_id": 128,
@@ -194272,9 +194350,9 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 7,
-            "performance_rank": 7,
-            "risk": 40
+            "table_position": 10,
+            "performance_rank": 10,
+            "risk": 50
           },
           "stadium": {
             "name": null,
@@ -194298,119 +194376,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 8,
-            "performance_rank": 8,
-            "risk": 127
+            "table_position": 11,
+            "performance_rank": 11,
+            "risk": 125
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1905"
-        },
-        {
-          "team_id": 86,
-          "team_name": "Tottenham Hotspur FC",
-          "team_name_clean": "Tottenham Hotspur",
-          "team_name_english": "Tottenham Hotspur FC",
-          "short_name": "tottenham-hotspur-fc",
-          "full_name": "Tottenham Hotspur FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/tottenham-hotspur-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 9,
-            "performance_rank": 9,
-            "risk": 27
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1882"
-        },
-        {
-          "team_id": 189,
-          "team_name": "Brentford FC",
-          "team_name_clean": "Brentford",
-          "team_name_english": "Brentford FC",
-          "short_name": "brentford-fc",
-          "full_name": "Brentford FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/brentford-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 10,
-            "performance_rank": 10,
-            "risk": 50
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1889"
-        },
-        {
-          "team_id": 134,
-          "team_name": "Hull City AFC",
-          "team_name_clean": "Hull City",
-          "team_name_english": "Hull City AFC",
-          "short_name": "hull-city-afc",
-          "full_name": "Hull City AFC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/hull-city-afc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 11,
-            "performance_rank": 11,
-            "risk": 55
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1904"
-        },
-        {
-          "team_id": 142,
-          "team_name": "Aston Villa FC",
-          "team_name_clean": "Aston Villa",
-          "team_name_english": "Aston Villa FC",
-          "short_name": "aston-villa-fc",
-          "full_name": "Aston Villa FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/aston-villa-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 12,
-            "performance_rank": 12,
-            "risk": 73
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1874"
         },
         {
           "team_id": 141,
@@ -194428,15 +194402,93 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 13,
-            "performance_rank": 13,
-            "risk": 82
+            "table_position": 12,
+            "performance_rank": 12,
+            "risk": 75
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1892"
+        },
+        {
+          "team_id": 142,
+          "team_name": "Aston Villa FC",
+          "team_name_clean": "Aston Villa",
+          "team_name_english": "Aston Villa FC",
+          "short_name": "aston-villa-fc",
+          "full_name": "Aston Villa FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/aston-villa-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 13,
+            "performance_rank": 13,
+            "risk": 83
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1874"
+        },
+        {
+          "team_id": 182,
+          "team_name": "Nottingham Forest FC",
+          "team_name_clean": "Nottingham Forest",
+          "team_name_english": "Nottingham Forest FC",
+          "short_name": "nottingham-forest-fc",
+          "full_name": "Nottingham Forest FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/nottingham-forest-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 14,
+            "performance_rank": 14,
+            "risk": 58
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1865"
+        },
+        {
+          "team_id": 191,
+          "team_name": "Ipswich Town FC",
+          "team_name_clean": "Ipswich Town",
+          "team_name_english": "Ipswich Town FC",
+          "short_name": "ipswich-town-fc",
+          "full_name": "Ipswich Town FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/ipswich-town-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 15,
+            "performance_rank": 15,
+            "risk": 117
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1878"
         },
         {
           "team_id": 209,
@@ -194454,9 +194506,9 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 14,
-            "performance_rank": 14,
-            "risk": 64
+            "table_position": 16,
+            "performance_rank": 16,
+            "risk": 67
           },
           "stadium": {
             "name": null,
@@ -194480,67 +194532,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 15,
-            "performance_rank": 15,
-            "risk": 55
+            "table_position": 17,
+            "performance_rank": 17,
+            "risk": 58
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1879"
-        },
-        {
-          "team_id": 191,
-          "team_name": "Ipswich Town FC",
-          "team_name_clean": "Ipswich Town",
-          "team_name_english": "Ipswich Town FC",
-          "short_name": "ipswich-town-fc",
-          "full_name": "Ipswich Town FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/ipswich-town-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 16,
-            "performance_rank": 16,
-            "risk": 109
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1878"
-        },
-        {
-          "team_id": 182,
-          "team_name": "Nottingham Forest FC",
-          "team_name_clean": "Nottingham Forest",
-          "team_name_english": "Nottingham Forest FC",
-          "short_name": "nottingham-forest-fc",
-          "full_name": "Nottingham Forest FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/nottingham-forest-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 17,
-            "performance_rank": 17,
-            "risk": 55
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1865"
         },
         {
           "team_id": 140,
@@ -194560,7 +194560,7 @@
           "standing": {
             "table_position": 18,
             "performance_rank": 18,
-            "risk": 18
+            "risk": 17
           },
           "stadium": {
             "name": null,
@@ -194586,7 +194586,7 @@
           "standing": {
             "table_position": 19,
             "performance_rank": 19,
-            "risk": 82
+            "risk": 83
           },
           "stadium": {
             "name": null,
@@ -194612,7 +194612,7 @@
           "standing": {
             "table_position": 20,
             "performance_rank": 20,
-            "risk": 82
+            "risk": 92
           },
           "stadium": {
             "name": null,

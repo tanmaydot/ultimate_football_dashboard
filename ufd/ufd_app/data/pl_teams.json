@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-30T03:36:50+00:00",
+    "generated_at": "2026-12-01T11:01:29+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -9,7 +9,7 @@
     "season": {
       "start": "2026-08-21",
       "end": "2027-05-30",
-      "current_matchday": 12
+      "current_matchday": 13
     },
     "report": {
       "stages": [
@@ -31,12 +31,12 @@
         {
           "name": "finished matches (clean sheets)",
           "ok": true,
-          "detail": "120 matches, 6 new since the last build"
+          "detail": "120 matches, 0 new since the last build"
         },
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "120 finished: 6 new, 4 read again (6 new, 4 recent), 110 unchanged and not requested"
+          "detail": "120 finished: 0 new, 9 read again (9 recent), 111 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -51,7 +51,7 @@
         {
           "name": "footballdata.io team matching",
           "ok": true,
-          "detail": "20/20 matched (club list from the last week)"
+          "detail": "20/20 matched"
         },
         {
           "name": "footballdata.io team stats",
@@ -71,7 +71,7 @@
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "6 new result(s); PitchAPI 6 new / 4 re-read / 110 untouched; footballdata.io 20 club(s) refreshed"
+          "detail": "0 new result(s); PitchAPI 0 new / 9 re-read / 111 untouched; footballdata.io 20 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -98,12 +98,12 @@
         "cards_not_reconciled": 24
       },
       "updates": {
-        "new_results": 6,
+        "new_results": 0,
         "pitchapi_matches": {
           "finished": 120,
-          "new": 6,
-          "refreshed": 4,
-          "unchanged": 110
+          "new": 0,
+          "refreshed": 9,
+          "unchanged": 111
         },
         "footballdata_io": {
           "fetched": 20,
@@ -2184,7 +2184,7 @@
             "standing": {
               "table_position": 1,
               "performance_rank": 1,
-              "risk": 45
+              "risk": 50
             },
             "stadium": {
               "name": null,
@@ -2449,7 +2449,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -4335,9 +4335,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 12,
-              "performance_rank": 12,
-              "risk": 73
+              "table_position": 13,
+              "performance_rank": 13,
+              "risk": 83
             },
             "stadium": {
               "name": null,
@@ -4602,7 +4602,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -6519,9 +6519,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 8,
-              "performance_rank": 8,
-              "risk": 127
+              "table_position": 11,
+              "performance_rank": 11,
+              "risk": 125
             },
             "stadium": {
               "name": null,
@@ -6786,7 +6786,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 33
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -8325,9 +8325,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 7,
-              "performance_rank": 7,
-              "risk": 40
+              "table_position": 10,
+              "performance_rank": 10,
+              "risk": 50
             },
             "stadium": {
               "name": null,
@@ -8592,7 +8592,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -10080,9 +10080,9 @@
         "possession": 55.8,
         "possession_matches": 12,
         "possession_source": "pitchapi",
-        "xg_for": 18.15,
+        "xg_for": 18.08,
         "shots_per_match": 12.75,
-        "shots_on_target_per_match": 4.5,
+        "shots_on_target_per_match": 4.42,
         "corners_per_match": 5.67,
         "fouls_per_match": 10.83,
         "cards_per_match": 2.17
@@ -10427,9 +10427,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 15,
-              "performance_rank": 15,
-              "risk": 55
+              "table_position": 17,
+              "performance_rank": 17,
+              "risk": 58
             },
             "stadium": {
               "name": null,
@@ -10562,12 +10562,12 @@
               "recorded_matches": 12,
               "shots_total": 153,
               "shots_per_match": 12.75,
-              "shots_on_target_total": 54,
-              "shots_on_target_per_match": 4.5,
+              "shots_on_target_total": 53,
+              "shots_on_target_per_match": 4.42,
               "shot_conversion_rate": 8
             },
             "xg": {
-              "xg_for": 18.15,
+              "xg_for": 18.08,
               "xg_against": 17.92,
               "xg_for_per_match": 1.51,
               "xg_against_per_match": 1.49
@@ -10694,7 +10694,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -12694,7 +12694,7 @@
             "standing": {
               "table_position": 4,
               "performance_rank": 4,
-              "risk": 73
+              "risk": 75
             },
             "stadium": {
               "name": null,
@@ -12959,7 +12959,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -14626,9 +14626,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 3,
-              "performance_rank": 3,
-              "risk": 91
+              "table_position": 2,
+              "performance_rank": 2,
+              "risk": 92
             },
             "stadium": {
               "name": null,
@@ -14893,7 +14893,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -16916,7 +16916,7 @@
             "standing": {
               "table_position": 19,
               "performance_rank": 19,
-              "risk": 82
+              "risk": 83
             },
             "stadium": {
               "name": null,
@@ -17181,7 +17181,7 @@
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -18900,9 +18900,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 13,
-              "performance_rank": 13,
-              "risk": 82
+              "table_position": 12,
+              "performance_rank": 12,
+              "risk": 75
             },
             "stadium": {
               "name": null,
@@ -19041,9 +19041,9 @@
             },
             "xg": {
               "xg_for": 15.36,
-              "xg_against": 21.75,
+              "xg_against": 21.81,
               "xg_for_per_match": 1.28,
-              "xg_against_per_match": 1.81
+              "xg_against_per_match": 1.82
             },
             "possession": {
               "average": 48,
@@ -19167,7 +19167,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -21115,7 +21115,7 @@
             "standing": {
               "table_position": 18,
               "performance_rank": 18,
-              "risk": 18
+              "risk": 17
             },
             "stadium": {
               "name": null,
@@ -21380,7 +21380,7 @@
               "won_per_match": 0.25,
               "match_with_penalty_percentage": 33
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -23357,9 +23357,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 9,
-              "performance_rank": 9,
-              "risk": 27
+              "table_position": 8,
+              "performance_rank": 8,
+              "risk": 25
             },
             "stadium": {
               "name": null,
@@ -23624,7 +23624,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -25798,9 +25798,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 11,
-              "performance_rank": 11,
-              "risk": 55
+              "table_position": 9,
+              "performance_rank": 9,
+              "risk": 67
             },
             "stadium": {
               "name": null,
@@ -26065,7 +26065,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -27740,9 +27740,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 6,
-              "performance_rank": 6,
-              "risk": 73
+              "table_position": 7,
+              "performance_rank": 7,
+              "risk": 75
             },
             "stadium": {
               "name": null,
@@ -28007,7 +28007,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -29903,9 +29903,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 16,
-              "performance_rank": 16,
-              "risk": 109
+              "table_position": 15,
+              "performance_rank": 15,
+              "risk": 117
             },
             "stadium": {
               "name": null,
@@ -30170,7 +30170,7 @@
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -31750,9 +31750,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 17,
-              "performance_rank": 17,
-              "risk": 55
+              "table_position": 14,
+              "performance_rank": 14,
+              "risk": 58
             },
             "stadium": {
               "name": null,
@@ -32017,7 +32017,7 @@
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 17
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -34043,7 +34043,7 @@
             "standing": {
               "table_position": 20,
               "performance_rank": 20,
-              "risk": 82
+              "risk": 92
             },
             "stadium": {
               "name": null,
@@ -34308,7 +34308,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -35954,8 +35954,8 @@
         "possession": 60.9,
         "possession_matches": 12,
         "possession_source": "pitchapi",
-        "xg_for": 22.76,
-        "shots_per_match": 17.42,
+        "xg_for": 22.82,
+        "shots_per_match": 17.5,
         "shots_on_target_per_match": 5.67,
         "corners_per_match": 4.83,
         "fouls_per_match": 12.92,
@@ -36312,9 +36312,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 2,
-              "performance_rank": 2,
-              "risk": 82
+              "table_position": 3,
+              "performance_rank": 3,
+              "risk": 75
             },
             "stadium": {
               "name": null,
@@ -36445,14 +36445,14 @@
             },
             "shots": {
               "recorded_matches": 12,
-              "shots_total": 209,
-              "shots_per_match": 17.42,
+              "shots_total": 210,
+              "shots_per_match": 17.5,
               "shots_on_target_total": 68,
               "shots_on_target_per_match": 5.67,
               "shot_conversion_rate": 12
             },
             "xg": {
-              "xg_for": 22.76,
+              "xg_for": 22.82,
               "xg_against": 14.32,
               "xg_for_per_match": 1.9,
               "xg_against_per_match": 1.19
@@ -36579,7 +36579,7 @@
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -38512,9 +38512,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 10,
-              "performance_rank": 10,
-              "risk": 50
+              "table_position": 6,
+              "performance_rank": 6,
+              "risk": 58
             },
             "stadium": {
               "name": null,
@@ -38779,7 +38779,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -40666,7 +40666,7 @@
             "standing": {
               "table_position": 5,
               "performance_rank": 5,
-              "risk": 73
+              "risk": 75
             },
             "stadium": {
               "name": null,
@@ -40805,9 +40805,9 @@
             },
             "xg": {
               "xg_for": 19.04,
-              "xg_against": 14.71,
+              "xg_against": 14.64,
               "xg_for_per_match": 1.59,
-              "xg_against_per_match": 1.23
+              "xg_against_per_match": 1.22
             },
             "possession": {
               "average": 48,
@@ -40931,7 +40931,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 17
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
@@ -42922,9 +42922,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 14,
-              "performance_rank": 14,
-              "risk": 64
+              "table_position": 16,
+              "performance_rank": 16,
+              "risk": 67
             },
             "stadium": {
               "name": null,
@@ -43189,7 +43189,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-11-30 03:00:23"
+            "last_updated": "2026-12-01 11:00:22"
           }
         }
       }
