@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-01T11:01:29+00:00",
+    "generated_at": "2026-12-02T17:41:27+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -31,12 +31,12 @@
         {
           "name": "finished matches (clean sheets)",
           "ok": true,
-          "detail": "120 matches, 0 new since the last build"
+          "detail": "121 matches, 1 new since the last build"
         },
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "120 finished: 0 new, 9 read again (9 recent), 111 unchanged and not requested"
+          "detail": "121 finished: 1 new, 6 read again (1 new, 6 recent), 114 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -46,12 +46,12 @@
         {
           "name": "pitchapi cards",
           "ok": false,
-          "detail": "in 24 of 120 matches the cards don't add up to the team statistics (counts can be off by one or two)"
+          "detail": "in 24 of 121 matches the cards don't add up to the team statistics (counts can be off by one or two)"
         },
         {
           "name": "footballdata.io team matching",
           "ok": true,
-          "detail": "20/20 matched"
+          "detail": "20/20 matched (club list from the last week)"
         },
         {
           "name": "footballdata.io team stats",
@@ -66,12 +66,12 @@
         {
           "name": "history",
           "ok": true,
-          "detail": "results stored 120, last match date 2026-11-29, pitch matches stored 120, team snapshots 303, player snapshots 2979"
+          "detail": "results stored 121, last match date 2026-12-01, pitch matches stored 121, team snapshots 306, player snapshots 3009"
         },
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "0 new result(s); PitchAPI 0 new / 9 re-read / 111 untouched; footballdata.io 20 club(s) refreshed"
+          "detail": "1 new result(s); PitchAPI 1 new / 6 re-read / 114 untouched; footballdata.io 20 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -94,16 +94,16 @@
         "AFC Bournemouth: Junior Kroupi"
       ],
       "pitchapi": {
-        "matches": 120,
+        "matches": 121,
         "cards_not_reconciled": 24
       },
       "updates": {
-        "new_results": 0,
+        "new_results": 1,
         "pitchapi_matches": {
-          "finished": 120,
-          "new": 0,
-          "refreshed": 9,
-          "unchanged": 111
+          "finished": 121,
+          "new": 1,
+          "refreshed": 6,
+          "unchanged": 114
         },
         "footballdata_io": {
           "fetched": 20,
@@ -112,11 +112,11 @@
       }
     },
     "history": {
-      "results_stored": 120,
-      "last_match_date": "2026-11-29",
-      "pitch_matches_stored": 120,
-      "team_snapshots": 303,
-      "player_snapshots": 2979
+      "results_stored": 121,
+      "last_match_date": "2026-12-01",
+      "pitch_matches_stored": 121,
+      "team_snapshots": 306,
+      "player_snapshots": 3009
     }
   },
   "standings": [
@@ -343,6 +343,23 @@
     },
     {
       "position": 14,
+      "team_id": 1076,
+      "name": "Coventry City FC",
+      "short_name": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "played": 13,
+      "won": 5,
+      "draw": 0,
+      "lost": 8,
+      "goals_for": 15,
+      "goals_against": 24,
+      "goal_difference": -9,
+      "points": 15,
+      "form": null
+    },
+    {
+      "position": 15,
       "team_id": 351,
       "name": "Nottingham Forest FC",
       "short_name": "Nottingham",
@@ -359,36 +376,19 @@
       "form": null
     },
     {
-      "position": 15,
+      "position": 16,
       "team_id": 349,
       "name": "Ipswich Town FC",
       "short_name": "Ipswich Town",
       "tla": "IPS",
       "crest": "https://crests.football-data.org/349.png",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "draw": 3,
-      "lost": 6,
+      "lost": 7,
       "goals_for": 17,
-      "goals_against": 24,
-      "goal_difference": -7,
-      "points": 12,
-      "form": null
-    },
-    {
-      "position": 16,
-      "team_id": 1076,
-      "name": "Coventry City FC",
-      "short_name": "Coventry City",
-      "tla": "COV",
-      "crest": "https://crests.football-data.org/1076.png",
-      "played": 12,
-      "won": 4,
-      "draw": 0,
-      "lost": 8,
-      "goals_for": 13,
-      "goals_against": 24,
-      "goal_difference": -11,
+      "goals_against": 26,
+      "goal_difference": -9,
       "points": 12,
       "form": null
     },
@@ -2444,12 +2444,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -4597,12 +4597,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 1,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -6781,12 +6781,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 3,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 33
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -8592,7 +8592,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -10689,12 +10689,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -12954,12 +12954,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 2,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -14893,7 +14893,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -17176,12 +17176,12 @@
             "penalties": {
               "won": 2,
               "scored": 2,
-              "missed": 2,
+              "missed": 0,
               "conceded": 2,
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -19162,12 +19162,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 2,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -21375,12 +21375,12 @@
             "penalties": {
               "won": 3,
               "scored": 3,
-              "missed": 3,
+              "missed": 0,
               "conceded": 1,
               "won_per_match": 0.25,
               "match_with_penalty_percentage": 33
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -23624,7 +23624,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -26060,12 +26060,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -28002,12 +28002,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -28107,29 +28107,29 @@
               "pitchapi_id": "p_0ST1Dy",
               "matched": true,
               "shirt_number": 28,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.77,
+              "rating": 6.85,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/282583431f9f534ae831bf33e2f846745ead85b8732273b3153e014090acf57f.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 720,
+                "minutes": 810,
                 "shots": 0,
-                "goals_conceded": 14,
-                "saves": 29,
-                "inside_box_saves": 19,
+                "goals_conceded": 16,
+                "saves": 35,
+                "inside_box_saves": 23,
                 "fouls": 0,
                 "tackles": 0,
                 "blocks": 0,
                 "crosses": 0,
                 "interceptions": 0,
-                "clearances": 9,
+                "clearances": 11,
                 "dispossessed": 0,
                 "duels": 5,
                 "duels_won": 4,
@@ -28139,12 +28139,12 @@
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 289,
+                "passes": 327,
                 "key_passes": 1,
                 "woodwork": 0,
                 "xg": 0.0,
                 "xa": 0.05,
-                "pass_accuracy": 56.4
+                "pass_accuracy": 56.0
               }
             }
           },
@@ -28318,7 +28318,7 @@
               "pitchapi_id": "p_22Ahvs",
               "matched": true,
               "shirt_number": 6,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
@@ -28330,32 +28330,32 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 1080,
+                "minutes": 1170,
                 "shots": 3,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 13,
-                "tackles": 10,
-                "blocks": 13,
+                "tackles": 11,
+                "blocks": 15,
                 "crosses": 1,
                 "interceptions": 22,
-                "clearances": 56,
+                "clearances": 66,
                 "dispossessed": 1,
-                "duels": 55,
-                "duels_won": 27,
+                "duels": 62,
+                "duels_won": 33,
                 "dribble_attempts": 2,
                 "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 619,
+                "passes": 658,
                 "key_passes": 2,
                 "woodwork": 0,
                 "xg": 0.14,
                 "xa": 0.18,
-                "pass_accuracy": 91.8
+                "pass_accuracy": 91.5
               }
             }
           },
@@ -28371,44 +28371,44 @@
               "pitchapi_id": "p_1umqro",
               "matched": true,
               "shirt_number": 26,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.68,
+              "rating": 6.71,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/13dd06dac308a7c0a6a8afd02f5402371dcb55a89318df875194bb9e96d4be9c.webp",
               "full_name": null,
               "captain": true,
               "extra": {
-                "minutes": 1080,
-                "shots": 2,
+                "minutes": 1170,
+                "shots": 4,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 9,
-                "tackles": 20,
+                "tackles": 22,
                 "blocks": 13,
                 "crosses": 9,
-                "interceptions": 14,
-                "clearances": 66,
+                "interceptions": 15,
+                "clearances": 74,
                 "dispossessed": 3,
-                "duels": 123,
-                "duels_won": 73,
+                "duels": 133,
+                "duels_won": 82,
                 "dribble_attempts": 4,
                 "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 585,
+                "passes": 645,
                 "key_passes": 7,
                 "woodwork": 0,
-                "xg": 0.3,
+                "xg": 0.4,
                 "xa": 0.35,
-                "pass_accuracy": 79.7
+                "pass_accuracy": 79.8
               }
             }
           },
@@ -28476,44 +28476,44 @@
               "pitchapi_id": "p_2fTcTY",
               "matched": true,
               "shirt_number": 3,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 3,
               "assists": 1,
               "own_goals": 1,
               "yellow_cards": 2,
               "red_cards": 0,
-              "rating": 6.77,
+              "rating": 6.71,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/3b4fd23fa28da5296a09241498020eb3b4fd1eeb1d12df0681d4af0f1286f9b6.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 1073,
+                "minutes": 1163,
                 "shots": 10,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 7,
-                "tackles": 14,
+                "tackles": 16,
                 "blocks": 8,
-                "crosses": 35,
-                "interceptions": 8,
-                "clearances": 40,
+                "crosses": 40,
+                "interceptions": 9,
+                "clearances": 42,
                 "dispossessed": 7,
-                "duels": 66,
-                "duels_won": 34,
+                "duels": 74,
+                "duels_won": 38,
                 "dribble_attempts": 5,
                 "dribbles": 1,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 387,
+                "passes": 407,
                 "key_passes": 11,
                 "woodwork": 1,
                 "xg": 1.86,
-                "xa": 0.75,
-                "pass_accuracy": 81.1
+                "xa": 0.76,
+                "pass_accuracy": 80.3
               }
             }
           },
@@ -28582,44 +28582,44 @@
               "pitchapi_id": "p_4BbL2U",
               "matched": true,
               "shirt_number": 42,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 1,
               "assists": 2,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.79,
+              "rating": 6.8,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/003d5aa1840fd9204f8dd34466005d90ae2fc5106f1275584c6ae42ec10e5413.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 727,
+                "minutes": 812,
                 "shots": 5,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 6,
-                "tackles": 12,
+                "fouls": 8,
+                "tackles": 18,
                 "blocks": 1,
                 "crosses": 12,
                 "interceptions": 9,
-                "clearances": 24,
-                "dispossessed": 2,
-                "duels": 38,
-                "duels_won": 21,
+                "clearances": 29,
+                "dispossessed": 3,
+                "duels": 50,
+                "duels_won": 29,
                 "dribble_attempts": 3,
                 "dribbles": 3,
                 "pen_won": 1,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 359,
+                "passes": 405,
                 "key_passes": 8,
                 "woodwork": 0,
                 "xg": 0.29,
-                "xa": 0.45,
-                "pass_accuracy": 87.5
+                "xa": 0.46,
+                "pass_accuracy": 87.7
               }
             }
           },
@@ -28687,7 +28687,7 @@
               "pitchapi_id": "p_3hJO23",
               "matched": true,
               "shirt_number": 5,
-              "appearances": 3,
+              "appearances": 4,
               "goals": 0,
               "assists": 1,
               "own_goals": 0,
@@ -28699,32 +28699,32 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 44,
+                "minutes": 48,
                 "shots": 0,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 1,
-                "tackles": 2,
+                "tackles": 3,
                 "blocks": 0,
                 "crosses": 0,
                 "interceptions": 3,
                 "clearances": 0,
                 "dispossessed": 0,
-                "duels": 5,
-                "duels_won": 2,
+                "duels": 7,
+                "duels_won": 3,
                 "dribble_attempts": 0,
                 "dribbles": 0,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 27,
+                "passes": 33,
                 "key_passes": 1,
                 "woodwork": 0,
                 "xg": 0.0,
                 "xa": 0.0,
-                "pass_accuracy": 92.6
+                "pass_accuracy": 93.9
               }
             }
           },
@@ -28740,7 +28740,7 @@
               "pitchapi_id": "p_06V1Fy",
               "matched": true,
               "shirt_number": 25,
-              "appearances": 11,
+              "appearances": 12,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
@@ -28752,32 +28752,32 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 788,
+                "minutes": 873,
                 "shots": 1,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 10,
-                "tackles": 22,
+                "fouls": 11,
+                "tackles": 27,
                 "blocks": 4,
-                "crosses": 3,
-                "interceptions": 18,
+                "crosses": 5,
+                "interceptions": 19,
                 "clearances": 11,
-                "dispossessed": 11,
-                "duels": 79,
-                "duels_won": 41,
+                "dispossessed": 13,
+                "duels": 90,
+                "duels_won": 46,
                 "dribble_attempts": 10,
                 "dribbles": 3,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 625,
-                "key_passes": 7,
+                "passes": 684,
+                "key_passes": 10,
                 "woodwork": 0,
                 "xg": 0.02,
-                "xa": 0.36,
-                "pass_accuracy": 90.7
+                "xa": 0.43,
+                "pass_accuracy": 90.5
               }
             }
           },
@@ -28793,44 +28793,44 @@
               "pitchapi_id": "p_1UnMEE",
               "matched": true,
               "shirt_number": 23,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 0,
               "assists": 1,
               "own_goals": 0,
               "yellow_cards": 3,
               "red_cards": 0,
-              "rating": 7.08,
+              "rating": 7.04,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/b3e4e996456ab446a01ecf782893f57cb278649c4e7aff4ff6658b601293066a.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 673,
+                "minutes": 759,
                 "shots": 1,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 18,
-                "tackles": 17,
-                "blocks": 4,
-                "crosses": 11,
-                "interceptions": 13,
-                "clearances": 12,
-                "dispossessed": 2,
-                "duels": 58,
-                "duels_won": 26,
+                "fouls": 20,
+                "tackles": 21,
+                "blocks": 5,
+                "crosses": 12,
+                "interceptions": 14,
+                "clearances": 13,
+                "dispossessed": 3,
+                "duels": 67,
+                "duels_won": 31,
                 "dribble_attempts": 4,
                 "dribbles": 1,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 380,
-                "key_passes": 10,
+                "passes": 418,
+                "key_passes": 11,
                 "woodwork": 0,
                 "xg": 0.01,
-                "xa": 0.48,
-                "pass_accuracy": 90.3
+                "xa": 0.5,
+                "pass_accuracy": 89.7
               }
             }
           },
@@ -28846,7 +28846,7 @@
               "pitchapi_id": "p_0rblRM",
               "matched": true,
               "shirt_number": 12,
-              "appearances": 9,
+              "appearances": 10,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
@@ -28858,32 +28858,32 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 460,
+                "minutes": 465,
                 "shots": 2,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 7,
-                "tackles": 20,
+                "tackles": 21,
                 "blocks": 1,
                 "crosses": 2,
                 "interceptions": 10,
                 "clearances": 11,
-                "dispossessed": 3,
-                "duels": 59,
-                "duels_won": 29,
+                "dispossessed": 4,
+                "duels": 62,
+                "duels_won": 30,
                 "dribble_attempts": 5,
                 "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 252,
+                "passes": 256,
                 "key_passes": 5,
                 "woodwork": 0,
                 "xg": 0.2,
                 "xa": 0.26,
-                "pass_accuracy": 81.7
+                "pass_accuracy": 82.0
               }
             }
           },
@@ -29004,44 +29004,44 @@
               "pitchapi_id": "p_0Mef4j",
               "matched": true,
               "shirt_number": 10,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 2,
               "assists": 3,
               "own_goals": 0,
               "yellow_cards": 3,
               "red_cards": 0,
-              "rating": 7.17,
+              "rating": 7.13,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/e48b6f04e5abd5bc197a18dc2189b4313f24a467e65fbbc84d35dc9f7156cbf5.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 1009,
-                "shots": 41,
+                "minutes": 1099,
+                "shots": 46,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 7,
-                "tackles": 7,
+                "fouls": 8,
+                "tackles": 8,
                 "blocks": 0,
-                "crosses": 11,
+                "crosses": 17,
                 "interceptions": 4,
                 "clearances": 3,
-                "dispossessed": 29,
-                "duels": 143,
-                "duels_won": 60,
-                "dribble_attempts": 60,
-                "dribbles": 26,
+                "dispossessed": 32,
+                "duels": 158,
+                "duels_won": 65,
+                "dribble_attempts": 65,
+                "dribbles": 27,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 280,
-                "key_passes": 17,
+                "passes": 311,
+                "key_passes": 19,
                 "woodwork": 0,
-                "xg": 2.33,
-                "xa": 2.6,
-                "pass_accuracy": 81.1
+                "xg": 2.6,
+                "xa": 2.87,
+                "pass_accuracy": 80.7
               }
             }
           },
@@ -29057,44 +29057,44 @@
               "pitchapi_id": "p_0QAwIo",
               "matched": true,
               "shirt_number": 47,
-              "appearances": 11,
+              "appearances": 12,
               "goals": 2,
               "assists": 1,
               "own_goals": 0,
-              "yellow_cards": 1,
+              "yellow_cards": 2,
               "red_cards": 0,
-              "rating": 6.67,
+              "rating": 6.63,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/17852e37916d626ffda7be0c25361769374f8053de0d6f29f072d2f0336a1ae3.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 394,
+                "minutes": 426,
                 "shots": 9,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 5,
-                "tackles": 6,
+                "fouls": 7,
+                "tackles": 7,
                 "blocks": 1,
                 "crosses": 15,
                 "interceptions": 3,
                 "clearances": 3,
                 "dispossessed": 11,
-                "duels": 44,
-                "duels_won": 19,
-                "dribble_attempts": 4,
-                "dribbles": 2,
+                "duels": 53,
+                "duels_won": 23,
+                "dribble_attempts": 6,
+                "dribbles": 3,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 1,
                 "pen_missed": 0,
-                "passes": 177,
-                "key_passes": 8,
+                "passes": 190,
+                "key_passes": 9,
                 "woodwork": 0,
                 "xg": 1.24,
-                "xa": 0.48,
-                "pass_accuracy": 76.3
+                "xa": 0.57,
+                "pass_accuracy": 73.7
               }
             }
           },
@@ -29110,7 +29110,7 @@
               "pitchapi_id": "p_0IGl0W",
               "matched": true,
               "shirt_number": 29,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
@@ -29122,7 +29122,7 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 119,
+                "minutes": 124,
                 "shots": 3,
                 "goals_conceded": 0,
                 "saves": 0,
@@ -29134,7 +29134,7 @@
                 "interceptions": 0,
                 "clearances": 0,
                 "dispossessed": 1,
-                "duels": 30,
+                "duels": 33,
                 "duels_won": 16,
                 "dribble_attempts": 5,
                 "dribbles": 1,
@@ -29142,12 +29142,12 @@
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 26,
+                "passes": 29,
                 "key_passes": 0,
                 "woodwork": 0,
                 "xg": 1.3,
                 "xa": 0.0,
-                "pass_accuracy": 73.1
+                "pass_accuracy": 69.0
               }
             }
           },
@@ -29216,20 +29216,20 @@
               "pitchapi_id": "p_3PxMFg",
               "matched": true,
               "shirt_number": 9,
-              "appearances": 10,
+              "appearances": 11,
               "goals": 2,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 2,
               "red_cards": 0,
-              "rating": 6.39,
+              "rating": 6.33,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/2d6fd6a4aeabc5ea0244bca59db1c9f4563cb6dace879a66afbf1ea2986f3330.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 260,
-                "shots": 11,
+                "minutes": 279,
+                "shots": 12,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
@@ -29237,23 +29237,23 @@
                 "tackles": 5,
                 "blocks": 0,
                 "crosses": 1,
-                "interceptions": 1,
+                "interceptions": 2,
                 "clearances": 3,
                 "dispossessed": 3,
-                "duels": 52,
+                "duels": 55,
                 "duels_won": 20,
-                "dribble_attempts": 1,
+                "dribble_attempts": 2,
                 "dribbles": 1,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 1,
                 "pen_missed": 0,
-                "passes": 59,
+                "passes": 61,
                 "key_passes": 3,
                 "woodwork": 0,
-                "xg": 1.9,
+                "xg": 1.92,
                 "xa": 0.03,
-                "pass_accuracy": 57.6
+                "pass_accuracy": 59.0
               }
             }
           },
@@ -29269,44 +29269,44 @@
               "pitchapi_id": "p_19Kae4",
               "matched": true,
               "shirt_number": 11,
-              "appearances": 7,
+              "appearances": 8,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.51,
+              "rating": 6.49,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/3b5f70b4b4a4306f1eb67edd0ef822bce7421d7811921e12be72265e5bcd2810.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 315,
+                "minutes": 373,
                 "shots": 6,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 4,
-                "tackles": 7,
+                "fouls": 6,
+                "tackles": 9,
                 "blocks": 0,
-                "crosses": 8,
+                "crosses": 11,
                 "interceptions": 2,
                 "clearances": 2,
-                "dispossessed": 6,
-                "duels": 51,
-                "duels_won": 24,
-                "dribble_attempts": 20,
-                "dribbles": 10,
+                "dispossessed": 10,
+                "duels": 63,
+                "duels_won": 29,
+                "dribble_attempts": 22,
+                "dribbles": 12,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 92,
-                "key_passes": 0,
+                "passes": 106,
+                "key_passes": 3,
                 "woodwork": 0,
                 "xg": 0.24,
-                "xa": 0.07,
-                "pass_accuracy": 78.3
+                "xa": 0.13,
+                "pass_accuracy": 79.2
               }
             }
           },
@@ -29322,44 +29322,44 @@
               "pitchapi_id": "p_0hro26",
               "matched": true,
               "shirt_number": 19,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 3,
               "assists": 1,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.69,
+              "rating": 6.64,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/b33ffedd00e2ba4392182ab1f6513a92d760dfeabfc0619c57c662473000189c.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 751,
-                "shots": 20,
+                "minutes": 822,
+                "shots": 21,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 10,
+                "fouls": 12,
                 "tackles": 7,
                 "blocks": 0,
                 "crosses": 1,
                 "interceptions": 1,
                 "clearances": 7,
                 "dispossessed": 9,
-                "duels": 139,
-                "duels_won": 64,
+                "duels": 147,
+                "duels_won": 65,
                 "dribble_attempts": 17,
                 "dribbles": 9,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 109,
-                "key_passes": 8,
+                "passes": 121,
+                "key_passes": 9,
                 "woodwork": 1,
-                "xg": 2.8,
-                "xa": 0.2,
-                "pass_accuracy": 63.3
+                "xg": 3.27,
+                "xa": 0.26,
+                "pass_accuracy": 66.9
               }
             }
           },
@@ -29532,45 +29532,45 @@
         }
       },
       "stats": {
-        "position": 15,
-        "played": 12,
+        "position": 16,
+        "played": 13,
         "won": 3,
         "draw": 3,
-        "lost": 6,
+        "lost": 7,
         "goals_for": 17,
-        "goals_against": 24,
-        "goal_difference": -7,
+        "goals_against": 26,
+        "goal_difference": -9,
         "points": 12,
-        "avg_points": 1.0,
+        "avg_points": 0.92,
         "form": null,
         "clean_sheets": 0,
-        "possession": 45.2,
-        "possession_matches": 12,
+        "possession": 45.8,
+        "possession_matches": 13,
         "possession_source": "pitchapi",
-        "xg_for": 15.17,
-        "shots_per_match": 11.17,
-        "shots_on_target_per_match": 3.92,
-        "corners_per_match": 3.17,
-        "fouls_per_match": 11.83,
+        "xg_for": 16.54,
+        "shots_per_match": 11.31,
+        "shots_on_target_per_match": 3.77,
+        "corners_per_match": 3.46,
+        "fouls_per_match": 11.92,
         "cards_per_match": 1.92
       },
       "formation": {
         "formations": [
           {
             "formation": "4-2-3-1",
-            "count": 11,
-            "last_date": "2026-11-28",
+            "count": 12,
+            "last_date": "2026-12-01",
             "starting_xi": [
               "Christian Walton",
               "Abdoul Ouattara",
-              "Issa Diop",
               "Dara O'Shea",
+              "Issa Diop",
               "Leif Davis",
               "Saša Lukić",
               "Exequiel Palacios",
               "Abdul Fatawu",
               "Julio Enciso",
-              "Jack Clarke",
+              "Jaden Philogene-Bidace",
               "Emersonn"
             ]
           },
@@ -29597,37 +29597,37 @@
         "last_used_xi": [
           "Christian Walton",
           "Abdoul Ouattara",
-          "Issa Diop",
           "Dara O'Shea",
+          "Issa Diop",
           "Leif Davis",
           "Saša Lukić",
           "Exequiel Palacios",
           "Abdul Fatawu",
           "Julio Enciso",
-          "Jack Clarke",
+          "Jaden Philogene-Bidace",
           "Emersonn"
         ],
-        "last_used_date": "2026-11-28",
+        "last_used_date": "2026-12-01",
         "default": "4-2-3-1",
         "usage": {
-          "4-2-3-1": 11,
+          "4-2-3-1": 12,
           "3-4-2-1": 1
         },
-        "matches_counted": 12,
+        "matches_counted": 13,
         "starting_xi": [
           "Christian Walton",
           "Abdoul Ouattara",
-          "Issa Diop",
           "Dara O'Shea",
+          "Issa Diop",
           "Leif Davis",
           "Saša Lukić",
           "Exequiel Palacios",
           "Abdul Fatawu",
           "Julio Enciso",
-          "Jack Clarke",
+          "Jaden Philogene-Bidace",
           "Emersonn"
         ],
-        "based_on_match_date": "2026-11-28"
+        "based_on_match_date": "2026-12-01"
       },
       "sources": {
         "football_data": true,
@@ -29936,17 +29936,17 @@
               "is_current": true
             },
             "summary": {
-              "matches_played": 12,
+              "matches_played": 13,
               "wins": 3,
               "draws": 3,
-              "losses": 6,
+              "losses": 7,
               "goals_for": 17,
-              "goals_against": 24,
-              "goal_difference": -7,
-              "win_percentage": 25,
-              "draw_percentage": 25,
-              "loss_percentage": 50,
-              "points_per_game": 1
+              "goals_against": 26,
+              "goal_difference": -9,
+              "win_percentage": 23,
+              "draw_percentage": 23,
+              "loss_percentage": 54,
+              "points_per_game": 0.92
             },
             "home_away": {
               "home": {
@@ -29959,30 +29959,30 @@
                 "points_per_game": 1.33
               },
               "away": {
-                "matches_played": 6,
+                "matches_played": 7,
                 "wins": 1,
                 "draws": 1,
-                "losses": 4,
+                "losses": 5,
                 "goals_for": null,
                 "goals_against": null,
-                "points_per_game": 0.67
+                "points_per_game": 0.57
               }
             },
             "goals": {
-              "for_per_match": 1.42,
+              "for_per_match": 1.31,
               "against_per_match": 2,
-              "total_goals_per_match": 3.42,
+              "total_goals_per_match": 3.31,
               "over_0_5_percentage": 100,
               "over_1_5_percentage": 92,
-              "over_2_5_percentage": 67,
-              "over_3_5_percentage": 42,
-              "over_4_5_percentage": 25,
+              "over_2_5_percentage": 62,
+              "over_3_5_percentage": 38,
+              "over_4_5_percentage": 23,
               "over_5_5_percentage": 8,
               "under_0_5_percentage": 0,
               "under_1_5_percentage": 8,
-              "under_2_5_percentage": 33,
-              "under_3_5_percentage": 58,
-              "under_4_5_percentage": 75,
+              "under_2_5_percentage": 38,
+              "under_3_5_percentage": 62,
+              "under_4_5_percentage": 77,
               "under_5_5_percentage": 92
             },
             "clean_sheets": {
@@ -29994,70 +29994,70 @@
               "away_percentage": 0
             },
             "failed_to_score": {
-              "total": 3,
+              "total": 4,
               "home": 1,
-              "away": 2,
-              "percentage": 25,
+              "away": 3,
+              "percentage": 31,
               "home_percentage": 17,
-              "away_percentage": 33
+              "away_percentage": 43
             },
             "both_teams_to_score": {
               "total": 9,
               "home": 5,
               "away": 4,
-              "percentage": 75,
+              "percentage": 69,
               "home_percentage": 83,
-              "away_percentage": 67
+              "away_percentage": 57
             },
             "corners": {
-              "recorded_matches": 12,
-              "for_total": 38,
-              "against_total": 66,
-              "for_per_match": 3.17,
-              "against_per_match": 5.5,
-              "total_per_match": 8.67,
-              "over_7_5_percentage": 67,
-              "over_8_5_percentage": 50,
-              "over_9_5_percentage": 25,
-              "over_10_5_percentage": 25,
-              "over_11_5_percentage": 17
+              "recorded_matches": 13,
+              "for_total": 45,
+              "against_total": 70,
+              "for_per_match": 3.46,
+              "against_per_match": 5.38,
+              "total_per_match": 8.84,
+              "over_7_5_percentage": 69,
+              "over_8_5_percentage": 54,
+              "over_9_5_percentage": 31,
+              "over_10_5_percentage": 31,
+              "over_11_5_percentage": 15
             },
             "cards": {
-              "for_total": 23,
+              "for_total": 25,
               "against_total": 33,
-              "total": 56,
+              "total": 58,
               "for_per_match": 1.92,
-              "against_per_match": 2.75,
-              "total_per_match": 4.67,
+              "against_per_match": 2.54,
+              "total_per_match": 4.46,
               "over_1_5_percentage": 100,
-              "over_2_5_percentage": 92,
-              "over_3_5_percentage": 75,
-              "over_4_5_percentage": 57
+              "over_2_5_percentage": 85,
+              "over_3_5_percentage": 69,
+              "over_4_5_percentage": 54
             },
             "shots": {
-              "recorded_matches": 12,
-              "shots_total": 134,
-              "shots_per_match": 11.17,
-              "shots_on_target_total": 47,
-              "shots_on_target_per_match": 3.92,
-              "shot_conversion_rate": 13
+              "recorded_matches": 13,
+              "shots_total": 147,
+              "shots_per_match": 11.31,
+              "shots_on_target_total": 49,
+              "shots_on_target_per_match": 3.77,
+              "shot_conversion_rate": 12
             },
             "xg": {
-              "xg_for": 15.17,
-              "xg_against": 21.59,
-              "xg_for_per_match": 1.26,
-              "xg_against_per_match": 1.8
+              "xg_for": 16.54,
+              "xg_against": 23.79,
+              "xg_for_per_match": 1.27,
+              "xg_against_per_match": 1.83
             },
             "possession": {
-              "average": 45,
+              "average": 46,
               "home_average": 45,
-              "away_average": 45
+              "away_average": 46
             },
             "fouls": {
-              "committed_total": 142,
-              "committed_per_match": 11.83,
-              "against_total": 136,
-              "against_per_match": 11.33
+              "committed_total": 155,
+              "committed_per_match": 11.92,
+              "against_total": 144,
+              "against_per_match": 11.08
             },
             "goal_timing": {
               "scored": {
@@ -30071,43 +30071,43 @@
               "conceded": {
                 "0_15": 7,
                 "16_30": 3,
-                "31_45": 3,
+                "31_45": 4,
                 "46_60": 5,
                 "61_75": 5,
-                "76_90": 1
+                "76_90": 2
               }
             },
             "form": {
-              "overall": "wllwlwlddlld",
+              "overall": "wllwlwlddlldl",
               "home": "wlwdld",
-              "away": "lwlldl"
+              "away": "lwlldll"
             },
             "set_pieces": {
               "throw_ins": {
-                "per_match": 17.42,
+                "per_match": 18,
                 "home_per_match": 18.17,
-                "away_per_match": 16.67,
-                "match_total_per_match": 34.17
+                "away_per_match": 17.86,
+                "match_total_per_match": 34.15
               },
               "free_kicks": {
-                "per_match": 13,
+                "per_match": 12.77,
                 "home_per_match": 15.33,
-                "away_per_match": 10.67,
-                "match_total_per_match": 26.75
+                "away_per_match": 10.57,
+                "match_total_per_match": 26.62
               },
               "goal_kicks": {
-                "per_match": 8.5,
+                "per_match": 8.46,
                 "home_per_match": 7.83,
-                "away_per_match": 9.17,
-                "match_total_per_match": 15.17
+                "away_per_match": 9,
+                "match_total_per_match": 15.31
               }
             },
             "offsides": {
               "team_per_match": 1.92,
-              "match_total_per_match": 3.67,
-              "over_2_5_percentage": 57,
-              "over_3_5_percentage": 33,
-              "over_4_5_percentage": 33
+              "match_total_per_match": 3.69,
+              "over_2_5_percentage": 62,
+              "over_3_5_percentage": 38,
+              "over_4_5_percentage": 31
             },
             "goal_timing_minutes": {
               "scored": {
@@ -30126,18 +30126,18 @@
                 "min_11_20": 6,
                 "min_21_30": 1,
                 "min_31_40": 3,
-                "min_41_50": 1,
+                "min_41_50": 2,
                 "min_51_60": 4,
                 "min_61_70": 4,
                 "min_71_80": 1,
-                "min_81_90": 1
+                "min_81_90": 2
               }
             },
             "correct_score": {
               "match_total_goals": {
                 "exactly_0": 0,
                 "exactly_1": 1,
-                "exactly_2": 3,
+                "exactly_2": 4,
                 "exactly_3": 3,
                 "exactly_4": 2,
                 "exactly_5": 2,
@@ -30145,32 +30145,32 @@
                 "exactly_7": 1
               },
               "team_goals": {
-                "exactly_0": 3,
+                "exactly_0": 4,
                 "exactly_1": 2,
                 "exactly_2": 6,
                 "exactly_3": 1
               }
             },
             "special_markets": {
-              "team_with_most_corners_win_percentage": 17,
-              "most_goals_in_1st_half_percentage": 57,
-              "most_goals_in_2nd_half_percentage": 33,
-              "most_corners_in_1st_half_percentage": 27,
-              "most_corners_in_2nd_half_percentage": 45,
-              "btts_and_win_percentage": 25,
-              "btts_and_draw_percentage": 25,
-              "btts_and_lose_percentage": 25,
-              "over_2_5_and_btts_percentage": 67
+              "team_with_most_corners_win_percentage": 23,
+              "most_goals_in_1st_half_percentage": 54,
+              "most_goals_in_2nd_half_percentage": 31,
+              "most_corners_in_1st_half_percentage": 25,
+              "most_corners_in_2nd_half_percentage": 50,
+              "btts_and_win_percentage": 23,
+              "btts_and_draw_percentage": 23,
+              "btts_and_lose_percentage": 23,
+              "over_2_5_and_btts_percentage": 62
             },
             "penalties": {
               "won": 2,
               "scored": 2,
-              "missed": 2,
+              "missed": 0,
               "conceded": 1,
-              "won_per_match": 0.17,
-              "match_with_penalty_percentage": 25
+              "won_per_match": 0.15,
+              "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -31432,7 +31432,7 @@
         }
       },
       "stats": {
-        "position": 14,
+        "position": 15,
         "played": 12,
         "won": 3,
         "draw": 3,
@@ -32012,12 +32012,12 @@
             "penalties": {
               "won": 2,
               "scored": 2,
-              "missed": 2,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 17
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -34303,12 +34303,12 @@
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 0,
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -36574,12 +36574,12 @@
             "penalties": {
               "won": 2,
               "scored": 2,
-              "missed": 2,
+              "missed": 0,
               "conceded": 1,
               "won_per_match": 0.17,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -38779,7 +38779,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 25
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -40931,7 +40931,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 17
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
@@ -41083,29 +41083,29 @@
               "pitchapi_id": "p_0bRqlt",
               "matched": true,
               "shirt_number": 19,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 0,
               "assists": 1,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.2,
+              "rating": 6.31,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/c87ec86365108d941854f8e902609b4f54271953daf3d289e8ada12b466c77df.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 1080,
+                "minutes": 1170,
                 "shots": 0,
                 "goals_conceded": 24,
-                "saves": 28,
-                "inside_box_saves": 17,
+                "saves": 30,
+                "inside_box_saves": 18,
                 "fouls": 0,
                 "tackles": 0,
                 "blocks": 0,
                 "crosses": 0,
                 "interceptions": 0,
-                "clearances": 9,
+                "clearances": 11,
                 "dispossessed": 0,
                 "duels": 10,
                 "duels_won": 8,
@@ -41115,12 +41115,12 @@
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 508,
-                "key_passes": 1,
+                "passes": 558,
+                "key_passes": 2,
                 "woodwork": 0,
                 "xg": 0.0,
                 "xa": 0.03,
-                "pass_accuracy": 54.9
+                "pass_accuracy": 54.3
               }
             }
           },
@@ -41240,44 +41240,44 @@
               "pitchapi_id": "p_1kKnby",
               "matched": true,
               "shirt_number": 2,
-              "appearances": 11,
+              "appearances": 12,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.43,
+              "rating": 6.53,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/a690d9636d100ecc608c31a138d42c859e740de094b9a3f5a8b4cf9700272f20.webp",
               "full_name": null,
               "captain": true,
               "extra": {
-                "minutes": 912,
-                "shots": 5,
+                "minutes": 1002,
+                "shots": 6,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 2,
-                "tackles": 7,
+                "tackles": 8,
                 "blocks": 18,
                 "crosses": 2,
-                "interceptions": 13,
-                "clearances": 78,
+                "interceptions": 14,
+                "clearances": 84,
                 "dispossessed": 0,
-                "duels": 67,
-                "duels_won": 35,
+                "duels": 74,
+                "duels_won": 41,
                 "dribble_attempts": 1,
                 "dribbles": 0,
                 "pen_won": 0,
                 "pen_committed": 1,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 267,
+                "passes": 307,
                 "key_passes": 1,
                 "woodwork": 0,
-                "xg": 0.19,
-                "xa": 0.2,
-                "pass_accuracy": 78.7
+                "xg": 0.34,
+                "xa": 0.22,
+                "pass_accuracy": 78.8
               }
             }
           },
@@ -41346,44 +41346,44 @@
               "pitchapi_id": "p_0zTCl7",
               "matched": true,
               "shirt_number": 27,
-              "appearances": 11,
+              "appearances": 12,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 2,
               "red_cards": 0,
-              "rating": 6.57,
+              "rating": 6.66,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/2e9fd9ed4dae7f86691ad5a59b66f805669e8490eaddb000b6d4222ba869477f.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 990,
+                "minutes": 1080,
                 "shots": 1,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 6,
-                "tackles": 23,
+                "tackles": 27,
                 "blocks": 5,
-                "crosses": 21,
-                "interceptions": 19,
-                "clearances": 38,
+                "crosses": 22,
+                "interceptions": 21,
+                "clearances": 43,
                 "dispossessed": 8,
-                "duels": 87,
-                "duels_won": 46,
-                "dribble_attempts": 15,
+                "duels": 102,
+                "duels_won": 55,
+                "dribble_attempts": 19,
                 "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 313,
+                "passes": 336,
                 "key_passes": 11,
                 "woodwork": 0,
                 "xg": 0.01,
-                "xa": 0.57,
-                "pass_accuracy": 81.5
+                "xa": 0.58,
+                "pass_accuracy": 81.8
               }
             }
           },
@@ -41451,44 +41451,44 @@
               "pitchapi_id": "p_2spV0A",
               "matched": true,
               "shirt_number": 4,
-              "appearances": 10,
+              "appearances": 11,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.94,
+              "rating": 7.01,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/d670141a4b92103e288d708208bb641fef2b5c36ec5e90721fa58047bb107e09.webp",
               "full_name": null,
               "captain": true,
               "extra": {
-                "minutes": 858,
+                "minutes": 948,
                 "shots": 14,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 9,
+                "fouls": 10,
                 "tackles": 6,
-                "blocks": 12,
+                "blocks": 13,
                 "crosses": 1,
-                "interceptions": 15,
-                "clearances": 77,
-                "dispossessed": 0,
-                "duels": 82,
-                "duels_won": 51,
+                "interceptions": 17,
+                "clearances": 89,
+                "dispossessed": 2,
+                "duels": 91,
+                "duels_won": 56,
                 "dribble_attempts": 4,
                 "dribbles": 3,
                 "pen_won": 0,
                 "pen_committed": 1,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 349,
-                "key_passes": 4,
+                "passes": 383,
+                "key_passes": 5,
                 "woodwork": 0,
                 "xg": 0.67,
                 "xa": 0.8,
-                "pass_accuracy": 79.7
+                "pass_accuracy": 80.2
               }
             }
           },
@@ -41610,44 +41610,44 @@
               "pitchapi_id": "p_4XHJwC",
               "matched": true,
               "shirt_number": 12,
-              "appearances": 7,
+              "appearances": 8,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.8,
+              "rating": 7.0,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/ac8ef86a3aeccdc4ef464dfeeec55cf993770a213f188bbdd50816a86b97253c.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 487,
-                "shots": 7,
+                "minutes": 577,
+                "shots": 8,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 8,
-                "tackles": 10,
-                "blocks": 5,
-                "crosses": 0,
-                "interceptions": 4,
-                "clearances": 35,
-                "dispossessed": 2,
-                "duels": 59,
-                "duels_won": 29,
-                "dribble_attempts": 9,
-                "dribbles": 5,
+                "tackles": 18,
+                "blocks": 6,
+                "crosses": 1,
+                "interceptions": 6,
+                "clearances": 40,
+                "dispossessed": 4,
+                "duels": 75,
+                "duels_won": 40,
+                "dribble_attempts": 11,
+                "dribbles": 6,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 198,
-                "key_passes": 1,
+                "passes": 231,
+                "key_passes": 3,
                 "woodwork": 0,
-                "xg": 0.56,
-                "xa": 0.07,
-                "pass_accuracy": 83.8
+                "xg": 0.59,
+                "xa": 0.41,
+                "pass_accuracy": 82.3
               }
             }
           },
@@ -41663,44 +41663,44 @@
               "pitchapi_id": "p_0dV6Jw",
               "matched": true,
               "shirt_number": 6,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.59,
+              "rating": 6.68,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/cd10dd5f053228474eb760afba0821120fdc3c70a27afa47e7f081fa0aa0d8d3.webp",
               "full_name": null,
               "captain": true,
               "extra": {
-                "minutes": 816,
+                "minutes": 901,
                 "shots": 5,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 10,
-                "tackles": 16,
-                "blocks": 3,
-                "crosses": 25,
-                "interceptions": 5,
-                "clearances": 20,
+                "fouls": 11,
+                "tackles": 19,
+                "blocks": 4,
+                "crosses": 26,
+                "interceptions": 6,
+                "clearances": 22,
                 "dispossessed": 0,
-                "duels": 57,
-                "duels_won": 33,
-                "dribble_attempts": 2,
-                "dribbles": 1,
+                "duels": 66,
+                "duels_won": 38,
+                "dribble_attempts": 3,
+                "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 474,
+                "passes": 524,
                 "key_passes": 4,
                 "woodwork": 0,
                 "xg": 0.17,
-                "xa": 0.43,
-                "pass_accuracy": 85.9
+                "xa": 0.46,
+                "pass_accuracy": 86.6
               }
             }
           },
@@ -41716,7 +41716,7 @@
               "pitchapi_id": "p_1Pemkl",
               "matched": true,
               "shirt_number": 38,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
@@ -41728,8 +41728,8 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 148,
-                "shots": 3,
+                "minutes": 153,
+                "shots": 4,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
@@ -41740,20 +41740,20 @@
                 "interceptions": 0,
                 "clearances": 0,
                 "dispossessed": 1,
-                "duels": 20,
-                "duels_won": 7,
-                "dribble_attempts": 5,
-                "dribbles": 1,
+                "duels": 22,
+                "duels_won": 8,
+                "dribble_attempts": 7,
+                "dribbles": 2,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 88,
+                "passes": 90,
                 "key_passes": 3,
                 "woodwork": 0,
-                "xg": 0.05,
+                "xg": 0.1,
                 "xa": 0.45,
-                "pass_accuracy": 83.0
+                "pass_accuracy": 83.3
               }
             }
           },
@@ -41769,44 +41769,44 @@
               "pitchapi_id": "p_2CJyTw",
               "matched": true,
               "shirt_number": 29,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 0,
               "assists": 1,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.67,
+              "rating": 6.81,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/3981d3013413888b6a8a27778b41c621cbc40ec56f5275dd219e457b911d6286.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 313,
-                "shots": 5,
+                "minutes": 390,
+                "shots": 8,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 4,
-                "tackles": 3,
-                "blocks": 1,
-                "crosses": 9,
+                "tackles": 6,
+                "blocks": 2,
+                "crosses": 11,
                 "interceptions": 3,
-                "clearances": 8,
-                "dispossessed": 3,
-                "duels": 29,
-                "duels_won": 14,
+                "clearances": 10,
+                "dispossessed": 4,
+                "duels": 38,
+                "duels_won": 21,
                 "dribble_attempts": 1,
                 "dribbles": 0,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 169,
-                "key_passes": 7,
+                "passes": 201,
+                "key_passes": 9,
                 "woodwork": 0,
-                "xg": 0.29,
-                "xa": 0.33,
-                "pass_accuracy": 82.8
+                "xg": 0.38,
+                "xa": 0.59,
+                "pass_accuracy": 84.1
               }
             }
           },
@@ -41822,7 +41822,7 @@
               "pitchapi_id": "p_2bUQ0X",
               "matched": true,
               "shirt_number": 16,
-              "appearances": 9,
+              "appearances": 10,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
@@ -41834,32 +41834,32 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 463,
+                "minutes": 476,
                 "shots": 3,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 8,
-                "tackles": 13,
+                "tackles": 14,
                 "blocks": 1,
                 "crosses": 4,
                 "interceptions": 7,
-                "clearances": 8,
+                "clearances": 9,
                 "dispossessed": 0,
-                "duels": 46,
-                "duels_won": 29,
+                "duels": 48,
+                "duels_won": 31,
                 "dribble_attempts": 1,
                 "dribbles": 0,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 149,
+                "passes": 158,
                 "key_passes": 1,
                 "woodwork": 0,
                 "xg": 0.17,
                 "xa": 0.24,
-                "pass_accuracy": 75.8
+                "pass_accuracy": 75.3
               }
             }
           },
@@ -41927,44 +41927,44 @@
               "pitchapi_id": "p_1oE8ug",
               "matched": true,
               "shirt_number": 5,
-              "appearances": 12,
+              "appearances": 13,
               "goals": 3,
-              "assists": 2,
+              "assists": 3,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 7.2,
+              "rating": 7.33,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/eb19cce175934d82ab84241731ded3dd66840d84a542f1c5cf08dd5dfe20c00b.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 890,
-                "shots": 18,
+                "minutes": 979,
+                "shots": 21,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
                 "fouls": 14,
-                "tackles": 9,
+                "tackles": 10,
                 "blocks": 3,
-                "crosses": 48,
-                "interceptions": 6,
-                "clearances": 12,
-                "dispossessed": 14,
-                "duels": 122,
-                "duels_won": 48,
-                "dribble_attempts": 29,
-                "dribbles": 11,
+                "crosses": 50,
+                "interceptions": 8,
+                "clearances": 16,
+                "dispossessed": 17,
+                "duels": 138,
+                "duels_won": 56,
+                "dribble_attempts": 36,
+                "dribbles": 14,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 1,
                 "pen_missed": 0,
-                "passes": 324,
-                "key_passes": 21,
+                "passes": 361,
+                "key_passes": 29,
                 "woodwork": 0,
-                "xg": 2.28,
-                "xa": 2.22,
-                "pass_accuracy": 78.4
+                "xg": 2.45,
+                "xa": 2.34,
+                "pass_accuracy": 78.9
               }
             }
           },
@@ -42033,44 +42033,44 @@
               "pitchapi_id": "p_3sywng",
               "matched": true,
               "shirt_number": 10,
-              "appearances": 7,
+              "appearances": 8,
               "goals": 0,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.21,
+              "rating": 6.26,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/9792b62dc88bf115de41888d1982bdd5b571d00f20a224d381f40b453ee7e7b9.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 330,
-                "shots": 4,
+                "minutes": 343,
+                "shots": 5,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 8,
+                "fouls": 9,
                 "tackles": 0,
                 "blocks": 0,
-                "crosses": 13,
+                "crosses": 14,
                 "interceptions": 0,
-                "clearances": 6,
+                "clearances": 7,
                 "dispossessed": 6,
-                "duels": 49,
-                "duels_won": 16,
-                "dribble_attempts": 8,
-                "dribbles": 1,
+                "duels": 54,
+                "duels_won": 18,
+                "dribble_attempts": 10,
+                "dribbles": 3,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 64,
-                "key_passes": 5,
+                "passes": 68,
+                "key_passes": 6,
                 "woodwork": 0,
-                "xg": 0.51,
-                "xa": 0.37,
-                "pass_accuracy": 70.3
+                "xg": 0.55,
+                "xa": 0.44,
+                "pass_accuracy": 70.6
               }
             }
           },
@@ -42086,20 +42086,20 @@
               "pitchapi_id": "p_4VGdCB",
               "matched": true,
               "shirt_number": 23,
-              "appearances": 12,
-              "goals": 0,
+              "appearances": 13,
+              "goals": 2,
               "assists": 2,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 6.53,
+              "rating": 6.71,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/c9bf52ac32760e1106bb0c18f5d9cd01f63bc53285c91c8edf40eb6067513a17.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 544,
-                "shots": 15,
+                "minutes": 634,
+                "shots": 21,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
@@ -42110,20 +42110,20 @@
                 "interceptions": 14,
                 "clearances": 5,
                 "dispossessed": 5,
-                "duels": 95,
-                "duels_won": 48,
-                "dribble_attempts": 16,
+                "duels": 106,
+                "duels_won": 49,
+                "dribble_attempts": 17,
                 "dribbles": 7,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 85,
+                "passes": 91,
                 "key_passes": 3,
                 "woodwork": 0,
-                "xg": 1.37,
+                "xg": 2.66,
                 "xa": 0.08,
-                "pass_accuracy": 61.2
+                "pass_accuracy": 60.4
               }
             }
           },
@@ -42244,44 +42244,44 @@
               "pitchapi_id": "p_1nzQD9",
               "matched": true,
               "shirt_number": 34,
-              "appearances": 4,
+              "appearances": 5,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 0,
               "red_cards": 0,
-              "rating": 7.0,
+              "rating": 7.05,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/4b36912e3bd582a526bcf5c79221802ac57194e5320400d986d063d5aa00fe94.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 242,
-                "shots": 8,
+                "minutes": 319,
+                "shots": 11,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 3,
-                "tackles": 5,
+                "fouls": 4,
+                "tackles": 7,
                 "blocks": 0,
-                "crosses": 3,
+                "crosses": 4,
                 "interceptions": 0,
-                "clearances": 1,
-                "dispossessed": 8,
-                "duels": 38,
-                "duels_won": 19,
-                "dribble_attempts": 12,
-                "dribbles": 7,
+                "clearances": 2,
+                "dispossessed": 10,
+                "duels": 51,
+                "duels_won": 24,
+                "dribble_attempts": 16,
+                "dribbles": 9,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 70,
-                "key_passes": 3,
+                "passes": 92,
+                "key_passes": 5,
                 "woodwork": 0,
-                "xg": 0.38,
-                "xa": 0.18,
-                "pass_accuracy": 74.3
+                "xg": 0.51,
+                "xa": 0.23,
+                "pass_accuracy": 78.3
               }
             }
           },
@@ -42297,44 +42297,44 @@
               "pitchapi_id": "p_0o2LGb",
               "matched": true,
               "shirt_number": 7,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 2,
               "assists": 0,
               "own_goals": 0,
               "yellow_cards": 1,
               "red_cards": 0,
-              "rating": 6.94,
+              "rating": 6.98,
               "injured": false,
               "image": "https://cdn.pitchapi.dev/images/players/a8303623ad94fd69f77afd9f34c1ed1511077c94804f64ea114b2444b05f863d.webp",
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 554,
-                "shots": 7,
+                "minutes": 644,
+                "shots": 9,
                 "goals_conceded": 0,
                 "saves": 0,
                 "inside_box_saves": 0,
-                "fouls": 10,
-                "tackles": 13,
+                "fouls": 14,
+                "tackles": 16,
                 "blocks": 1,
-                "crosses": 8,
+                "crosses": 9,
                 "interceptions": 3,
-                "clearances": 8,
-                "dispossessed": 4,
-                "duels": 74,
-                "duels_won": 35,
-                "dribble_attempts": 10,
-                "dribbles": 5,
+                "clearances": 9,
+                "dispossessed": 5,
+                "duels": 90,
+                "duels_won": 41,
+                "dribble_attempts": 14,
+                "dribbles": 6,
                 "pen_won": 0,
                 "pen_committed": 0,
                 "pen_scored": 0,
                 "pen_missed": 0,
-                "passes": 119,
-                "key_passes": 1,
+                "passes": 142,
+                "key_passes": 2,
                 "woodwork": 0,
-                "xg": 0.77,
-                "xa": 0.11,
-                "pass_accuracy": 77.3
+                "xg": 0.85,
+                "xa": 0.33,
+                "pass_accuracy": 77.5
               }
             }
           },
@@ -42456,7 +42456,7 @@
               "pitchapi_id": "p_36ZgEk",
               "matched": true,
               "shirt_number": 49,
-              "appearances": 8,
+              "appearances": 9,
               "goals": 1,
               "assists": 0,
               "own_goals": 0,
@@ -42468,7 +42468,7 @@
               "full_name": null,
               "captain": false,
               "extra": {
-                "minutes": 364,
+                "minutes": 365,
                 "shots": 7,
                 "goals_conceded": 0,
                 "saves": 0,
@@ -42480,8 +42480,8 @@
                 "interceptions": 2,
                 "clearances": 1,
                 "dispossessed": 5,
-                "duels": 55,
-                "duels_won": 14,
+                "duels": 56,
+                "duels_won": 15,
                 "dribble_attempts": 6,
                 "dribbles": 2,
                 "pen_won": 1,
@@ -42508,34 +42508,34 @@
         }
       },
       "stats": {
-        "position": 16,
-        "played": 12,
-        "won": 4,
+        "position": 14,
+        "played": 13,
+        "won": 5,
         "draw": 0,
         "lost": 8,
-        "goals_for": 13,
+        "goals_for": 15,
         "goals_against": 24,
-        "goal_difference": -11,
-        "points": 12,
-        "avg_points": 1.0,
+        "goal_difference": -9,
+        "points": 15,
+        "avg_points": 1.15,
         "form": null,
-        "clean_sheets": 1,
-        "possession": 39.8,
-        "possession_matches": 12,
+        "clean_sheets": 2,
+        "possession": 40.3,
+        "possession_matches": 13,
         "possession_source": "pitchapi",
-        "xg_for": 14.92,
-        "shots_per_match": 10.92,
-        "shots_on_target_per_match": 3.58,
-        "corners_per_match": 3.58,
-        "fouls_per_match": 10.83,
-        "cards_per_match": 1.25
+        "xg_for": 17.12,
+        "shots_per_match": 11.69,
+        "shots_on_target_per_match": 3.92,
+        "corners_per_match": 3.62,
+        "fouls_per_match": 10.62,
+        "cards_per_match": 1.15
       },
       "formation": {
         "formations": [
           {
             "formation": "4-2-3-1",
-            "count": 7,
-            "last_date": "2026-11-21",
+            "count": 8,
+            "last_date": "2026-12-01",
             "starting_xi": [
               "Carl Rushworth",
               "Milan van Ewijk",
@@ -42547,7 +42547,7 @@
               "Tatsuhiro Sakamoto",
               "Jack Rudoni",
               "Yann Gboho",
-              "Taiwo Awoniyi"
+              "Brandon Thomas-Asante"
             ]
           },
           {
@@ -42605,29 +42605,29 @@
             ]
           }
         ],
-        "last_used": "3-4-2-1",
+        "last_used": "4-2-3-1",
         "last_used_xi": [
           "Carl Rushworth",
+          "Milan van Ewijk",
           "Bobby Thomas",
           "Ethan Pinnock",
           "Stephen Mfuni",
-          "Milan van Ewijk",
-          "Frank Onyeka",
-          "Gustavo Hamer",
-          "Jay Dasilva",
+          "Victor Torp",
+          "Matt Grimes",
           "Tatsuhiro Sakamoto",
           "Jack Rudoni",
-          "Sidiki Cherif"
+          "Yann Gboho",
+          "Brandon Thomas-Asante"
         ],
-        "last_used_date": "2026-11-28",
+        "last_used_date": "2026-12-01",
         "default": "4-2-3-1",
         "usage": {
-          "4-2-3-1": 7,
+          "4-2-3-1": 8,
           "3-4-3": 3,
           "4-3-3": 1,
           "3-4-2-1": 1
         },
-        "matches_counted": 12,
+        "matches_counted": 13,
         "starting_xi": [
           "Carl Rushworth",
           "Milan van Ewijk",
@@ -42639,9 +42639,9 @@
           "Tatsuhiro Sakamoto",
           "Jack Rudoni",
           "Yann Gboho",
-          "Taiwo Awoniyi"
+          "Brandon Thomas-Asante"
         ],
-        "based_on_match_date": "2026-11-21"
+        "based_on_match_date": "2026-12-01"
       },
       "sources": {
         "football_data": true,
@@ -42955,27 +42955,27 @@
               "is_current": true
             },
             "summary": {
-              "matches_played": 12,
-              "wins": 4,
+              "matches_played": 13,
+              "wins": 5,
               "draws": 0,
               "losses": 8,
-              "goals_for": 13,
+              "goals_for": 15,
               "goals_against": 24,
-              "goal_difference": -11,
-              "win_percentage": 33,
+              "goal_difference": -9,
+              "win_percentage": 38,
               "draw_percentage": 0,
-              "loss_percentage": 67,
-              "points_per_game": 1
+              "loss_percentage": 62,
+              "points_per_game": 1.15
             },
             "home_away": {
               "home": {
-                "matches_played": 6,
-                "wins": 3,
+                "matches_played": 7,
+                "wins": 4,
                 "draws": 0,
                 "losses": 3,
                 "goals_for": null,
                 "goals_against": null,
-                "points_per_game": 1.5
+                "points_per_game": 1.71
               },
               "away": {
                 "matches_played": 6,
@@ -42988,104 +42988,104 @@
               }
             },
             "goals": {
-              "for_per_match": 1.08,
-              "against_per_match": 2,
-              "total_goals_per_match": 3.08,
+              "for_per_match": 1.15,
+              "against_per_match": 1.85,
+              "total_goals_per_match": 3,
               "over_0_5_percentage": 100,
-              "over_1_5_percentage": 67,
-              "over_2_5_percentage": 67,
-              "over_3_5_percentage": 50,
-              "over_4_5_percentage": 25,
+              "over_1_5_percentage": 69,
+              "over_2_5_percentage": 62,
+              "over_3_5_percentage": 46,
+              "over_4_5_percentage": 23,
               "over_5_5_percentage": 0,
               "under_0_5_percentage": 0,
-              "under_1_5_percentage": 33,
-              "under_2_5_percentage": 33,
-              "under_3_5_percentage": 50,
-              "under_4_5_percentage": 75,
+              "under_1_5_percentage": 31,
+              "under_2_5_percentage": 38,
+              "under_3_5_percentage": 54,
+              "under_4_5_percentage": 77,
               "under_5_5_percentage": 100
             },
             "clean_sheets": {
-              "total": 1,
-              "home": 0,
+              "total": 2,
+              "home": 1,
               "away": 1,
-              "percentage": 8,
-              "home_percentage": 0,
+              "percentage": 15,
+              "home_percentage": 14,
               "away_percentage": 17
             },
             "failed_to_score": {
               "total": 6,
               "home": 3,
               "away": 3,
-              "percentage": 50,
-              "home_percentage": 50,
+              "percentage": 46,
+              "home_percentage": 43,
               "away_percentage": 50
             },
             "both_teams_to_score": {
               "total": 5,
               "home": 3,
               "away": 2,
-              "percentage": 42,
-              "home_percentage": 50,
+              "percentage": 38,
+              "home_percentage": 43,
               "away_percentage": 33
             },
             "corners": {
-              "recorded_matches": 12,
-              "for_total": 43,
-              "against_total": 60,
-              "for_per_match": 3.58,
-              "against_per_match": 5,
-              "total_per_match": 8.58,
+              "recorded_matches": 13,
+              "for_total": 47,
+              "against_total": 67,
+              "for_per_match": 3.62,
+              "against_per_match": 5.15,
+              "total_per_match": 8.77,
               "over_7_5_percentage": 92,
-              "over_8_5_percentage": 42,
-              "over_9_5_percentage": 33,
-              "over_10_5_percentage": 8,
+              "over_8_5_percentage": 46,
+              "over_9_5_percentage": 38,
+              "over_10_5_percentage": 15,
               "over_11_5_percentage": 8
             },
             "cards": {
               "for_total": 15,
-              "against_total": 18,
-              "total": 33,
-              "for_per_match": 1.25,
-              "against_per_match": 1.5,
-              "total_per_match": 2.75,
+              "against_total": 20,
+              "total": 35,
+              "for_per_match": 1.15,
+              "against_per_match": 1.54,
+              "total_per_match": 2.69,
               "over_1_5_percentage": 100,
-              "over_2_5_percentage": 42,
-              "over_3_5_percentage": 25,
+              "over_2_5_percentage": 38,
+              "over_3_5_percentage": 23,
               "over_4_5_percentage": 8
             },
             "shots": {
-              "recorded_matches": 12,
-              "shots_total": 131,
-              "shots_per_match": 10.92,
-              "shots_on_target_total": 43,
-              "shots_on_target_per_match": 3.58,
+              "recorded_matches": 13,
+              "shots_total": 152,
+              "shots_per_match": 11.69,
+              "shots_on_target_total": 51,
+              "shots_on_target_per_match": 3.92,
               "shot_conversion_rate": 10
             },
             "xg": {
-              "xg_for": 14.92,
-              "xg_against": 21.24,
-              "xg_for_per_match": 1.24,
-              "xg_against_per_match": 1.77
+              "xg_for": 17.12,
+              "xg_against": 22.61,
+              "xg_for_per_match": 1.32,
+              "xg_against_per_match": 1.74
             },
             "possession": {
-              "average": 40,
-              "home_average": 42,
+              "average": 41,
+              "home_average": 43,
               "away_average": 38
             },
             "fouls": {
-              "committed_total": 130,
-              "committed_per_match": 10.83,
-              "against_total": 133,
-              "against_per_match": 11.08
+              "committed_total": 138,
+              "committed_per_match": 10.62,
+              "against_total": 146,
+              "against_per_match": 11.23
             },
             "goal_timing": {
               "scored": {
                 "0_15": 2,
                 "16_30": 2,
-                "31_45": 1,
+                "31_45": 2,
                 "46_60": 5,
                 "61_75": 0,
-                "76_90": 3
+                "76_90": 4
               },
               "conceded": {
                 "0_15": 3,
@@ -43097,36 +43097,36 @@
               }
             },
             "form": {
-              "overall": "llllwwllwlwl",
-              "home": "llwlww",
+              "overall": "llllwwllwlwlw",
+              "home": "llwlwww",
               "away": "llwlll"
             },
             "set_pieces": {
               "throw_ins": {
-                "per_match": 14.83,
-                "home_per_match": 16.5,
+                "per_match": 14.38,
+                "home_per_match": 15.43,
                 "away_per_match": 13.17,
-                "match_total_per_match": 31
+                "match_total_per_match": 31.23
               },
               "free_kicks": {
-                "per_match": 13.67,
-                "home_per_match": 13,
+                "per_match": 13.77,
+                "home_per_match": 13.29,
                 "away_per_match": 14.33,
-                "match_total_per_match": 26.42
+                "match_total_per_match": 26.31
               },
               "goal_kicks": {
                 "per_match": 8.92,
-                "home_per_match": 8.33,
+                "home_per_match": 8.43,
                 "away_per_match": 9.5,
-                "match_total_per_match": 14.75
+                "match_total_per_match": 14.92
               }
             },
             "offsides": {
-              "team_per_match": 1.58,
-              "match_total_per_match": 4.25,
-              "over_2_5_percentage": 83,
-              "over_3_5_percentage": 67,
-              "over_4_5_percentage": 33
+              "team_per_match": 1.62,
+              "match_total_per_match": 4.23,
+              "over_2_5_percentage": 85,
+              "over_3_5_percentage": 69,
+              "over_4_5_percentage": 31
             },
             "goal_timing_minutes": {
               "scored": {
@@ -43134,11 +43134,11 @@
                 "min_11_20": 1,
                 "min_21_30": 1,
                 "min_31_40": 1,
-                "min_41_50": 2,
+                "min_41_50": 3,
                 "min_51_60": 3,
                 "min_61_70": 0,
                 "min_71_80": 0,
-                "min_81_90": 3
+                "min_81_90": 4
               },
               "conceded": {
                 "min_0_10": 0,
@@ -43156,7 +43156,7 @@
               "match_total_goals": {
                 "exactly_0": 0,
                 "exactly_1": 4,
-                "exactly_2": 0,
+                "exactly_2": 1,
                 "exactly_3": 2,
                 "exactly_4": 3,
                 "exactly_5": 3,
@@ -43166,30 +43166,30 @@
               "team_goals": {
                 "exactly_0": 6,
                 "exactly_1": 3,
-                "exactly_2": 0,
+                "exactly_2": 1,
                 "exactly_3": 2
               }
             },
             "special_markets": {
-              "team_with_most_corners_win_percentage": 25,
-              "most_goals_in_1st_half_percentage": 33,
-              "most_goals_in_2nd_half_percentage": 57,
-              "most_corners_in_1st_half_percentage": 36,
-              "most_corners_in_2nd_half_percentage": 27,
-              "btts_and_win_percentage": 25,
+              "team_with_most_corners_win_percentage": 23,
+              "most_goals_in_1st_half_percentage": 31,
+              "most_goals_in_2nd_half_percentage": 54,
+              "most_corners_in_1st_half_percentage": 33,
+              "most_corners_in_2nd_half_percentage": 33,
+              "btts_and_win_percentage": 23,
               "btts_and_draw_percentage": 0,
-              "btts_and_lose_percentage": 17,
-              "over_2_5_and_btts_percentage": 42
+              "btts_and_lose_percentage": 15,
+              "over_2_5_and_btts_percentage": 38
             },
             "penalties": {
               "won": 1,
               "scored": 1,
-              "missed": 1,
+              "missed": 0,
               "conceded": 2,
               "won_per_match": 0.08,
-              "match_with_penalty_percentage": 25
+              "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-01 11:00:22"
+            "last_updated": "2026-12-02 17:00:22"
           }
         }
       }
