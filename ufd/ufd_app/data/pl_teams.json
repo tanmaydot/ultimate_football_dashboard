@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-04T11:08:55+00:00",
+    "generated_at": "2026-12-05T03:43:27+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -31,12 +31,12 @@
         {
           "name": "finished matches (clean sheets)",
           "ok": true,
-          "detail": "130 matches, 1 new since the last build"
+          "detail": "130 matches, 0 new since the last build"
         },
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "130 finished: 1 new, 9 read again (1 new, 9 recent), 120 unchanged and not requested"
+          "detail": "130 finished: 0 new, 9 read again (9 recent), 121 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -56,7 +56,7 @@
         {
           "name": "footballdata.io team stats",
           "ok": true,
-          "detail": "20/20 teams: 0 fetched, 20 unchanged since the club last played (not requested)"
+          "detail": "20/20 teams: 20 fetched"
         },
         {
           "name": "pitchapi players",
@@ -71,7 +71,7 @@
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "1 new result(s); PitchAPI 1 new / 9 re-read / 120 untouched; footballdata.io 0 club(s) refreshed"
+          "detail": "0 new result(s); PitchAPI 0 new / 9 re-read / 121 untouched; footballdata.io 20 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -98,16 +98,16 @@
         "cards_not_reconciled": 25
       },
       "updates": {
-        "new_results": 1,
+        "new_results": 0,
         "pitchapi_matches": {
           "finished": 130,
-          "new": 1,
+          "new": 0,
           "refreshed": 9,
-          "unchanged": 120
+          "unchanged": 121
         },
         "footballdata_io": {
-          "fetched": 0,
-          "reused": 20
+          "fetched": 20,
+          "reused": 0
         }
       }
     },
@@ -2450,7 +2450,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -4603,7 +4603,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -6787,7 +6787,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 31
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -8593,7 +8593,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -10081,12 +10081,12 @@
         "possession": 54.8,
         "possession_matches": 13,
         "possession_source": "pitchapi",
-        "xg_for": 18.08,
-        "shots_per_match": 12.75,
-        "shots_on_target_per_match": 4.42,
-        "corners_per_match": 5.67,
-        "fouls_per_match": 10.83,
-        "cards_per_match": 2.17
+        "xg_for": 19.2,
+        "shots_per_match": 12.46,
+        "shots_on_target_per_match": 4.38,
+        "corners_per_match": 5.31,
+        "fouls_per_match": 10.62,
+        "cards_per_match": 2.15
       },
       "formation": {
         "formations": [
@@ -10461,16 +10461,16 @@
               "is_current": true
             },
             "summary": {
-              "matches_played": 12,
+              "matches_played": 13,
               "wins": 2,
-              "draws": 5,
+              "draws": 6,
               "losses": 5,
-              "goals_for": 12,
-              "goals_against": 15,
+              "goals_for": 13,
+              "goals_against": 16,
               "goal_difference": -3,
-              "win_percentage": 17,
-              "draw_percentage": 42,
-              "loss_percentage": 42,
+              "win_percentage": 15,
+              "draw_percentage": 46,
+              "loss_percentage": 38,
               "points_per_game": 0.92
             },
             "home_away": {
@@ -10484,9 +10484,9 @@
                 "points_per_game": 0.83
               },
               "away": {
-                "matches_played": 6,
+                "matches_played": 7,
                 "wins": 1,
-                "draws": 3,
+                "draws": 4,
                 "losses": 2,
                 "goals_for": null,
                 "goals_against": null,
@@ -10495,99 +10495,99 @@
             },
             "goals": {
               "for_per_match": 1,
-              "against_per_match": 1.25,
-              "total_goals_per_match": 2.25,
+              "against_per_match": 1.23,
+              "total_goals_per_match": 2.23,
               "over_0_5_percentage": 92,
-              "over_1_5_percentage": 67,
-              "over_2_5_percentage": 33,
-              "over_3_5_percentage": 17,
-              "over_4_5_percentage": 17,
+              "over_1_5_percentage": 69,
+              "over_2_5_percentage": 31,
+              "over_3_5_percentage": 15,
+              "over_4_5_percentage": 15,
               "over_5_5_percentage": 0,
               "under_0_5_percentage": 8,
-              "under_1_5_percentage": 33,
-              "under_2_5_percentage": 67,
-              "under_3_5_percentage": 83,
-              "under_4_5_percentage": 83,
+              "under_1_5_percentage": 31,
+              "under_2_5_percentage": 69,
+              "under_3_5_percentage": 85,
+              "under_4_5_percentage": 85,
               "under_5_5_percentage": 100
             },
             "clean_sheets": {
               "total": 3,
               "home": 1,
               "away": 2,
-              "percentage": 25,
+              "percentage": 23,
               "home_percentage": 17,
-              "away_percentage": 33
+              "away_percentage": 29
             },
             "failed_to_score": {
               "total": 2,
               "home": 0,
               "away": 2,
-              "percentage": 17,
+              "percentage": 15,
               "home_percentage": 0,
-              "away_percentage": 33
+              "away_percentage": 29
             },
             "both_teams_to_score": {
-              "total": 8,
+              "total": 9,
               "home": 5,
-              "away": 3,
-              "percentage": 67,
+              "away": 4,
+              "percentage": 69,
               "home_percentage": 83,
-              "away_percentage": 50
+              "away_percentage": 57
             },
             "corners": {
-              "recorded_matches": 12,
-              "for_total": 68,
-              "against_total": 54,
-              "for_per_match": 5.67,
-              "against_per_match": 4.5,
-              "total_per_match": 10.17,
-              "over_7_5_percentage": 67,
-              "over_8_5_percentage": 57,
-              "over_9_5_percentage": 57,
-              "over_10_5_percentage": 42,
-              "over_11_5_percentage": 42
+              "recorded_matches": 13,
+              "for_total": 69,
+              "against_total": 59,
+              "for_per_match": 5.31,
+              "against_per_match": 4.54,
+              "total_per_match": 9.85,
+              "over_7_5_percentage": 62,
+              "over_8_5_percentage": 54,
+              "over_9_5_percentage": 54,
+              "over_10_5_percentage": 38,
+              "over_11_5_percentage": 38
             },
             "cards": {
-              "for_total": 26,
-              "against_total": 16,
-              "total": 42,
-              "for_per_match": 2.17,
-              "against_per_match": 1.33,
-              "total_per_match": 3.5,
-              "over_1_5_percentage": 83,
-              "over_2_5_percentage": 57,
-              "over_3_5_percentage": 50,
-              "over_4_5_percentage": 33
+              "for_total": 28,
+              "against_total": 17,
+              "total": 45,
+              "for_per_match": 2.15,
+              "against_per_match": 1.31,
+              "total_per_match": 3.46,
+              "over_1_5_percentage": 85,
+              "over_2_5_percentage": 62,
+              "over_3_5_percentage": 46,
+              "over_4_5_percentage": 31
             },
             "shots": {
-              "recorded_matches": 12,
-              "shots_total": 153,
-              "shots_per_match": 12.75,
-              "shots_on_target_total": 53,
-              "shots_on_target_per_match": 4.42,
+              "recorded_matches": 13,
+              "shots_total": 162,
+              "shots_per_match": 12.46,
+              "shots_on_target_total": 57,
+              "shots_on_target_per_match": 4.38,
               "shot_conversion_rate": 8
             },
             "xg": {
-              "xg_for": 18.08,
-              "xg_against": 17.92,
-              "xg_for_per_match": 1.51,
-              "xg_against_per_match": 1.49
+              "xg_for": 19.2,
+              "xg_against": 19.12,
+              "xg_for_per_match": 1.48,
+              "xg_against_per_match": 1.47
             },
             "possession": {
-              "average": 56,
+              "average": 55,
               "home_average": 59,
-              "away_average": 53
+              "away_average": 51
             },
             "fouls": {
-              "committed_total": 130,
-              "committed_per_match": 10.83,
-              "against_total": 109,
-              "against_per_match": 9.08
+              "committed_total": 138,
+              "committed_per_match": 10.62,
+              "against_total": 124,
+              "against_per_match": 9.54
             },
             "goal_timing": {
               "scored": {
                 "0_15": 1,
-                "16_30": 3,
+                "16_30": 4,
                 "31_45": 2,
                 "46_60": 2,
                 "61_75": 2,
@@ -10597,48 +10597,48 @@
                 "0_15": 1,
                 "16_30": 1,
                 "31_45": 3,
-                "46_60": 3,
+                "46_60": 4,
                 "61_75": 2,
                 "76_90": 5
               }
             },
             "form": {
-              "overall": "lllddlwwdddl",
+              "overall": "lllddlwwdddld",
               "home": "lldwdl",
-              "away": "ldlwdd"
+              "away": "ldlwddd"
             },
             "set_pieces": {
               "throw_ins": {
                 "per_match": 18.08,
                 "home_per_match": 19,
-                "away_per_match": 17.17,
-                "match_total_per_match": 35.83
+                "away_per_match": 17.29,
+                "match_total_per_match": 35.77
               },
               "free_kicks": {
-                "per_match": 10.92,
+                "per_match": 11.54,
                 "home_per_match": 11.83,
-                "away_per_match": 10,
-                "match_total_per_match": 23.42
+                "away_per_match": 11.29,
+                "match_total_per_match": 24.08
               },
               "goal_kicks": {
-                "per_match": 7.58,
+                "per_match": 7.38,
                 "home_per_match": 7.67,
-                "away_per_match": 7.5,
-                "match_total_per_match": 14.08
+                "away_per_match": 7.14,
+                "match_total_per_match": 13.85
               }
             },
             "offsides": {
-              "team_per_match": 1.83,
-              "match_total_per_match": 3.92,
-              "over_2_5_percentage": 75,
-              "over_3_5_percentage": 50,
-              "over_4_5_percentage": 25
+              "team_per_match": 2.08,
+              "match_total_per_match": 4.23,
+              "over_2_5_percentage": 77,
+              "over_3_5_percentage": 54,
+              "over_4_5_percentage": 31
             },
             "goal_timing_minutes": {
               "scored": {
                 "min_0_10": 0,
                 "min_11_20": 2,
-                "min_21_30": 2,
+                "min_21_30": 3,
                 "min_31_40": 1,
                 "min_41_50": 1,
                 "min_51_60": 2,
@@ -10652,7 +10652,7 @@
                 "min_21_30": 1,
                 "min_31_40": 2,
                 "min_41_50": 2,
-                "min_51_60": 2,
+                "min_51_60": 3,
                 "min_61_70": 1,
                 "min_71_80": 3,
                 "min_81_90": 3
@@ -10662,7 +10662,7 @@
               "match_total_goals": {
                 "exactly_0": 1,
                 "exactly_1": 3,
-                "exactly_2": 4,
+                "exactly_2": 5,
                 "exactly_3": 2,
                 "exactly_4": 0,
                 "exactly_5": 2,
@@ -10671,21 +10671,21 @@
               },
               "team_goals": {
                 "exactly_0": 2,
-                "exactly_1": 8,
+                "exactly_1": 9,
                 "exactly_2": 2,
                 "exactly_3": 0
               }
             },
             "special_markets": {
-              "team_with_most_corners_win_percentage": 67,
-              "most_goals_in_1st_half_percentage": 33,
-              "most_goals_in_2nd_half_percentage": 42,
-              "most_corners_in_1st_half_percentage": 30,
-              "most_corners_in_2nd_half_percentage": 50,
+              "team_with_most_corners_win_percentage": 62,
+              "most_goals_in_1st_half_percentage": 31,
+              "most_goals_in_2nd_half_percentage": 38,
+              "most_corners_in_1st_half_percentage": 27,
+              "most_corners_in_2nd_half_percentage": 45,
               "btts_and_win_percentage": 0,
-              "btts_and_draw_percentage": 33,
-              "btts_and_lose_percentage": 33,
-              "over_2_5_and_btts_percentage": 33
+              "btts_and_draw_percentage": 38,
+              "btts_and_lose_percentage": 31,
+              "over_2_5_and_btts_percentage": 31
             },
             "penalties": {
               "won": 1,
@@ -10695,7 +10695,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -12960,7 +12960,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -14894,7 +14894,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -17096,10 +17096,10 @@
             },
             "set_pieces": {
               "throw_ins": {
-                "per_match": 17.23,
+                "per_match": 17.31,
                 "home_per_match": 16.5,
-                "away_per_match": 17.86,
-                "match_total_per_match": 32.77
+                "away_per_match": 18,
+                "match_total_per_match": 32.85
               },
               "free_kicks": {
                 "per_match": 13.92,
@@ -17182,7 +17182,7 @@
               "won_per_match": 0.15,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -19085,7 +19085,7 @@
                 "per_match": 18,
                 "home_per_match": 18.29,
                 "away_per_match": 17.67,
-                "match_total_per_match": 36.77
+                "match_total_per_match": 36.85
               },
               "free_kicks": {
                 "per_match": 12.77,
@@ -19168,7 +19168,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -21381,7 +21381,7 @@
               "won_per_match": 0.23,
               "match_with_penalty_percentage": 31
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -22976,12 +22976,12 @@
         "possession": 63.2,
         "possession_matches": 13,
         "possession_source": "pitchapi",
-        "xg_for": 21.26,
-        "shots_per_match": 15.17,
-        "shots_on_target_per_match": 4.67,
-        "corners_per_match": 7.33,
-        "fouls_per_match": 13.67,
-        "cards_per_match": 2
+        "xg_for": 22.46,
+        "shots_per_match": 14.92,
+        "shots_on_target_per_match": 4.38,
+        "corners_per_match": 7.15,
+        "fouls_per_match": 13.77,
+        "cards_per_match": 1.92
       },
       "formation": {
         "formations": [
@@ -23391,27 +23391,27 @@
               "is_current": true
             },
             "summary": {
-              "matches_played": 12,
+              "matches_played": 13,
               "wins": 5,
-              "draws": 3,
+              "draws": 4,
               "losses": 4,
-              "goals_for": 14,
-              "goals_against": 11,
+              "goals_for": 15,
+              "goals_against": 12,
               "goal_difference": 3,
-              "win_percentage": 42,
-              "draw_percentage": 25,
-              "loss_percentage": 33,
-              "points_per_game": 1.5
+              "win_percentage": 38,
+              "draw_percentage": 31,
+              "loss_percentage": 31,
+              "points_per_game": 1.46
             },
             "home_away": {
               "home": {
-                "matches_played": 6,
+                "matches_played": 7,
                 "wins": 3,
-                "draws": 1,
+                "draws": 2,
                 "losses": 2,
                 "goals_for": null,
                 "goals_against": null,
-                "points_per_game": 1.67
+                "points_per_game": 1.57
               },
               "away": {
                 "matches_played": 6,
@@ -23424,19 +23424,19 @@
               }
             },
             "goals": {
-              "for_per_match": 1.17,
+              "for_per_match": 1.15,
               "against_per_match": 0.92,
               "total_goals_per_match": 2.08,
-              "over_0_5_percentage": 83,
-              "over_1_5_percentage": 75,
-              "over_2_5_percentage": 25,
-              "over_3_5_percentage": 17,
+              "over_0_5_percentage": 85,
+              "over_1_5_percentage": 77,
+              "over_2_5_percentage": 23,
+              "over_3_5_percentage": 15,
               "over_4_5_percentage": 8,
               "over_5_5_percentage": 0,
-              "under_0_5_percentage": 17,
-              "under_1_5_percentage": 25,
-              "under_2_5_percentage": 75,
-              "under_3_5_percentage": 83,
+              "under_0_5_percentage": 15,
+              "under_1_5_percentage": 23,
+              "under_2_5_percentage": 77,
+              "under_3_5_percentage": 85,
               "under_4_5_percentage": 92,
               "under_5_5_percentage": 100
             },
@@ -23444,88 +23444,88 @@
               "total": 6,
               "home": 3,
               "away": 3,
-              "percentage": 50,
-              "home_percentage": 50,
+              "percentage": 46,
+              "home_percentage": 43,
               "away_percentage": 50
             },
             "failed_to_score": {
               "total": 5,
               "home": 2,
               "away": 3,
-              "percentage": 42,
-              "home_percentage": 33,
+              "percentage": 38,
+              "home_percentage": 29,
               "away_percentage": 50
             },
             "both_teams_to_score": {
-              "total": 3,
-              "home": 2,
+              "total": 4,
+              "home": 3,
               "away": 1,
-              "percentage": 25,
-              "home_percentage": 33,
+              "percentage": 31,
+              "home_percentage": 43,
               "away_percentage": 17
             },
             "corners": {
-              "recorded_matches": 12,
-              "for_total": 88,
-              "against_total": 48,
-              "for_per_match": 7.33,
-              "against_per_match": 4,
-              "total_per_match": 11.33,
-              "over_7_5_percentage": 92,
-              "over_8_5_percentage": 75,
-              "over_9_5_percentage": 75,
-              "over_10_5_percentage": 50,
-              "over_11_5_percentage": 42
+              "recorded_matches": 13,
+              "for_total": 93,
+              "against_total": 49,
+              "for_per_match": 7.15,
+              "against_per_match": 3.77,
+              "total_per_match": 10.92,
+              "over_7_5_percentage": 85,
+              "over_8_5_percentage": 69,
+              "over_9_5_percentage": 69,
+              "over_10_5_percentage": 46,
+              "over_11_5_percentage": 38
             },
             "cards": {
-              "for_total": 24,
-              "against_total": 30,
-              "total": 54,
-              "for_per_match": 2,
-              "against_per_match": 2.5,
-              "total_per_match": 4.5,
+              "for_total": 25,
+              "against_total": 32,
+              "total": 57,
+              "for_per_match": 1.92,
+              "against_per_match": 2.46,
+              "total_per_match": 4.38,
               "over_1_5_percentage": 100,
-              "over_2_5_percentage": 83,
-              "over_3_5_percentage": 67,
-              "over_4_5_percentage": 42
+              "over_2_5_percentage": 85,
+              "over_3_5_percentage": 62,
+              "over_4_5_percentage": 38
             },
             "shots": {
-              "recorded_matches": 12,
-              "shots_total": 182,
-              "shots_per_match": 15.17,
-              "shots_on_target_total": 56,
-              "shots_on_target_per_match": 4.67,
+              "recorded_matches": 13,
+              "shots_total": 194,
+              "shots_per_match": 14.92,
+              "shots_on_target_total": 57,
+              "shots_on_target_per_match": 4.38,
               "shot_conversion_rate": 8
             },
             "xg": {
-              "xg_for": 21.26,
-              "xg_against": 14.85,
-              "xg_for_per_match": 1.77,
-              "xg_against_per_match": 1.24
+              "xg_for": 22.46,
+              "xg_against": 15.97,
+              "xg_for_per_match": 1.73,
+              "xg_against_per_match": 1.23
             },
             "possession": {
-              "average": 64,
-              "home_average": 65,
+              "average": 63,
+              "home_average": 64,
               "away_average": 63
             },
             "fouls": {
-              "committed_total": 164,
-              "committed_per_match": 13.67,
-              "against_total": 156,
-              "against_per_match": 13
+              "committed_total": 179,
+              "committed_per_match": 13.77,
+              "against_total": 164,
+              "against_per_match": 12.62
             },
             "goal_timing": {
               "scored": {
                 "0_15": 2,
                 "16_30": 1,
                 "31_45": 1,
-                "46_60": 2,
+                "46_60": 3,
                 "61_75": 2,
                 "76_90": 6
               },
               "conceded": {
                 "0_15": 1,
-                "16_30": 0,
+                "16_30": 1,
                 "31_45": 2,
                 "46_60": 2,
                 "61_75": 4,
@@ -23533,36 +23533,36 @@
               }
             },
             "form": {
-              "overall": "llddldwwwlww",
-              "home": "ldlwww",
+              "overall": "llddldwwwlwwd",
+              "home": "ldlwwwd",
               "away": "lddwlw"
             },
             "set_pieces": {
               "throw_ins": {
-                "per_match": 17.25,
-                "home_per_match": 16.17,
+                "per_match": 17.23,
+                "home_per_match": 16.29,
                 "away_per_match": 18.33,
-                "match_total_per_match": 31.33
+                "match_total_per_match": 31.62
               },
               "free_kicks": {
-                "per_match": 14.67,
-                "home_per_match": 13.17,
+                "per_match": 14.54,
+                "home_per_match": 13.14,
                 "away_per_match": 16.17,
-                "match_total_per_match": 30.75
+                "match_total_per_match": 30.85
               },
               "goal_kicks": {
-                "per_match": 5.83,
-                "home_per_match": 3.83,
+                "per_match": 5.85,
+                "home_per_match": 4.14,
                 "away_per_match": 7.83,
-                "match_total_per_match": 14.92
+                "match_total_per_match": 14.62
               }
             },
             "offsides": {
-              "team_per_match": 2.33,
-              "match_total_per_match": 3.92,
+              "team_per_match": 2.38,
+              "match_total_per_match": 4.23,
               "over_2_5_percentage": 100,
-              "over_3_5_percentage": 33,
-              "over_4_5_percentage": 25
+              "over_3_5_percentage": 38,
+              "over_4_5_percentage": 31
             },
             "goal_timing_minutes": {
               "scored": {
@@ -23571,7 +23571,7 @@
                 "min_21_30": 1,
                 "min_31_40": 1,
                 "min_41_50": 0,
-                "min_51_60": 2,
+                "min_51_60": 3,
                 "min_61_70": 1,
                 "min_71_80": 2,
                 "min_81_90": 5
@@ -23579,7 +23579,7 @@
               "conceded": {
                 "min_0_10": 0,
                 "min_11_20": 1,
-                "min_21_30": 0,
+                "min_21_30": 1,
                 "min_31_40": 1,
                 "min_41_50": 3,
                 "min_51_60": 0,
@@ -23592,7 +23592,7 @@
               "match_total_goals": {
                 "exactly_0": 2,
                 "exactly_1": 1,
-                "exactly_2": 6,
+                "exactly_2": 7,
                 "exactly_3": 1,
                 "exactly_4": 1,
                 "exactly_5": 1,
@@ -23601,21 +23601,21 @@
               },
               "team_goals": {
                 "exactly_0": 5,
-                "exactly_1": 1,
+                "exactly_1": 2,
                 "exactly_2": 5,
                 "exactly_3": 1
               }
             },
             "special_markets": {
-              "team_with_most_corners_win_percentage": 57,
+              "team_with_most_corners_win_percentage": 62,
               "most_goals_in_1st_half_percentage": 8,
-              "most_goals_in_2nd_half_percentage": 50,
-              "most_corners_in_1st_half_percentage": 25,
-              "most_corners_in_2nd_half_percentage": 50,
+              "most_goals_in_2nd_half_percentage": 46,
+              "most_corners_in_1st_half_percentage": 23,
+              "most_corners_in_2nd_half_percentage": 46,
               "btts_and_win_percentage": 8,
-              "btts_and_draw_percentage": 8,
+              "btts_and_draw_percentage": 15,
               "btts_and_lose_percentage": 8,
-              "over_2_5_and_btts_percentage": 17
+              "over_2_5_and_btts_percentage": 15
             },
             "penalties": {
               "won": 0,
@@ -23625,7 +23625,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -25999,11 +25999,11 @@
               }
             },
             "offsides": {
-              "team_per_match": 1.42,
-              "match_total_per_match": 3.83,
-              "over_2_5_percentage": 83,
-              "over_3_5_percentage": 50,
-              "over_4_5_percentage": 33
+              "team_per_match": 1.31,
+              "match_total_per_match": 3.54,
+              "over_2_5_percentage": 77,
+              "over_3_5_percentage": 46,
+              "over_4_5_percentage": 31
             },
             "goal_timing_minutes": {
               "scored": {
@@ -26066,7 +26066,7 @@
               "won_per_match": 0.15,
               "match_with_penalty_percentage": 15
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -28008,7 +28008,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -30171,7 +30171,7 @@
               "won_per_match": 0.15,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -31951,10 +31951,10 @@
               }
             },
             "offsides": {
-              "team_per_match": 1.58,
-              "match_total_per_match": 3,
-              "over_2_5_percentage": 67,
-              "over_3_5_percentage": 25,
+              "team_per_match": 1.46,
+              "match_total_per_match": 2.77,
+              "over_2_5_percentage": 62,
+              "over_3_5_percentage": 23,
               "over_4_5_percentage": 8
             },
             "goal_timing_minutes": {
@@ -32018,7 +32018,7 @@
               "won_per_match": 0.15,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -34309,7 +34309,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 8
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -36581,7 +36581,7 @@
               "won_per_match": 0.15,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -38800,7 +38800,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -40952,7 +40952,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 15
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
@@ -43210,7 +43210,7 @@
               "won_per_match": 0.08,
               "match_with_penalty_percentage": 23
             },
-            "last_updated": "2026-12-03 21:00:21"
+            "last_updated": "2026-12-05 03:00:23"
           }
         }
       }
