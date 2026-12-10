@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season_start": "2026-08-21",
-  "updated_at": "2026-12-09T06:54:36+00:00",
+  "updated_at": "2026-12-10T10:34:47+00:00",
   "results": {
     "560542": {
       "date": "2026-08-21",
@@ -124589,7 +124589,7 @@
   },
   "io_stats": {
     "57": {
-      "fetched_at": "2026-12-08T07:48:14+00:00",
+      "fetched_at": "2026-12-10T10:34:34+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -124848,11 +124848,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 7
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "58": {
-      "fetched_at": "2026-12-08T07:48:15+00:00",
+      "fetched_at": "2026-12-10T10:34:34+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -125111,11 +125111,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 7
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "61": {
-      "fetched_at": "2026-12-08T07:48:15+00:00",
+      "fetched_at": "2026-12-10T10:34:35+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -125374,11 +125374,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 28
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "62": {
-      "fetched_at": "2026-12-08T07:48:16+00:00",
+      "fetched_at": "2026-12-10T10:34:36+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -125570,11 +125570,11 @@
           }
         },
         "offsides": {
-          "team_per_match": 1.77,
-          "match_total_per_match": 2.54,
-          "over_2_5_percentage": 38,
-          "over_3_5_percentage": 31,
-          "over_4_5_percentage": 15
+          "team_per_match": 1.64,
+          "match_total_per_match": 2.36,
+          "over_2_5_percentage": 36,
+          "over_3_5_percentage": 28,
+          "over_4_5_percentage": 14
         },
         "goal_timing_minutes": {
           "scored": {
@@ -125637,11 +125637,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 0
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "63": {
-      "fetched_at": "2026-12-08T07:48:17+00:00",
+      "fetched_at": "2026-12-10T10:34:36+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -125833,11 +125833,11 @@
           }
         },
         "offsides": {
-          "team_per_match": 2.08,
-          "match_total_per_match": 4.23,
-          "over_2_5_percentage": 77,
-          "over_3_5_percentage": 54,
-          "over_4_5_percentage": 31
+          "team_per_match": 1.93,
+          "match_total_per_match": 3.93,
+          "over_2_5_percentage": 71,
+          "over_3_5_percentage": 50,
+          "over_4_5_percentage": 28
         },
         "goal_timing_minutes": {
           "scored": {
@@ -125900,11 +125900,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 7
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "64": {
-      "fetched_at": "2026-12-08T07:48:17+00:00",
+      "fetched_at": "2026-12-10T10:34:38+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -126163,11 +126163,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 21
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "65": {
-      "fetched_at": "2026-12-08T07:48:18+00:00",
+      "fetched_at": "2026-12-10T10:34:39+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -126426,11 +126426,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 14
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "66": {
-      "fetched_at": "2026-12-08T07:48:18+00:00",
+      "fetched_at": "2026-12-10T10:34:39+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -126555,14 +126555,14 @@
         },
         "shots": {
           "recorded_matches": 14,
-          "shots_total": 265,
-          "shots_per_match": 18.93,
+          "shots_total": 266,
+          "shots_per_match": 19,
           "shots_on_target_total": 78,
           "shots_on_target_per_match": 5.57,
           "shot_conversion_rate": 7
         },
         "xg": {
-          "xg_for": 27.83,
+          "xg_for": 27.9,
           "xg_against": 21.62,
           "xg_for_per_match": 1.99,
           "xg_against_per_match": 1.54
@@ -126689,11 +126689,11 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 28
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "67": {
-      "fetched_at": "2026-12-08T07:48:19+00:00",
+      "fetched_at": "2026-12-10T10:34:40+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -126818,16 +126818,16 @@
         },
         "shots": {
           "recorded_matches": 14,
-          "shots_total": 171,
-          "shots_per_match": 12.21,
-          "shots_on_target_total": 47,
-          "shots_on_target_per_match": 3.36,
-          "shot_conversion_rate": 11
+          "shots_total": 172,
+          "shots_per_match": 12.29,
+          "shots_on_target_total": 48,
+          "shots_on_target_per_match": 3.43,
+          "shot_conversion_rate": 10
         },
         "xg": {
-          "xg_for": 18.74,
+          "xg_for": 18.88,
           "xg_against": 23.84,
-          "xg_for_per_match": 1.34,
+          "xg_for_per_match": 1.35,
           "xg_against_per_match": 1.7
         },
         "possession": {
@@ -126869,7 +126869,7 @@
             "per_match": 18.57,
             "home_per_match": 19.25,
             "away_per_match": 17.67,
-            "match_total_per_match": 37
+            "match_total_per_match": 37.07
           },
           "free_kicks": {
             "per_match": 12.93,
@@ -126881,7 +126881,7 @@
             "per_match": 9.36,
             "home_per_match": 8.38,
             "away_per_match": 10.67,
-            "match_total_per_match": 17.07
+            "match_total_per_match": 17.14
           }
         },
         "offsides": {
@@ -126952,11 +126952,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 28
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "71": {
-      "fetched_at": "2026-12-08T07:48:20+00:00",
+      "fetched_at": "2026-12-10T10:34:41+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -127089,9 +127089,9 @@
         },
         "xg": {
           "xg_for": 16.57,
-          "xg_against": 23.43,
+          "xg_against": 23.56,
           "xg_for_per_match": 1.18,
-          "xg_against_per_match": 1.67
+          "xg_against_per_match": 1.68
         },
         "possession": {
           "average": 42,
@@ -127129,10 +127129,10 @@
         },
         "set_pieces": {
           "throw_ins": {
-            "per_match": 18.5,
+            "per_match": 18.57,
             "home_per_match": 21.17,
-            "away_per_match": 16.5,
-            "match_total_per_match": 38.71
+            "away_per_match": 16.63,
+            "match_total_per_match": 38.79
           },
           "free_kicks": {
             "per_match": 13.5,
@@ -127141,10 +127141,10 @@
             "match_total_per_match": 27.86
           },
           "goal_kicks": {
-            "per_match": 7.93,
+            "per_match": 8,
             "home_per_match": 6.33,
-            "away_per_match": 9.13,
-            "match_total_per_match": 13.86
+            "away_per_match": 9.25,
+            "match_total_per_match": 13.93
           }
         },
         "offsides": {
@@ -127215,11 +127215,11 @@
           "won_per_match": 0.29,
           "match_with_penalty_percentage": 36
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "73": {
-      "fetched_at": "2026-12-08T07:48:20+00:00",
+      "fetched_at": "2026-12-10T10:34:42+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -127478,11 +127478,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 0
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "322": {
-      "fetched_at": "2026-12-08T07:48:21+00:00",
+      "fetched_at": "2026-12-10T10:34:42+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -127741,11 +127741,11 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 14
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "341": {
-      "fetched_at": "2026-12-08T07:48:22+00:00",
+      "fetched_at": "2026-12-10T10:34:43+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -128004,11 +128004,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 7
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "349": {
-      "fetched_at": "2026-12-08T07:48:22+00:00",
+      "fetched_at": "2026-12-10T10:34:43+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -128267,11 +128267,11 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 21
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "351": {
-      "fetched_at": "2026-12-08T07:48:23+00:00",
+      "fetched_at": "2026-12-10T10:34:44+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -128530,11 +128530,11 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 21
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "354": {
-      "fetched_at": "2026-12-08T07:48:23+00:00",
+      "fetched_at": "2026-12-10T10:34:45+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -128793,11 +128793,11 @@
           "won_per_match": 0.07,
           "match_with_penalty_percentage": 7
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "397": {
-      "fetched_at": "2026-12-08T07:48:24+00:00",
+      "fetched_at": "2026-12-10T10:34:45+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -129056,11 +129056,11 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 21
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "402": {
-      "fetched_at": "2026-12-08T07:48:25+00:00",
+      "fetched_at": "2026-12-10T10:34:46+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -129319,11 +129319,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 28
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "1044": {
-      "fetched_at": "2026-12-08T07:48:25+00:00",
+      "fetched_at": "2026-12-10T10:34:47+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -129582,11 +129582,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 14
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     },
     "1076": {
-      "fetched_at": "2026-12-08T07:48:26+00:00",
+      "fetched_at": "2026-12-10T10:34:47+00:00",
       "played": 14,
       "data": {
         "team": {
@@ -129719,7 +129719,7 @@
         },
         "xg": {
           "xg_for": 18.43,
-          "xg_against": 25.18,
+          "xg_against": 25.24,
           "xg_for_per_match": 1.32,
           "xg_against_per_match": 1.8
         },
@@ -129845,7 +129845,7 @@
           "won_per_match": 0.14,
           "match_with_penalty_percentage": 28
         },
-        "last_updated": "2026-12-08 07:00:29"
+        "last_updated": "2026-12-10 10:00:26"
       }
     }
   },
