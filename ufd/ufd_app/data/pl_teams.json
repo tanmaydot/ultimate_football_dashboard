@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-10T10:34:47+00:00",
+    "generated_at": "2026-12-11T11:39:40+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -66,7 +66,7 @@
         {
           "name": "history",
           "ok": true,
-          "detail": "results stored 140, last match date 2026-12-06, pitch matches stored 140, team snapshots 354, player snapshots 3585"
+          "detail": "results stored 140, last match date 2026-12-06, pitch matches stored 140, team snapshots 354, player snapshots 3586"
         },
         {
           "name": "updated this run",
@@ -116,7 +116,7 @@
       "last_match_date": "2026-12-06",
       "pitch_matches_stored": 140,
       "team_snapshots": 354,
-      "player_snapshots": 3585
+      "player_snapshots": 3586
     }
   },
   "standings": [
@@ -2450,7 +2450,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -4603,7 +4603,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -6787,7 +6787,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -8593,7 +8593,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -10695,7 +10695,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -12961,7 +12961,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -14895,7 +14895,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -17183,7 +17183,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -19169,7 +19169,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -20685,6 +20685,58 @@
             }
           },
           {
+            "id": 304718,
+            "name": "Archie Lightfoot",
+            "position": null,
+            "nationality": "England",
+            "date_of_birth": "2008-01-01",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": null,
+              "matched": false,
+              "shirt_number": null,
+              "appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": null,
+              "injured": false,
+              "image": null,
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 0,
+                "shots": 0,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 0,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 0,
+                "dispossessed": 0,
+                "duels": 0,
+                "duels_won": 0,
+                "dribble_attempts": 0,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 0,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0,
+                "xa": 0
+              }
+            }
+          },
+          {
             "id": 304337,
             "name": "Joe Cowan",
             "position": null,
@@ -21088,6 +21140,13 @@
               "nationality": "Ivory Coast"
             },
             {
+              "id": 304718,
+              "name": "Archie Lightfoot",
+              "position": null,
+              "dateOfBirth": "2008-01-01",
+              "nationality": "England"
+            },
+            {
               "id": 304337,
               "name": "Joe Cowan",
               "position": null,
@@ -21382,7 +21441,7 @@
               "won_per_match": 0.29,
               "match_with_penalty_percentage": 36
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -23626,7 +23685,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -26067,7 +26126,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -28009,7 +28068,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -30173,7 +30232,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -32079,7 +32138,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -34370,7 +34429,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -36642,7 +36701,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -38861,7 +38920,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -41013,7 +41072,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
@@ -43271,7 +43330,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-10 10:00:26"
+            "last_updated": "2026-12-11 11:00:26"
           }
         }
       }
