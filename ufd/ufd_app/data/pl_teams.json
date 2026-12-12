@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-11T11:39:40+00:00",
+    "generated_at": "2026-12-12T11:55:06+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -2450,7 +2450,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -4603,7 +4603,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -6787,7 +6787,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -8593,7 +8593,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -10695,7 +10695,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -12961,7 +12961,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -14895,7 +14895,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -17183,7 +17183,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -19169,7 +19169,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -21441,7 +21441,7 @@
               "won_per_match": 0.29,
               "match_with_penalty_percentage": 36
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -23685,7 +23685,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -26126,7 +26126,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -28068,7 +28068,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -30232,7 +30232,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -32138,7 +32138,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -34429,7 +34429,7 @@
               "won_per_match": 0.07,
               "match_with_penalty_percentage": 7
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -36701,7 +36701,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 21
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -38920,7 +38920,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -41072,7 +41072,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 14
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
@@ -43330,7 +43330,7 @@
               "won_per_match": 0.14,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-11 11:00:26"
+            "last_updated": "2026-12-12 11:00:25"
           }
         }
       }
