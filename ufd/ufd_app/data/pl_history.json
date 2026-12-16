@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season_start": "2026-08-21",
-  "updated_at": "2026-12-15T16:07:56+00:00",
+  "updated_at": "2026-12-16T09:55:21+00:00",
   "results": {
     "560542": {
       "date": "2026-08-21",
@@ -1193,6 +1193,14 @@
       "away": 66,
       "home_goals": 2,
       "away_goals": 1,
+      "matchday": 15
+    },
+    "560684": {
+      "date": "2026-12-14",
+      "home": 322,
+      "away": 73,
+      "home_goals": 2,
+      "away_goals": 0,
       "matchday": 15
     }
   },
@@ -4522,6 +4530,20 @@
         "goals_against": 14,
         "goal_difference": 7,
         "clean_sheets": 5,
+        "possession": 32.0
+      },
+      {
+        "date": "2026-12-16",
+        "position": 6,
+        "played": 15,
+        "won": 6,
+        "draw": 6,
+        "lost": 3,
+        "points": 24,
+        "goals_for": 21,
+        "goals_against": 14,
+        "goal_difference": 7,
+        "clean_sheets": 6,
         "possession": 32.0
       }
     ],
@@ -249301,7 +249323,7 @@
   "meta": {
     "pitchapi_league_id": "l_4WFCIZ",
     "io_directory": {
-      "fetched_at": "2026-12-09T06:54:36+00:00",
+      "fetched_at": "2026-12-16T09:55:21+00:00",
       "league_id": 15,
       "season_id": 103535,
       "teams": [
@@ -249323,7 +249345,7 @@
           "standing": {
             "table_position": 1,
             "performance_rank": 1,
-            "risk": 54
+            "risk": 60
           },
           "stadium": {
             "name": null,
@@ -249349,39 +249371,13 @@
           "standing": {
             "table_position": 2,
             "performance_rank": 2,
-            "risk": 86
+            "risk": 100
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1880"
-        },
-        {
-          "team_id": 135,
-          "team_name": "Liverpool FC",
-          "team_name_clean": "Liverpool",
-          "team_name_english": "Liverpool FC",
-          "short_name": "liverpool-fc",
-          "full_name": "Liverpool FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/liverpool-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 3,
-            "performance_rank": 3,
-            "risk": 71
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1892"
         },
         {
           "team_id": 180,
@@ -249399,9 +249395,9 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 4,
-            "performance_rank": 4,
-            "risk": 64
+            "table_position": 3,
+            "performance_rank": 3,
+            "risk": 60
           },
           "stadium": {
             "name": null,
@@ -249410,14 +249406,14 @@
           "founded": "1901"
         },
         {
-          "team_id": 193,
-          "team_name": "Leeds United FC",
-          "team_name_clean": "Leeds United",
-          "team_name_english": "Leeds United FC",
-          "short_name": "leeds-united-fc",
-          "full_name": "Leeds United FC",
+          "team_id": 135,
+          "team_name": "Liverpool FC",
+          "team_name_clean": "Liverpool",
+          "team_name_english": "Liverpool FC",
+          "short_name": "liverpool-fc",
+          "full_name": "Liverpool FC",
           "country": "England",
-          "team_logo": "https://footballdata.io/img/team/leeds-united-fc.png",
+          "team_logo": "https://footballdata.io/img/team/liverpool-fc.png",
           "season": {
             "season_id": 103535,
             "year": 20262027,
@@ -249425,15 +249421,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 5,
-            "performance_rank": 5,
-            "risk": 64
+            "table_position": 4,
+            "performance_rank": 4,
+            "risk": 67
           },
           "stadium": {
             "name": null,
             "address": null
           },
-          "founded": "1919"
+          "founded": "1892"
         },
         {
           "team_id": 189,
@@ -249451,9 +249447,9 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 6,
-            "performance_rank": 6,
-            "risk": 64
+            "table_position": 5,
+            "performance_rank": 5,
+            "risk": 67
           },
           "stadium": {
             "name": null,
@@ -249462,14 +249458,14 @@
           "founded": "1889"
         },
         {
-          "team_id": 132,
-          "team_name": "AFC Bournemouth",
-          "team_name_clean": "AFC Bournemouth",
-          "team_name_english": "AFC Bournemouth",
-          "short_name": "afc-bournemouth",
-          "full_name": "AFC Bournemouth",
+          "team_id": 193,
+          "team_name": "Leeds United FC",
+          "team_name_clean": "Leeds United",
+          "team_name_english": "Leeds United FC",
+          "short_name": "leeds-united-fc",
+          "full_name": "Leeds United FC",
           "country": "England",
-          "team_logo": "https://footballdata.io/img/team/afc-bournemouth.png",
+          "team_logo": "https://footballdata.io/img/team/leeds-united-fc.png",
           "season": {
             "season_id": 103535,
             "year": 20262027,
@@ -249477,15 +249473,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 7,
-            "performance_rank": 7,
-            "risk": 64
+            "table_position": 6,
+            "performance_rank": 6,
+            "risk": 60
           },
           "stadium": {
             "name": null,
             "address": null
           },
-          "founded": "1899"
+          "founded": "1919"
         },
         {
           "team_id": 136,
@@ -249503,15 +249499,93 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 8,
-            "performance_rank": 8,
-            "risk": 114
+            "table_position": 7,
+            "performance_rank": 7,
+            "risk": 127
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1905"
+        },
+        {
+          "team_id": 142,
+          "team_name": "Aston Villa FC",
+          "team_name_clean": "Aston Villa",
+          "team_name_english": "Aston Villa FC",
+          "short_name": "aston-villa-fc",
+          "full_name": "Aston Villa FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/aston-villa-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 8,
+            "performance_rank": 8,
+            "risk": 113
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1874"
+        },
+        {
+          "team_id": 141,
+          "team_name": "Newcastle United FC",
+          "team_name_clean": "Newcastle United",
+          "team_name_english": "Newcastle United FC",
+          "short_name": "newcastle-united-fc",
+          "full_name": "Newcastle United FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/newcastle-united-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 9,
+            "performance_rank": 9,
+            "risk": 80
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1892"
+        },
+        {
+          "team_id": 132,
+          "team_name": "AFC Bournemouth",
+          "team_name_clean": "AFC Bournemouth",
+          "team_name_english": "AFC Bournemouth",
+          "short_name": "afc-bournemouth",
+          "full_name": "AFC Bournemouth",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/afc-bournemouth.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 10,
+            "performance_rank": 10,
+            "risk": 73
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1899"
         },
         {
           "team_id": 134,
@@ -249529,8 +249603,8 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 9,
-            "performance_rank": 9,
+            "table_position": 11,
+            "performance_rank": 11,
             "risk": 57
           },
           "stadium": {
@@ -249555,67 +249629,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 10,
-            "performance_rank": 10,
-            "risk": 31
+            "table_position": 12,
+            "performance_rank": 12,
+            "risk": 29
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1882"
-        },
-        {
-          "team_id": 141,
-          "team_name": "Newcastle United FC",
-          "team_name_clean": "Newcastle United",
-          "team_name_english": "Newcastle United FC",
-          "short_name": "newcastle-united-fc",
-          "full_name": "Newcastle United FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/newcastle-united-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 11,
-            "performance_rank": 11,
-            "risk": 77
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1892"
-        },
-        {
-          "team_id": 142,
-          "team_name": "Aston Villa FC",
-          "team_name_clean": "Aston Villa",
-          "team_name_english": "Aston Villa FC",
-          "short_name": "aston-villa-fc",
-          "full_name": "Aston Villa FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/aston-villa-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 12,
-            "performance_rank": 12,
-            "risk": 100
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1874"
         },
         {
           "team_id": 128,
@@ -249635,39 +249657,13 @@
           "standing": {
             "table_position": 13,
             "performance_rank": 13,
-            "risk": 54
+            "risk": 53
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1878"
-        },
-        {
-          "team_id": 209,
-          "team_name": "Coventry City FC",
-          "team_name_clean": "Coventry City",
-          "team_name_english": "Coventry City FC",
-          "short_name": "coventry-city-fc",
-          "full_name": "Coventry City FC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/coventry-city-fc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 14,
-            "performance_rank": 14,
-            "risk": 64
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1883"
         },
         {
           "team_id": 182,
@@ -249685,15 +249681,41 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 15,
-            "performance_rank": 15,
-            "risk": 50
+            "table_position": 14,
+            "performance_rank": 14,
+            "risk": 53
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1865"
+        },
+        {
+          "team_id": 209,
+          "team_name": "Coventry City FC",
+          "team_name_clean": "Coventry City",
+          "team_name_english": "Coventry City FC",
+          "short_name": "coventry-city-fc",
+          "full_name": "Coventry City FC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/coventry-city-fc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 15,
+            "performance_rank": 15,
+            "risk": 80
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1883"
         },
         {
           "team_id": 146,
@@ -249713,7 +249735,33 @@
           "standing": {
             "table_position": 16,
             "performance_rank": 16,
-            "risk": 62
+            "risk": 67
+          },
+          "stadium": {
+            "name": null,
+            "address": null
+          },
+          "founded": "1879"
+        },
+        {
+          "team_id": 140,
+          "team_name": "Sunderland AFC",
+          "team_name_clean": "Sunderland",
+          "team_name_english": "Sunderland AFC",
+          "short_name": "sunderland-afc",
+          "full_name": "Sunderland AFC",
+          "country": "England",
+          "team_logo": "https://footballdata.io/img/team/sunderland-afc.png",
+          "season": {
+            "season_id": 103535,
+            "year": 20262027,
+            "label": "2026/2027",
+            "format": "Domestic League"
+          },
+          "standing": {
+            "table_position": 17,
+            "performance_rank": 17,
+            "risk": 20
           },
           "stadium": {
             "name": null,
@@ -249737,9 +249785,9 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 17,
-            "performance_rank": 17,
-            "risk": 100
+            "table_position": 18,
+            "performance_rank": 18,
+            "risk": 107
           },
           "stadium": {
             "name": null,
@@ -249763,41 +249811,15 @@
             "format": "Domestic League"
           },
           "standing": {
-            "table_position": 18,
-            "performance_rank": 18,
-            "risk": 86
+            "table_position": 19,
+            "performance_rank": 19,
+            "risk": 80
           },
           "stadium": {
             "name": null,
             "address": null
           },
           "founded": "1878"
-        },
-        {
-          "team_id": 140,
-          "team_name": "Sunderland AFC",
-          "team_name_clean": "Sunderland",
-          "team_name_english": "Sunderland AFC",
-          "short_name": "sunderland-afc",
-          "full_name": "Sunderland AFC",
-          "country": "England",
-          "team_logo": "https://footballdata.io/img/team/sunderland-afc.png",
-          "season": {
-            "season_id": 103535,
-            "year": 20262027,
-            "label": "2026/2027",
-            "format": "Domestic League"
-          },
-          "standing": {
-            "table_position": 19,
-            "performance_rank": 19,
-            "risk": 15
-          },
-          "stadium": {
-            "name": null,
-            "address": null
-          },
-          "founded": "1879"
         },
         {
           "team_id": 127,
@@ -249817,7 +249839,7 @@
           "standing": {
             "table_position": 20,
             "performance_rank": 20,
-            "risk": 100
+            "risk": 93
           },
           "stadium": {
             "name": null,

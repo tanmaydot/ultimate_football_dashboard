@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-15T16:07:56+00:00",
+    "generated_at": "2026-12-16T09:55:21+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -31,12 +31,12 @@
         {
           "name": "finished matches (clean sheets)",
           "ok": true,
-          "detail": "149 matches, 0 new since the last build"
+          "detail": "150 matches, 1 new since the last build"
         },
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "150 finished: 1 new, 9 read again (1 new, 9 recent), 140 unchanged and not requested"
+          "detail": "150 finished: 0 new, 6 read again (6 recent), 144 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -51,12 +51,12 @@
         {
           "name": "footballdata.io team matching",
           "ok": true,
-          "detail": "20/20 matched (club list from the last week)"
+          "detail": "20/20 matched"
         },
         {
           "name": "footballdata.io team stats",
           "ok": true,
-          "detail": "20/20 teams: 20 fetched"
+          "detail": "20/20 teams: 0 fetched, 20 unchanged since the club last played (not requested)"
         },
         {
           "name": "pitchapi players",
@@ -66,12 +66,12 @@
         {
           "name": "history",
           "ok": true,
-          "detail": "results stored 149, last match date 2026-12-14, pitch matches stored 150, team snapshots 388, player snapshots 3885"
+          "detail": "results stored 150, last match date 2026-12-14, pitch matches stored 150, team snapshots 389, player snapshots 3885"
         },
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "0 new result(s); PitchAPI 1 new / 9 re-read / 140 untouched; footballdata.io 20 club(s) refreshed"
+          "detail": "1 new result(s); PitchAPI 0 new / 6 re-read / 144 untouched; footballdata.io 0 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -99,24 +99,24 @@
         "cards_not_reconciled": 29
       },
       "updates": {
-        "new_results": 0,
+        "new_results": 1,
         "pitchapi_matches": {
           "finished": 150,
-          "new": 1,
-          "refreshed": 9,
-          "unchanged": 140
+          "new": 0,
+          "refreshed": 6,
+          "unchanged": 144
         },
         "footballdata_io": {
-          "fetched": 20,
-          "reused": 0
+          "fetched": 0,
+          "reused": 20
         }
       }
     },
     "history": {
-      "results_stored": 149,
+      "results_stored": 150,
       "last_match_date": "2026-12-14",
       "pitch_matches_stored": 150,
-      "team_snapshots": 388,
+      "team_snapshots": 389,
       "player_snapshots": 3885
     }
   },
@@ -2186,7 +2186,7 @@
             "standing": {
               "table_position": 1,
               "performance_rank": 1,
-              "risk": 54
+              "risk": 60
             },
             "stadium": {
               "name": null,
@@ -4337,9 +4337,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 12,
-              "performance_rank": 12,
-              "risk": 100
+              "table_position": 8,
+              "performance_rank": 8,
+              "risk": 113
             },
             "stadium": {
               "name": null,
@@ -6521,9 +6521,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 8,
-              "performance_rank": 8,
-              "risk": 114
+              "table_position": 7,
+              "performance_rank": 7,
+              "risk": 127
             },
             "stadium": {
               "name": null,
@@ -8329,7 +8329,7 @@
             "standing": {
               "table_position": 13,
               "performance_rank": 13,
-              "risk": 54
+              "risk": 53
             },
             "stadium": {
               "name": null,
@@ -10492,7 +10492,7 @@
             "standing": {
               "table_position": 16,
               "performance_rank": 16,
-              "risk": 62
+              "risk": 67
             },
             "stadium": {
               "name": null,
@@ -12756,9 +12756,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 3,
-              "performance_rank": 3,
-              "risk": 71
+              "table_position": 4,
+              "performance_rank": 4,
+              "risk": 67
             },
             "stadium": {
               "name": null,
@@ -14692,7 +14692,7 @@
             "standing": {
               "table_position": 2,
               "performance_rank": 2,
-              "risk": 86
+              "risk": 100
             },
             "stadium": {
               "name": null,
@@ -16978,9 +16978,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 18,
-              "performance_rank": 18,
-              "risk": 86
+              "table_position": 19,
+              "performance_rank": 19,
+              "risk": 80
             },
             "stadium": {
               "name": null,
@@ -19042,9 +19042,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 11,
-              "performance_rank": 11,
-              "risk": 77
+              "table_position": 9,
+              "performance_rank": 9,
+              "risk": 80
             },
             "stadium": {
               "name": null,
@@ -21333,9 +21333,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 19,
-              "performance_rank": 19,
-              "risk": 15
+              "table_position": 17,
+              "performance_rank": 17,
+              "risk": 20
             },
             "stadium": {
               "name": null,
@@ -23577,9 +23577,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 10,
-              "performance_rank": 10,
-              "risk": 31
+              "table_position": 12,
+              "performance_rank": 12,
+              "risk": 29
             },
             "stadium": {
               "name": null,
@@ -25590,7 +25590,7 @@
         "points": 24,
         "avg_points": 1.6,
         "form": null,
-        "clean_sheets": 5,
+        "clean_sheets": 6,
         "possession": 32.0,
         "possession_matches": 15,
         "possession_source": "pitchapi",
@@ -26018,8 +26018,8 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 9,
-              "performance_rank": 9,
+              "table_position": 11,
+              "performance_rank": 11,
               "risk": 57
             },
             "stadium": {
@@ -27961,9 +27961,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 5,
-              "performance_rank": 5,
-              "risk": 64
+              "table_position": 6,
+              "performance_rank": 6,
+              "risk": 60
             },
             "stadium": {
               "name": null,
@@ -30125,9 +30125,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 17,
-              "performance_rank": 17,
-              "risk": 100
+              "table_position": 18,
+              "performance_rank": 18,
+              "risk": 107
             },
             "stadium": {
               "name": null,
@@ -32031,9 +32031,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 15,
-              "performance_rank": 15,
-              "risk": 50
+              "table_position": 14,
+              "performance_rank": 14,
+              "risk": 53
             },
             "stadium": {
               "name": null,
@@ -34324,7 +34324,7 @@
             "standing": {
               "table_position": 20,
               "performance_rank": 20,
-              "risk": 100
+              "risk": 93
             },
             "stadium": {
               "name": null,
@@ -36594,9 +36594,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 4,
-              "performance_rank": 4,
-              "risk": 64
+              "table_position": 3,
+              "performance_rank": 3,
+              "risk": 60
             },
             "stadium": {
               "name": null,
@@ -38813,9 +38813,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 6,
-              "performance_rank": 6,
-              "risk": 64
+              "table_position": 5,
+              "performance_rank": 5,
+              "risk": 67
             },
             "stadium": {
               "name": null,
@@ -40965,9 +40965,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 7,
-              "performance_rank": 7,
-              "risk": 64
+              "table_position": 10,
+              "performance_rank": 10,
+              "risk": 73
             },
             "stadium": {
               "name": null,
@@ -43223,9 +43223,9 @@
               "format": "Domestic League"
             },
             "standing": {
-              "table_position": 14,
-              "performance_rank": 14,
-              "risk": 64
+              "table_position": 15,
+              "performance_rank": 15,
+              "risk": 80
             },
             "stadium": {
               "name": null,
