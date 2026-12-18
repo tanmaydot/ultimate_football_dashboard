@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-17T02:37:55+00:00",
+    "generated_at": "2026-12-18T01:36:39+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -9,7 +9,7 @@
     "season": {
       "start": "2026-08-21",
       "end": "2027-05-30",
-      "current_matchday": 15
+      "current_matchday": 16
     },
     "report": {
       "stages": [
@@ -36,7 +36,7 @@
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "150 finished: 0 new, 1 read again (1 recent), 149 unchanged and not requested"
+          "detail": "150 finished: 0 new, 0 read again, 150 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -56,22 +56,22 @@
         {
           "name": "footballdata.io team stats",
           "ok": true,
-          "detail": "20/20 teams: 20 fetched"
+          "detail": "20/20 teams: 0 fetched, 20 unchanged since the club last played (not requested)"
         },
         {
           "name": "pitchapi players",
           "ok": false,
-          "detail": "16 players who appeared match nobody in the squad lists: Chelsea FC: Robert Sánchez, Everton FC: Beto, Fulham FC: Macauley Zepa, Manchester City FC: Kaden Braithwaite, Newcastle United FC: Nick Woltemade, Sunderland AFC: Juan Riquelme Angulo"
+          "detail": "12 players who appeared match nobody in the squad lists: Chelsea FC: Robert Sánchez, Everton FC: Beto, Fulham FC: Macauley Zepa, Newcastle United FC: Nick Woltemade, Sunderland AFC: Juan Riquelme Angulo, Tottenham Hotspur FC: Mikey Moore"
         },
         {
           "name": "history",
           "ok": true,
-          "detail": "results stored 150, last match date 2026-12-14, pitch matches stored 150, team snapshots 389, player snapshots 3885"
+          "detail": "results stored 150, last match date 2026-12-14, pitch matches stored 150, team snapshots 389, player snapshots 3892"
         },
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "0 new result(s); PitchAPI 0 new / 1 re-read / 149 untouched; footballdata.io 20 club(s) refreshed"
+          "detail": "0 new result(s); PitchAPI 0 new / 0 re-read / 150 untouched; footballdata.io 0 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -80,17 +80,13 @@
         "Chelsea FC: Robert Sánchez",
         "Everton FC: Beto",
         "Fulham FC: Macauley Zepa",
-        "Manchester City FC: Kaden Braithwaite",
         "Newcastle United FC: Nick Woltemade",
         "Sunderland AFC: Juan Riquelme Angulo",
-        "Sunderland AFC: Timur Tuterov",
         "Tottenham Hotspur FC: Mikey Moore",
-        "Hull City AFC: Matt Crooks",
         "Hull City AFC: Liam Millar",
         "Hull City AFC: Cody Drameh",
         "Ipswich Town FC: Abdul Fatawu",
         "Nottingham Forest FC: Jair Cunha",
-        "Nottingham Forest FC: Ousmane Diomande",
         "Brighton & Hove Albion FC: Promise David",
         "AFC Bournemouth: Junior Kroupi"
       ],
@@ -103,12 +99,12 @@
         "pitchapi_matches": {
           "finished": 150,
           "new": 0,
-          "refreshed": 1,
-          "unchanged": 149
+          "refreshed": 0,
+          "unchanged": 150
         },
         "footballdata_io": {
-          "fetched": 20,
-          "reused": 0
+          "fetched": 0,
+          "reused": 20
         }
       }
     },
@@ -117,7 +113,7 @@
       "last_match_date": "2026-12-14",
       "pitch_matches_stored": 150,
       "team_snapshots": 389,
-      "player_snapshots": 3885
+      "player_snapshots": 3892
     }
   },
   "standings": [
@@ -485,12 +481,9 @@
         },
         "coach": {
           "name": "Mikel Arteta",
-          "nationality": "Spain",
-          "date_of_birth": "1982-03-26",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -1764,58 +1757,6 @@
                 "pass_accuracy": 91.3
               }
             }
-          },
-          {
-            "id": 302255,
-            "name": "Maalik Hashi",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2008-09-03",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -1976,12 +1917,12 @@
             }
           ],
           "coach": {
-            "id": 179744,
-            "firstName": "",
-            "lastName": "Mikel Arteta",
-            "name": "Mikel Arteta",
-            "dateOfBirth": "1982-03-26",
-            "nationality": "Spain",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -2154,13 +2095,6 @@
               "name": "Max Dowman",
               "position": "Offence",
               "dateOfBirth": "2009-12-31",
-              "nationality": "England"
-            },
-            {
-              "id": 302255,
-              "name": "Maalik Hashi",
-              "position": null,
-              "dateOfBirth": "2008-09-03",
               "nationality": "England"
             }
           ],
@@ -2478,12 +2412,9 @@
         },
         "coach": {
           "name": "Unai Emery",
-          "nationality": "Spain",
-          "date_of_birth": "1971-11-03",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -4108,12 +4039,12 @@
             }
           ],
           "coach": {
-            "id": 11616,
-            "firstName": "",
-            "lastName": "Unai Emery",
-            "name": "Unai Emery",
-            "dateOfBirth": "1971-11-03",
-            "nationality": "Spain",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -4631,12 +4562,9 @@
         },
         "coach": {
           "name": "Xabi Alonso",
-          "nationality": "Spain",
-          "date_of_birth": "1981-11-25",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -5433,59 +5361,6 @@
             }
           },
           {
-            "id": 82140,
-            "name": "Morgan Rogers",
-            "position": "Midfield",
-            "nationality": "England",
-            "date_of_birth": "2002-07-26",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_1Hb4kD",
-              "matched": true,
-              "shirt_number": 17,
-              "appearances": 15,
-              "goals": 6,
-              "assists": 2,
-              "own_goals": 0,
-              "yellow_cards": 3,
-              "red_cards": 0,
-              "rating": 7.46,
-              "injured": false,
-              "image": "https://cdn.pitchapi.dev/images/players/77e116b50e101d17f649fe59c77976c2cbc5c742f13fc0230c79bdef2f3ad5bd.webp",
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 1333,
-                "shots": 38,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 14,
-                "tackles": 20,
-                "blocks": 1,
-                "crosses": 34,
-                "interceptions": 3,
-                "clearances": 15,
-                "dispossessed": 29,
-                "duels": 212,
-                "duels_won": 91,
-                "dribble_attempts": 57,
-                "dribbles": 23,
-                "pen_won": 0,
-                "pen_committed": 1,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 492,
-                "key_passes": 27,
-                "woodwork": 0,
-                "xg": 3.46,
-                "xa": 2.67,
-                "pass_accuracy": 78.3
-              }
-            }
-          },
-          {
             "id": 121103,
             "name": "Moisés Caicedo",
             "position": "Midfield",
@@ -5853,6 +5728,59 @@
                 "xg": 0.38,
                 "xa": 0.2,
                 "pass_accuracy": 86.5
+              }
+            }
+          },
+          {
+            "id": 82140,
+            "name": "Morgan Rogers",
+            "position": "Offence",
+            "nationality": "England",
+            "date_of_birth": "2002-07-26",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_1Hb4kD",
+              "matched": true,
+              "shirt_number": 17,
+              "appearances": 15,
+              "goals": 6,
+              "assists": 2,
+              "own_goals": 0,
+              "yellow_cards": 3,
+              "red_cards": 0,
+              "rating": 7.46,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/77e116b50e101d17f649fe59c77976c2cbc5c742f13fc0230c79bdef2f3ad5bd.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 1333,
+                "shots": 38,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 14,
+                "tackles": 20,
+                "blocks": 1,
+                "crosses": 34,
+                "interceptions": 3,
+                "clearances": 15,
+                "dispossessed": 29,
+                "duels": 212,
+                "duels_won": 91,
+                "dribble_attempts": 57,
+                "dribbles": 23,
+                "pen_won": 0,
+                "pen_committed": 1,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 492,
+                "key_passes": 27,
+                "woodwork": 0,
+                "xg": 3.46,
+                "xa": 2.67,
+                "pass_accuracy": 78.3
               }
             }
           },
@@ -6292,12 +6220,12 @@
             }
           ],
           "coach": {
-            "id": 180279,
-            "firstName": "",
-            "lastName": "Xabi Alonso",
-            "name": "Xabi Alonso",
-            "dateOfBirth": "1981-11-25",
-            "nationality": "Spain",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -6410,13 +6338,6 @@
               "nationality": "England"
             },
             {
-              "id": 82140,
-              "name": "Morgan Rogers",
-              "position": "Midfield",
-              "dateOfBirth": "2002-07-26",
-              "nationality": "England"
-            },
-            {
               "id": 121103,
               "name": "Moisés Caicedo",
               "position": "Midfield",
@@ -6463,6 +6384,13 @@
               "name": "Danny Welbeck",
               "position": "Offence",
               "dateOfBirth": "1990-11-26",
+              "nationality": "England"
+            },
+            {
+              "id": 82140,
+              "name": "Morgan Rogers",
+              "position": "Offence",
+              "dateOfBirth": "2002-07-26",
               "nationality": "England"
             },
             {
@@ -6815,12 +6743,9 @@
         },
         "coach": {
           "name": "David Moyes",
-          "nationality": "Scotland",
-          "date_of_birth": "1963-04-25",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -8140,12 +8065,12 @@
             }
           ],
           "coach": {
-            "id": 11734,
-            "firstName": "David",
-            "lastName": "Moyes",
-            "name": "David Moyes",
-            "dateOfBirth": "1963-04-25",
-            "nationality": "Scotland",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -8620,13 +8545,10 @@
           "surface": null
         },
         "coach": {
-          "name": "Arbeloa",
-          "nationality": "Spain",
-          "date_of_birth": "1983-01-17",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "name": "Álvaro Arbeloa",
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -10003,110 +9925,6 @@
                 "pass_accuracy": 78.2
               }
             }
-          },
-          {
-            "id": 304751,
-            "name": "Dan Casey",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2006-11-18",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_3j9yxr",
-              "matched": true,
-              "shirt_number": 47,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0.0,
-                "xa": 0.0
-              }
-            }
-          },
-          {
-            "id": 304210,
-            "name": "Dino Kaiser",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2007-02-09",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_0Fxqih",
-              "matched": true,
-              "shirt_number": 37,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0.0,
-                "xa": 0.0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -10261,12 +10079,12 @@
             }
           ],
           "coach": {
-            "id": 155925,
-            "firstName": "Álvaro",
-            "lastName": "Arbeloa",
-            "name": "Arbeloa",
-            "dateOfBirth": "1983-01-17",
-            "nationality": "Spain",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -10454,20 +10272,6 @@
               "position": "Offence",
               "dateOfBirth": "2004-03-24",
               "nationality": "Spain"
-            },
-            {
-              "id": 304751,
-              "name": "Dan Casey",
-              "position": null,
-              "dateOfBirth": "2006-11-18",
-              "nationality": "England"
-            },
-            {
-              "id": 304210,
-              "name": "Dino Kaiser",
-              "position": null,
-              "dateOfBirth": "2007-02-09",
-              "nationality": "England"
             }
           ],
           "staff": [],
@@ -10784,12 +10588,9 @@
         },
         "coach": {
           "name": "Andoni Iraola",
-          "nationality": "Spain",
-          "date_of_birth": "1982-06-22",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -11421,6 +11222,58 @@
                 "woodwork": 0,
                 "xg": 0,
                 "xa": 0
+              }
+            }
+          },
+          {
+            "id": 187370,
+            "name": "Luke Chambers",
+            "position": "Defence",
+            "nationality": "England",
+            "date_of_birth": "2004-06-24",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_4TDoBu",
+              "matched": true,
+              "shirt_number": 44,
+              "appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": null,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/30f82914f5ea50cc3df87e78220ceea7f847e02de444ba7ba0f9bc10e6182102.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 0,
+                "shots": 0,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 0,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 0,
+                "dispossessed": 0,
+                "duels": 0,
+                "duels_won": 0,
+                "dribble_attempts": 0,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 0,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0.0,
+                "xa": 0.0
               }
             }
           },
@@ -12216,6 +12069,58 @@
             }
           },
           {
+            "id": 247657,
+            "name": "Jayden Danns",
+            "position": "Offence",
+            "nationality": "England",
+            "date_of_birth": "2006-01-16",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": null,
+              "matched": false,
+              "shirt_number": null,
+              "appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": null,
+              "injured": false,
+              "image": null,
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 0,
+                "shots": 0,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 0,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 0,
+                "dispossessed": 0,
+                "duels": 0,
+                "duels_won": 0,
+                "dribble_attempts": 0,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 0,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0,
+                "xa": 0
+              }
+            }
+          },
+          {
             "id": 273423,
             "name": "Víctor Muñoz",
             "position": "Offence",
@@ -12318,58 +12223,6 @@
                 "xg": 1.07,
                 "xa": 1.96,
                 "pass_accuracy": 84.3
-              }
-            }
-          },
-          {
-            "id": 302268,
-            "name": "Joshua Sonni-Lambie",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2007-11-16",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
               }
             }
           }
@@ -12513,12 +12366,12 @@
             }
           ],
           "coach": {
-            "id": 206352,
+            "id": null,
             "firstName": null,
             "lastName": null,
-            "name": "Andoni Iraola",
-            "dateOfBirth": "1982-06-22",
-            "nationality": "Spain",
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -12608,6 +12461,13 @@
               "position": "Defence",
               "dateOfBirth": "2003-07-09",
               "nationality": "Northern Ireland"
+            },
+            {
+              "id": 187370,
+              "name": "Luke Chambers",
+              "position": "Defence",
+              "dateOfBirth": "2004-06-24",
+              "nationality": "England"
             },
             {
               "id": 192563,
@@ -12715,6 +12575,13 @@
               "nationality": "Wales"
             },
             {
+              "id": 247657,
+              "name": "Jayden Danns",
+              "position": "Offence",
+              "dateOfBirth": "2006-01-16",
+              "nationality": "England"
+            },
+            {
               "id": 273423,
               "name": "Víctor Muñoz",
               "position": "Offence",
@@ -12726,13 +12593,6 @@
               "name": "Rio Ngumoha",
               "position": "Offence",
               "dateOfBirth": "2008-08-29",
-              "nationality": "England"
-            },
-            {
-              "id": 302268,
-              "name": "Joshua Sonni-Lambie",
-              "position": null,
-              "dateOfBirth": "2007-11-16",
               "nationality": "England"
             }
           ],
@@ -13050,12 +12910,9 @@
         },
         "coach": {
           "name": "Enzo Maresca",
-          "nationality": "Italy",
-          "date_of_birth": "1980-02-10",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -13693,6 +13550,59 @@
             }
           },
           {
+            "id": 270613,
+            "name": "Kaden Braithwaite",
+            "position": "Defence",
+            "nationality": "England",
+            "date_of_birth": "2008-03-25",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_3852Ba",
+              "matched": true,
+              "shirt_number": 61,
+              "appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": null,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/0427e82e508e758eb1830333e7abfb09646a3dd4221e90a49a82529f152d8707.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 1,
+                "shots": 0,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 0,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 0,
+                "dispossessed": 0,
+                "duels": 0,
+                "duels_won": 0,
+                "dribble_attempts": 0,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 11,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0.0,
+                "xa": 0.0,
+                "pass_accuracy": 100.0
+              }
+            }
+          },
+          {
             "id": 65,
             "name": "Mateo Kovačić",
             "position": "Midfield",
@@ -14007,6 +13917,58 @@
                 "xg": 0.22,
                 "xa": 0.36,
                 "pass_accuracy": 90.8
+              }
+            }
+          },
+          {
+            "id": 292499,
+            "name": "Floyd Samba",
+            "position": "Midfield",
+            "nationality": "France",
+            "date_of_birth": "2009-01-15",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_1PqF15",
+              "matched": true,
+              "shirt_number": 75,
+              "appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": null,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/d6166b7d7917ea515ec155d2a57b9f5cb520daf60a364eaf4ac7ab2d49a275bf.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 0,
+                "shots": 0,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 0,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 0,
+                "dispossessed": 0,
+                "duels": 0,
+                "duels_won": 0,
+                "dribble_attempts": 0,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 0,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0.0,
+                "xa": 0.0
               }
             }
           },
@@ -14443,9 +14405,7 @@
         "footballdata_io_team_id": 87,
         "pitchapi": true,
         "pitchapi_team_id": "t_0UCNPX",
-        "pitchapi_unmatched_players": [
-          "Kaden Braithwaite"
-        ]
+        "pitchapi_unmatched_players": []
       },
       "raw": {
         "football_data": {
@@ -14489,12 +14449,12 @@
             }
           ],
           "coach": {
-            "id": 172279,
-            "firstName": "Enzo",
-            "lastName": "Maresca",
-            "name": "Enzo Maresca",
-            "dateOfBirth": "1980-02-10",
-            "nationality": "Italy",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -14586,6 +14546,13 @@
               "nationality": "Brazil"
             },
             {
+              "id": 270613,
+              "name": "Kaden Braithwaite",
+              "position": "Defence",
+              "dateOfBirth": "2008-03-25",
+              "nationality": "England"
+            },
+            {
               "id": 65,
               "name": "Mateo Kovačić",
               "position": "Midfield",
@@ -14625,6 +14592,13 @@
               "name": "Ayyoub Bouaddi",
               "position": "Midfield",
               "dateOfBirth": "2007-10-02",
+              "nationality": "France"
+            },
+            {
+              "id": 292499,
+              "name": "Floyd Samba",
+              "position": "Midfield",
+              "dateOfBirth": "2009-01-15",
               "nationality": "France"
             },
             {
@@ -14983,13 +14957,10 @@
           "surface": null
         },
         "coach": {
-          "name": "Michael Carrick",
-          "nationality": "England",
-          "date_of_birth": "1980-12-29",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "name": "Mauricio Pochettino",
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -16523,58 +16494,6 @@
                 "pass_accuracy": 85.7
               }
             }
-          },
-          {
-            "id": 302252,
-            "name": "Daniel Armer",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2007-10-22",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_3aEDDM",
-              "matched": true,
-              "shirt_number": 57,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0.0,
-                "xa": 0.0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -16735,12 +16654,12 @@
             }
           ],
           "coach": {
-            "id": 7903,
-            "firstName": "Michael",
-            "lastName": "Carrick",
-            "name": "Michael Carrick",
-            "dateOfBirth": "1980-12-29",
-            "nationality": "England",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -16948,13 +16867,6 @@
               "name": "Shea Lacey",
               "position": "Offence",
               "dateOfBirth": "2007-04-14",
-              "nationality": "England"
-            },
-            {
-              "id": 302252,
-              "name": "Daniel Armer",
-              "position": null,
-              "dateOfBirth": "2007-10-22",
               "nationality": "England"
             }
           ],
@@ -17272,12 +17184,9 @@
         },
         "coach": {
           "name": "Matthias Jaissle",
-          "nationality": "Germany",
-          "date_of_birth": "1988-04-05",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -18602,58 +18511,6 @@
                 "pass_accuracy": 75.0
               }
             }
-          },
-          {
-            "id": 304753,
-            "name": "Afner Cá",
-            "position": null,
-            "nationality": "Guinea-Bissau",
-            "date_of_birth": "2007-07-08",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_3em4Nv",
-              "matched": true,
-              "shirt_number": 54,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0.0,
-                "xa": 0.0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -18827,12 +18684,12 @@
             }
           ],
           "coach": {
-            "id": 160894,
-            "firstName": "Matthias",
-            "lastName": "Jaissle",
-            "name": "Matthias Jaissle",
-            "dateOfBirth": "1988-04-05",
-            "nationality": "Germany",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -19013,13 +18870,6 @@
               "position": "Offence",
               "dateOfBirth": "2006-03-02",
               "nationality": "Ivory Coast"
-            },
-            {
-              "id": 304753,
-              "name": "Afner Cá",
-              "position": null,
-              "dateOfBirth": "2007-07-08",
-              "nationality": "Guinea-Bissau"
             }
           ],
           "staff": [],
@@ -19335,13 +19185,10 @@
           "surface": null
         },
         "coach": {
-          "name": "Regis Le Bris",
-          "nationality": "France",
-          "date_of_birth": "1975-12-06",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "name": "Régis Le Bris",
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -20719,6 +20566,59 @@
             }
           },
           {
+            "id": 189892,
+            "name": "Timur Tuterov",
+            "position": "Offence",
+            "nationality": "Ukraine",
+            "date_of_birth": "2005-06-11",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_0mGhKp",
+              "matched": true,
+              "shirt_number": 57,
+              "appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 0,
+              "red_cards": 0,
+              "rating": 6.07,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/7f11e0b9186dd420e2f96c4cb78b2c61c42bdefeeaed7fe52bfb2843ef108f82.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 93,
+                "shots": 1,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 1,
+                "tackles": 0,
+                "blocks": 0,
+                "crosses": 0,
+                "interceptions": 0,
+                "clearances": 2,
+                "dispossessed": 0,
+                "duels": 14,
+                "duels_won": 5,
+                "dribble_attempts": 3,
+                "dribbles": 1,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 12,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0.02,
+                "xa": 0.0,
+                "pass_accuracy": 50.0
+              }
+            }
+          },
+          {
             "id": 192313,
             "name": "Chemsdine Talbi",
             "position": "Offence",
@@ -20821,110 +20721,6 @@
                 "xg": 0.0,
                 "xa": 0.03,
                 "pass_accuracy": 100.0
-              }
-            }
-          },
-          {
-            "id": 304718,
-            "name": "Archie Lightfoot",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2008-01-01",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
-              }
-            }
-          },
-          {
-            "id": 304337,
-            "name": "Joe Cowan",
-            "position": null,
-            "nationality": "England",
-            "date_of_birth": "2008-09-12",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
               }
             }
           }
@@ -21044,8 +20840,7 @@
         "pitchapi": true,
         "pitchapi_team_id": "t_2xPV6y",
         "pitchapi_unmatched_players": [
-          "Juan Riquelme Angulo",
-          "Timur Tuterov"
+          "Juan Riquelme Angulo"
         ]
       },
       "raw": {
@@ -21090,12 +20885,12 @@
             }
           ],
           "coach": {
-            "id": 185195,
-            "firstName": "Régis",
-            "lastName": "Le Bris",
-            "name": "Regis Le Bris",
-            "dateOfBirth": "1975-12-06",
-            "nationality": "France",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -21285,6 +21080,13 @@
               "nationality": "Ecuador"
             },
             {
+              "id": 189892,
+              "name": "Timur Tuterov",
+              "position": "Offence",
+              "dateOfBirth": "2005-06-11",
+              "nationality": "Ukraine"
+            },
+            {
               "id": 192313,
               "name": "Chemsdine Talbi",
               "position": "Offence",
@@ -21297,20 +21099,6 @@
               "position": "Offence",
               "dateOfBirth": "2005-02-09",
               "nationality": "Ivory Coast"
-            },
-            {
-              "id": 304718,
-              "name": "Archie Lightfoot",
-              "position": null,
-              "dateOfBirth": "2008-01-01",
-              "nationality": "England"
-            },
-            {
-              "id": 304337,
-              "name": "Joe Cowan",
-              "position": null,
-              "dateOfBirth": "2008-09-12",
-              "nationality": "England"
             }
           ],
           "staff": [],
@@ -23871,12 +23659,9 @@
         },
         "coach": {
           "name": "Sergej Jakirović",
-          "nationality": "Bosnia-Herzegovina",
-          "date_of_birth": "1976-12-23",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -24988,6 +24773,59 @@
             }
           },
           {
+            "id": 213246,
+            "name": "Matt Crooks",
+            "position": "Midfield",
+            "nationality": "England",
+            "date_of_birth": "1994-01-20",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_2R2GBR",
+              "matched": true,
+              "shirt_number": 25,
+              "appearances": 11,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 8,
+              "red_cards": 0,
+              "rating": 6.56,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/962d797651497ecb204b460e63b9483fafd3ac5377676f5613ec8f3e1ad427e8.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 701,
+                "shots": 4,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 20,
+                "tackles": 20,
+                "blocks": 8,
+                "crosses": 2,
+                "interceptions": 6,
+                "clearances": 17,
+                "dispossessed": 3,
+                "duels": 81,
+                "duels_won": 38,
+                "dribble_attempts": 4,
+                "dribbles": 2,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 154,
+                "key_passes": 5,
+                "woodwork": 0,
+                "xg": 0.3,
+                "xa": 0.19,
+                "pass_accuracy": 73.4
+              }
+            }
+          },
+          {
             "id": 230388,
             "name": "Óscar Zambrano",
             "position": "Midfield",
@@ -25721,7 +25559,6 @@
         "pitchapi": true,
         "pitchapi_team_id": "t_0HV3k6",
         "pitchapi_unmatched_players": [
-          "Matt Crooks",
           "Liam Millar",
           "Cody Drameh"
         ]
@@ -25761,12 +25598,12 @@
             }
           ],
           "coach": {
-            "id": 75139,
-            "firstName": "Sergej",
-            "lastName": "Jakirović",
-            "name": "Sergej Jakirović",
-            "dateOfBirth": "1976-12-23",
-            "nationality": "Bosnia-Herzegovina",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -25919,6 +25756,13 @@
               "position": "Midfield",
               "dateOfBirth": "2005-10-31",
               "nationality": "Norway"
+            },
+            {
+              "id": 213246,
+              "name": "Matt Crooks",
+              "position": "Midfield",
+              "dateOfBirth": "1994-01-20",
+              "nationality": "England"
             },
             {
               "id": 230388,
@@ -26312,12 +26156,9 @@
         },
         "coach": {
           "name": "Daniel Farke",
-          "nationality": "Germany",
-          "date_of_birth": "1976-10-30",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -27760,12 +27601,12 @@
             }
           ],
           "coach": {
-            "id": 11323,
-            "firstName": "Daniel",
-            "lastName": "Farke",
-            "name": "Daniel Farke",
-            "dateOfBirth": "1976-10-30",
-            "nationality": "Germany",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -28255,12 +28096,9 @@
         },
         "coach": {
           "name": "Gary O'Neil",
-          "nationality": "England",
-          "date_of_birth": "1983-05-18",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -29896,12 +29734,12 @@
             }
           ],
           "coach": {
-            "id": 4402,
-            "firstName": "Gary",
-            "lastName": "O'Neil",
-            "name": "Gary O'Neil",
-            "dateOfBirth": "1983-05-18",
-            "nationality": "England",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -30419,12 +30257,9 @@
         },
         "coach": {
           "name": "Oliver Glasner",
-          "nationality": "Austria",
-          "date_of_birth": "1974-08-28",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -30951,6 +30786,59 @@
                 "woodwork": 0,
                 "xg": 0,
                 "xa": 0
+              }
+            }
+          },
+          {
+            "id": 191760,
+            "name": "Ousmane Diomande",
+            "position": "Defence",
+            "nationality": "Ivory Coast",
+            "date_of_birth": "2003-12-04",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_2ZJx2s",
+              "matched": true,
+              "shirt_number": 2,
+              "appearances": 8,
+              "goals": 0,
+              "assists": 0,
+              "own_goals": 0,
+              "yellow_cards": 2,
+              "red_cards": 0,
+              "rating": 6.93,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/1dd6305fe555e89a50f9cfad5b57199c1ec5e695ace99da6d173d03160b66323.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 614,
+                "shots": 5,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 7,
+                "tackles": 8,
+                "blocks": 11,
+                "crosses": 0,
+                "interceptions": 6,
+                "clearances": 43,
+                "dispossessed": 1,
+                "duels": 65,
+                "duels_won": 39,
+                "dribble_attempts": 1,
+                "dribbles": 0,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 294,
+                "key_passes": 0,
+                "woodwork": 0,
+                "xg": 0.4,
+                "xa": 0.03,
+                "pass_accuracy": 87.4
               }
             }
           },
@@ -31642,58 +31530,6 @@
                 "pass_accuracy": 75.6
               }
             }
-          },
-          {
-            "id": 304641,
-            "name": "Grady McDonnell",
-            "position": null,
-            "nationality": "Ireland",
-            "date_of_birth": "2008-02-17",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_1ArQEt",
-              "matched": true,
-              "shirt_number": 49,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": "https://cdn.pitchapi.dev/images/players/83a2fe64fced471ceb7b79bfd5e688971f776c45697c3d5f2e90ee6c85a0ca60.webp",
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0.0,
-                "xa": 0.0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -31791,8 +31627,7 @@
         "pitchapi": true,
         "pitchapi_team_id": "t_0msSwp",
         "pitchapi_unmatched_players": [
-          "Jair Cunha",
-          "Ousmane Diomande"
+          "Jair Cunha"
         ]
       },
       "raw": {
@@ -31830,12 +31665,12 @@
             }
           ],
           "coach": {
-            "id": 10727,
-            "firstName": "Oliver",
-            "lastName": "Glasner",
-            "name": "Oliver Glasner",
-            "dateOfBirth": "1974-08-28",
-            "nationality": "Austria",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -31911,6 +31746,13 @@
               "position": "Defence",
               "dateOfBirth": "2003-03-19",
               "nationality": "Italy"
+            },
+            {
+              "id": 191760,
+              "name": "Ousmane Diomande",
+              "position": "Defence",
+              "dateOfBirth": "2003-12-04",
+              "nationality": "Ivory Coast"
             },
             {
               "id": 192637,
@@ -32002,13 +31844,6 @@
               "position": "Offence",
               "dateOfBirth": "2001-02-25",
               "nationality": "Brazil"
-            },
-            {
-              "id": 304641,
-              "name": "Grady McDonnell",
-              "position": null,
-              "dateOfBirth": "2008-02-17",
-              "nationality": "Ireland"
             }
           ],
           "staff": [],
@@ -32324,13 +32159,10 @@
           "surface": null
         },
         "coach": {
-          "name": "Pierre Sage",
-          "nationality": "France",
-          "date_of_birth": "1979-05-05",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "name": "Thomas Frank",
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -33340,58 +33172,6 @@
             }
           },
           {
-            "id": 303053,
-            "name": "Nathanael Kalembo",
-            "position": "Midfield",
-            "nationality": "England",
-            "date_of_birth": "2010-10-28",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
-              }
-            }
-          },
-          {
             "id": 641,
             "name": "Jean-Philippe Mateta",
             "position": "Offence",
@@ -33867,58 +33647,6 @@
                 "pass_accuracy": 88.9
               }
             }
-          },
-          {
-            "id": 304343,
-            "name": "Charlie Walker-Smith",
-            "position": null,
-            "nationality": "Wales",
-            "date_of_birth": "2007-09-19",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": null,
-              "matched": false,
-              "shirt_number": null,
-              "appearances": 0,
-              "goals": 0,
-              "assists": 0,
-              "own_goals": 0,
-              "yellow_cards": 0,
-              "red_cards": 0,
-              "rating": null,
-              "injured": false,
-              "image": null,
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 0,
-                "shots": 0,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 0,
-                "tackles": 0,
-                "blocks": 0,
-                "crosses": 0,
-                "interceptions": 0,
-                "clearances": 0,
-                "dispossessed": 0,
-                "duels": 0,
-                "duels_won": 0,
-                "dribble_attempts": 0,
-                "dribbles": 0,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 0,
-                "key_passes": 0,
-                "woodwork": 0,
-                "xg": 0,
-                "xa": 0
-              }
-            }
           }
         ],
         "running_competitions": [
@@ -34079,12 +33807,12 @@
             }
           ],
           "coach": {
-            "id": 244768,
-            "firstName": "Pierre",
-            "lastName": "Sage",
-            "name": "Pierre Sage",
-            "dateOfBirth": "1979-05-05",
-            "nationality": "France",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -34225,13 +33953,6 @@
               "nationality": "England"
             },
             {
-              "id": 303053,
-              "name": "Nathanael Kalembo",
-              "position": "Midfield",
-              "dateOfBirth": "2010-10-28",
-              "nationality": "England"
-            },
-            {
               "id": 641,
               "name": "Jean-Philippe Mateta",
               "position": "Offence",
@@ -34293,13 +34014,6 @@
               "position": "Offence",
               "dateOfBirth": "2007-03-22",
               "nationality": "USA"
-            },
-            {
-              "id": 304343,
-              "name": "Charlie Walker-Smith",
-              "position": null,
-              "dateOfBirth": "2007-09-19",
-              "nationality": "Wales"
             }
           ],
           "staff": [],
@@ -34616,12 +34330,9 @@
         },
         "coach": {
           "name": "Fabian Hürzeler",
-          "nationality": "Germany",
-          "date_of_birth": "1993-02-26",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -35101,59 +34812,6 @@
             }
           },
           {
-            "id": 142075,
-            "name": "Maxim De Cuyper",
-            "position": "Defence",
-            "nationality": "Belgium",
-            "date_of_birth": "2000-12-22",
-            "shirt_number": null,
-            "pitchapi": {
-              "source": "pitchapi",
-              "pitchapi_id": "p_0VRGd6",
-              "matched": true,
-              "shirt_number": 29,
-              "appearances": 15,
-              "goals": 2,
-              "assists": 3,
-              "own_goals": 0,
-              "yellow_cards": 4,
-              "red_cards": 0,
-              "rating": 7.29,
-              "injured": false,
-              "image": "https://cdn.pitchapi.dev/images/players/2c3f24de857bfe603df8160ac156bd42ad721cbb3bb30fd33e0f5b26f78947cb.webp",
-              "full_name": null,
-              "captain": false,
-              "extra": {
-                "minutes": 1235,
-                "shots": 25,
-                "goals_conceded": 0,
-                "saves": 0,
-                "inside_box_saves": 0,
-                "fouls": 17,
-                "tackles": 24,
-                "blocks": 1,
-                "crosses": 72,
-                "interceptions": 10,
-                "clearances": 12,
-                "dispossessed": 14,
-                "duels": 110,
-                "duels_won": 49,
-                "dribble_attempts": 15,
-                "dribbles": 5,
-                "pen_won": 0,
-                "pen_committed": 0,
-                "pen_scored": 0,
-                "pen_missed": 0,
-                "passes": 520,
-                "key_passes": 31,
-                "woodwork": 3,
-                "xg": 3.25,
-                "xa": 2.81,
-                "pass_accuracy": 81.2
-              }
-            }
-          },
-          {
             "id": 147891,
             "name": "Jaouen Hadjam",
             "position": "Defence",
@@ -35415,6 +35073,59 @@
                 "xg": 4.36,
                 "xa": 3.83,
                 "pass_accuracy": 85.5
+              }
+            }
+          },
+          {
+            "id": 142075,
+            "name": "Maxim De Cuyper",
+            "position": "Midfield",
+            "nationality": "Belgium",
+            "date_of_birth": "2000-12-22",
+            "shirt_number": null,
+            "pitchapi": {
+              "source": "pitchapi",
+              "pitchapi_id": "p_0VRGd6",
+              "matched": true,
+              "shirt_number": 29,
+              "appearances": 15,
+              "goals": 2,
+              "assists": 3,
+              "own_goals": 0,
+              "yellow_cards": 4,
+              "red_cards": 0,
+              "rating": 7.29,
+              "injured": false,
+              "image": "https://cdn.pitchapi.dev/images/players/2c3f24de857bfe603df8160ac156bd42ad721cbb3bb30fd33e0f5b26f78947cb.webp",
+              "full_name": null,
+              "captain": false,
+              "extra": {
+                "minutes": 1235,
+                "shots": 25,
+                "goals_conceded": 0,
+                "saves": 0,
+                "inside_box_saves": 0,
+                "fouls": 17,
+                "tackles": 24,
+                "blocks": 1,
+                "crosses": 72,
+                "interceptions": 10,
+                "clearances": 12,
+                "dispossessed": 14,
+                "duels": 110,
+                "duels_won": 49,
+                "dribble_attempts": 15,
+                "dribbles": 5,
+                "pen_won": 0,
+                "pen_committed": 0,
+                "pen_scored": 0,
+                "pen_missed": 0,
+                "passes": 520,
+                "key_passes": 31,
+                "woodwork": 3,
+                "xg": 3.25,
+                "xa": 2.81,
+                "pass_accuracy": 81.2
               }
             }
           },
@@ -36351,12 +36062,12 @@
             }
           ],
           "coach": {
-            "id": 65145,
-            "firstName": "Fabian",
-            "lastName": "Hürzeler",
-            "name": "Fabian Hürzeler",
-            "dateOfBirth": "1993-02-26",
-            "nationality": "Germany",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -36427,13 +36138,6 @@
               "nationality": "Netherlands"
             },
             {
-              "id": 142075,
-              "name": "Maxim De Cuyper",
-              "position": "Defence",
-              "dateOfBirth": "2000-12-22",
-              "nationality": "Belgium"
-            },
-            {
               "id": 147891,
               "name": "Jaouen Hadjam",
               "position": "Defence",
@@ -36467,6 +36171,13 @@
               "position": "Midfield",
               "dateOfBirth": "1991-06-15",
               "nationality": "Germany"
+            },
+            {
+              "id": 142075,
+              "name": "Maxim De Cuyper",
+              "position": "Midfield",
+              "dateOfBirth": "2000-12-22",
+              "nationality": "Belgium"
             },
             {
               "id": 145613,
@@ -36888,12 +36599,9 @@
         },
         "coach": {
           "name": "Keith Andrews",
-          "nationality": "Ireland",
-          "date_of_birth": "1980-09-13",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -38577,12 +38285,12 @@
             }
           ],
           "coach": {
-            "id": 193328,
-            "firstName": "Keith",
-            "lastName": "Andrews",
-            "name": "Keith Andrews",
-            "dateOfBirth": "1980-09-13",
-            "nationality": "Ireland",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -39107,12 +38815,9 @@
         },
         "coach": {
           "name": "Marco Rose",
-          "nationality": "Germany",
-          "date_of_birth": "1976-09-11",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -40736,12 +40441,12 @@
             }
           ],
           "coach": {
-            "id": 15111,
-            "firstName": "Marco",
-            "lastName": "Rose",
-            "name": "Marco Rose",
-            "dateOfBirth": "1976-09-11",
-            "nationality": "Germany",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null
@@ -41259,12 +40964,9 @@
         },
         "coach": {
           "name": "Frank Lampard",
-          "nationality": "England",
-          "date_of_birth": "1978-06-20",
-          "contract": {
-            "start": null,
-            "until": null
-          }
+          "nationality": null,
+          "date_of_birth": null,
+          "contract": null
         },
         "staff": [],
         "squad": [
@@ -42987,12 +42689,12 @@
             }
           ],
           "coach": {
-            "id": 25598,
-            "firstName": "Frank",
-            "lastName": "Lampard",
-            "name": "Frank Lampard",
-            "dateOfBirth": "1978-06-20",
-            "nationality": "England",
+            "id": null,
+            "firstName": null,
+            "lastName": null,
+            "name": null,
+            "dateOfBirth": null,
+            "nationality": null,
             "contract": {
               "start": null,
               "until": null

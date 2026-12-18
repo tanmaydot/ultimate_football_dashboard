@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season_start": "2026-08-21",
-  "updated_at": "2026-12-17T02:37:55+00:00",
+  "updated_at": "2026-12-18T01:36:39+00:00",
   "results": {
     "560542": {
       "date": "2026-08-21",
@@ -46067,6 +46067,84 @@
             "xa": 0
           }
         ]
+      },
+      "187370": {
+        "name": "Luke Chambers",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "injured": false,
+            "minutes": 0,
+            "shots": 0,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 0,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 0,
+            "dispossessed": 0,
+            "duels": 0,
+            "duels_won": 0,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 0,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.0
+          }
+        ]
+      },
+      "247657": {
+        "name": "Jayden Danns",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "injured": false,
+            "minutes": 0,
+            "shots": 0,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 0,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 0,
+            "dispossessed": 0,
+            "duels": 0,
+            "duels_won": 0,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 0,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0,
+            "xa": 0
+          }
+        ]
       }
     },
     "65": {
@@ -52291,6 +52369,85 @@
             "xg": 0.07,
             "xa": 0.07,
             "pass_accuracy": 62.5
+          }
+        ]
+      },
+      "270613": {
+        "name": "Kaden Braithwaite",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "injured": false,
+            "minutes": 1,
+            "shots": 0,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 0,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 0,
+            "dispossessed": 0,
+            "duels": 0,
+            "duels_won": 0,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 11,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.0,
+            "pass_accuracy": 100.0
+          }
+        ]
+      },
+      "292499": {
+        "name": "Floyd Samba",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "injured": false,
+            "minutes": 0,
+            "shots": 0,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 0,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 0,
+            "dispossessed": 0,
+            "duels": 0,
+            "duels_won": 0,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 0,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.0
           }
         ]
       }
@@ -71789,6 +71946,47 @@
             "xa": 0
           }
         ]
+      },
+      "189892": {
+        "name": "Timur Tuterov",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.07,
+            "injured": false,
+            "minutes": 93,
+            "shots": 1,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 1,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 2,
+            "dispossessed": 0,
+            "duels": 14,
+            "duels_won": 5,
+            "dribble_attempts": 3,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 12,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.02,
+            "xa": 0.0,
+            "pass_accuracy": 50.0
+          }
+        ]
       }
     },
     "73": {
@@ -84938,6 +85136,47 @@
             "xg": 3.13,
             "xa": 1.58,
             "pass_accuracy": 62.2
+          }
+        ]
+      },
+      "213246": {
+        "name": "Matt Crooks",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 8,
+            "red_cards": 0,
+            "rating": 6.56,
+            "injured": false,
+            "minutes": 701,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 20,
+            "tackles": 20,
+            "blocks": 8,
+            "crosses": 2,
+            "interceptions": 6,
+            "clearances": 17,
+            "dispossessed": 3,
+            "duels": 81,
+            "duels_won": 38,
+            "dribble_attempts": 4,
+            "dribbles": 2,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 154,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.3,
+            "xa": 0.19,
+            "pass_accuracy": 73.4
           }
         ]
       }
@@ -103352,6 +103591,47 @@
             "woodwork": 0,
             "xg": 0.0,
             "xa": 0.0
+          }
+        ]
+      },
+      "191760": {
+        "name": "Ousmane Diomande",
+        "snapshots": [
+          {
+            "date": "2026-12-18",
+            "appearances": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 6.93,
+            "injured": false,
+            "minutes": 614,
+            "shots": 5,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 7,
+            "tackles": 8,
+            "blocks": 11,
+            "crosses": 0,
+            "interceptions": 6,
+            "clearances": 43,
+            "dispossessed": 1,
+            "duels": 65,
+            "duels_won": 39,
+            "dribble_attempts": 1,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 294,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.4,
+            "xa": 0.03,
+            "pass_accuracy": 87.4
           }
         ]
       }
