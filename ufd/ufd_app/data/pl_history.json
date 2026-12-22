@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season_start": "2026-08-21",
-  "updated_at": "2026-12-21T01:25:50+00:00",
+  "updated_at": "2026-12-22T03:25:34+00:00",
   "results": {
     "560542": {
       "date": "2026-08-21",
@@ -1274,6 +1274,14 @@
       "home_goals": 3,
       "away_goals": 2,
       "matchday": 16
+    },
+    "560701": {
+      "date": "2026-12-21",
+      "home": 61,
+      "away": 58,
+      "home_goals": 0,
+      "away_goals": 2,
+      "matchday": 16
     }
   },
   "team_stats": {
@@ -1853,6 +1861,20 @@
         "goal_difference": 4,
         "clean_sheets": 4,
         "possession": 51.0
+      },
+      {
+        "date": "2026-12-22",
+        "position": 7,
+        "played": 16,
+        "won": 6,
+        "draw": 7,
+        "lost": 3,
+        "points": 25,
+        "goals_for": 29,
+        "goals_against": 23,
+        "goal_difference": 6,
+        "clean_sheets": 5,
+        "possession": 49.8
       }
     ],
     "61": [
@@ -2135,6 +2157,20 @@
         "goal_difference": 3,
         "clean_sheets": 3,
         "possession": 52.0
+      },
+      {
+        "date": "2026-12-22",
+        "position": 10,
+        "played": 16,
+        "won": 7,
+        "draw": 2,
+        "lost": 7,
+        "points": 23,
+        "goals_for": 30,
+        "goals_against": 29,
+        "goal_difference": 1,
+        "clean_sheets": 3,
+        "possession": 53.0
       }
     ],
     "62": [
@@ -3855,6 +3891,20 @@
         "goal_difference": 4,
         "clean_sheets": 4,
         "possession": 49.2
+      },
+      {
+        "date": "2026-12-22",
+        "position": 8,
+        "played": 16,
+        "won": 7,
+        "draw": 4,
+        "lost": 5,
+        "points": 25,
+        "goals_for": 25,
+        "goals_against": 21,
+        "goal_difference": 4,
+        "clean_sheets": 4,
+        "possession": 49.2
       }
     ],
     "71": [
@@ -4803,6 +4853,20 @@
       {
         "date": "2026-12-20",
         "position": 8,
+        "played": 16,
+        "won": 6,
+        "draw": 6,
+        "lost": 4,
+        "points": 24,
+        "goals_for": 22,
+        "goals_against": 16,
+        "goal_difference": 6,
+        "clean_sheets": 6,
+        "possession": 31.4
+      },
+      {
+        "date": "2026-12-22",
+        "position": 9,
         "played": 16,
         "won": 6,
         "draw": 6,
@@ -6791,6 +6855,20 @@
       {
         "date": "2026-12-20",
         "position": 10,
+        "played": 16,
+        "won": 6,
+        "draw": 5,
+        "lost": 5,
+        "points": 23,
+        "goals_for": 22,
+        "goals_against": 22,
+        "goal_difference": 0,
+        "clean_sheets": 5,
+        "possession": 50.8
+      },
+      {
+        "date": "2026-12-22",
+        "position": 11,
         "played": 16,
         "won": 6,
         "draw": 5,
@@ -14927,6 +15005,42 @@
             "xg": 0.0,
             "xa": 0.0,
             "pass_accuracy": 70.3
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 7.04,
+            "injured": false,
+            "minutes": 1260,
+            "shots": 0,
+            "goals_conceded": 19,
+            "saves": 46,
+            "inside_box_saves": 30,
+            "fouls": 0,
+            "tackles": 1,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 32,
+            "dispossessed": 0,
+            "duels": 11,
+            "duels_won": 11,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 576,
+            "key_passes": 0,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.0,
+            "pass_accuracy": 69.3
           }
         ]
       },
@@ -15396,6 +15510,42 @@
             "xg": 0.0,
             "xa": 0.13,
             "pass_accuracy": 87.9
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 7.0,
+            "injured": false,
+            "minutes": 364,
+            "shots": 0,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 2,
+            "tackles": 17,
+            "blocks": 3,
+            "crosses": 2,
+            "interceptions": 12,
+            "clearances": 12,
+            "dispossessed": 2,
+            "duels": 37,
+            "duels_won": 25,
+            "dribble_attempts": 6,
+            "dribbles": 3,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 207,
+            "key_passes": 4,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.13,
+            "pass_accuracy": 87.9
           }
         ]
       },
@@ -15536,6 +15686,42 @@
             "xg": 0.22,
             "xa": 0.03,
             "pass_accuracy": 87.1
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 6.77,
+            "injured": false,
+            "minutes": 516,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 3,
+            "tackles": 4,
+            "blocks": 5,
+            "crosses": 0,
+            "interceptions": 2,
+            "clearances": 42,
+            "dispossessed": 0,
+            "duels": 34,
+            "duels_won": 23,
+            "dribble_attempts": 1,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 289,
+            "key_passes": 1,
+            "woodwork": 0,
+            "xg": 0.22,
+            "xa": 0.03,
+            "pass_accuracy": 86.9
           }
         ]
       },
@@ -15856,6 +16042,42 @@
             "xg": 0.21,
             "xa": 0.74,
             "pass_accuracy": 84.6
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 6,
+            "red_cards": 0,
+            "rating": 6.68,
+            "injured": false,
+            "minutes": 848,
+            "shots": 3,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 20,
+            "tackles": 36,
+            "blocks": 10,
+            "crosses": 16,
+            "interceptions": 4,
+            "clearances": 24,
+            "dispossessed": 2,
+            "duels": 95,
+            "duels_won": 55,
+            "dribble_attempts": 2,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 394,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.21,
+            "xa": 0.74,
+            "pass_accuracy": 84.0
           }
         ]
       },
@@ -16273,6 +16495,42 @@
             "xg": 1.21,
             "xa": 0.57,
             "pass_accuracy": 88.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 0,
+            "assists": 1,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 6.4,
+            "injured": false,
+            "minutes": 847,
+            "shots": 8,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 5,
+            "tackles": 5,
+            "blocks": 6,
+            "crosses": 4,
+            "interceptions": 7,
+            "clearances": 44,
+            "dispossessed": 0,
+            "duels": 41,
+            "duels_won": 19,
+            "dribble_attempts": 5,
+            "dribbles": 5,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 686,
+            "key_passes": 1,
+            "woodwork": 0,
+            "xg": 1.21,
+            "xa": 0.57,
+            "pass_accuracy": 88.2
           }
         ]
       },
@@ -16532,6 +16790,42 @@
             "xg": 0.23,
             "xa": 0.35,
             "pass_accuracy": 88.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 7.02,
+            "injured": false,
+            "minutes": 473,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 4,
+            "tackles": 6,
+            "blocks": 2,
+            "crosses": 3,
+            "interceptions": 4,
+            "clearances": 21,
+            "dispossessed": 2,
+            "duels": 43,
+            "duels_won": 26,
+            "dribble_attempts": 4,
+            "dribbles": 3,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 377,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.23,
+            "xa": 0.35,
+            "pass_accuracy": 88.6
           }
         ]
       },
@@ -16889,6 +17183,42 @@
             "xg": 0.57,
             "xa": 0.83,
             "pass_accuracy": 87.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 3,
+            "red_cards": 0,
+            "rating": 6.83,
+            "injured": false,
+            "minutes": 1050,
+            "shots": 15,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 13,
+            "tackles": 39,
+            "blocks": 6,
+            "crosses": 16,
+            "interceptions": 13,
+            "clearances": 24,
+            "dispossessed": 11,
+            "duels": 116,
+            "duels_won": 56,
+            "dribble_attempts": 27,
+            "dribbles": 5,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 463,
+            "key_passes": 9,
+            "woodwork": 0,
+            "xg": 0.91,
+            "xa": 0.89,
+            "pass_accuracy": 87.3
           }
         ]
       },
@@ -17664,6 +17994,42 @@
             "xg": 0.58,
             "xa": 0.23,
             "pass_accuracy": 89.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.31,
+            "injured": false,
+            "minutes": 428,
+            "shots": 13,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 7,
+            "tackles": 8,
+            "blocks": 2,
+            "crosses": 1,
+            "interceptions": 1,
+            "clearances": 6,
+            "dispossessed": 18,
+            "duels": 59,
+            "duels_won": 21,
+            "dribble_attempts": 5,
+            "dribbles": 3,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 283,
+            "key_passes": 10,
+            "woodwork": 0,
+            "xg": 0.58,
+            "xa": 0.23,
+            "pass_accuracy": 89.4
           }
         ]
       },
@@ -18018,6 +18384,42 @@
             "xg": 0.47,
             "xa": 0.44,
             "pass_accuracy": 86.9
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 14,
+            "goals": 0,
+            "assists": 1,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 7.04,
+            "injured": false,
+            "minutes": 1198,
+            "shots": 6,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 31,
+            "tackles": 34,
+            "blocks": 7,
+            "crosses": 1,
+            "interceptions": 14,
+            "clearances": 36,
+            "dispossessed": 13,
+            "duels": 170,
+            "duels_won": 96,
+            "dribble_attempts": 13,
+            "dribbles": 7,
+            "pen_won": 0,
+            "pen_committed": 1,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 642,
+            "key_passes": 8,
+            "woodwork": 0,
+            "xg": 0.47,
+            "xa": 0.44,
+            "pass_accuracy": 87.1
           }
         ]
       },
@@ -18339,6 +18741,42 @@
             "xg": 1.99,
             "xa": 1.75,
             "pass_accuracy": 76.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 1,
+            "assists": 2,
+            "yellow_cards": 3,
+            "red_cards": 0,
+            "rating": 6.86,
+            "injured": false,
+            "minutes": 817,
+            "shots": 24,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 11,
+            "tackles": 26,
+            "blocks": 1,
+            "crosses": 32,
+            "interceptions": 8,
+            "clearances": 4,
+            "dispossessed": 13,
+            "duels": 132,
+            "duels_won": 61,
+            "dribble_attempts": 14,
+            "dribbles": 7,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 348,
+            "key_passes": 15,
+            "woodwork": 1,
+            "xg": 1.99,
+            "xa": 1.76,
+            "pass_accuracy": 75.3
           }
         ]
       },
@@ -18732,6 +19170,42 @@
             "xg": 3.37,
             "xa": 2.33,
             "pass_accuracy": 75.7
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 15,
+            "goals": 2,
+            "assists": 5,
+            "yellow_cards": 4,
+            "red_cards": 0,
+            "rating": 7.3,
+            "injured": false,
+            "minutes": 1161,
+            "shots": 15,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 18,
+            "tackles": 21,
+            "blocks": 3,
+            "crosses": 70,
+            "interceptions": 7,
+            "clearances": 10,
+            "dispossessed": 26,
+            "duels": 135,
+            "duels_won": 66,
+            "dribble_attempts": 21,
+            "dribbles": 7,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 1,
+            "pen_missed": 1,
+            "passes": 399,
+            "key_passes": 38,
+            "woodwork": 1,
+            "xg": 3.45,
+            "xa": 2.35,
+            "pass_accuracy": 75.4
           }
         ]
       },
@@ -19130,6 +19604,42 @@
             "xg": 0.73,
             "xa": 0.41,
             "pass_accuracy": 89.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 11,
+            "goals": 2,
+            "assists": 1,
+            "yellow_cards": 6,
+            "red_cards": 2,
+            "rating": 6.76,
+            "injured": false,
+            "minutes": 701,
+            "shots": 7,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 18,
+            "tackles": 31,
+            "blocks": 2,
+            "crosses": 2,
+            "interceptions": 6,
+            "clearances": 7,
+            "dispossessed": 9,
+            "duels": 118,
+            "duels_won": 60,
+            "dribble_attempts": 12,
+            "dribbles": 4,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 358,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.73,
+            "xa": 0.41,
+            "pass_accuracy": 88.8
           }
         ]
       },
@@ -19566,6 +20076,42 @@
             "xg": 2.66,
             "xa": 1.74,
             "pass_accuracy": 77.1
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 3,
+            "assists": 7,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 7.47,
+            "injured": false,
+            "minutes": 803,
+            "shots": 35,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 6,
+            "tackles": 25,
+            "blocks": 2,
+            "crosses": 6,
+            "interceptions": 2,
+            "clearances": 13,
+            "dispossessed": 11,
+            "duels": 137,
+            "duels_won": 80,
+            "dribble_attempts": 36,
+            "dribbles": 15,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 261,
+            "key_passes": 16,
+            "woodwork": 0,
+            "xg": 2.68,
+            "xa": 2.05,
+            "pass_accuracy": 76.6
           }
         ]
       },
@@ -19995,6 +20541,42 @@
             "xg": 6.46,
             "xa": 1.03,
             "pass_accuracy": 74.5
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 14,
+            "goals": 9,
+            "assists": 1,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 7.44,
+            "injured": false,
+            "minutes": 1107,
+            "shots": 39,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 10,
+            "tackles": 9,
+            "blocks": 0,
+            "crosses": 4,
+            "interceptions": 2,
+            "clearances": 3,
+            "dispossessed": 18,
+            "duels": 133,
+            "duels_won": 63,
+            "dribble_attempts": 43,
+            "dribbles": 26,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 234,
+            "key_passes": 18,
+            "woodwork": 0,
+            "xg": 6.58,
+            "xa": 1.23,
+            "pass_accuracy": 74.4
           }
         ]
       },
@@ -20449,6 +21031,42 @@
             "xg": 1.64,
             "xa": 0.21,
             "pass_accuracy": 78.3
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 14,
+            "goals": 8,
+            "assists": 0,
+            "yellow_cards": 4,
+            "red_cards": 0,
+            "rating": 7.15,
+            "injured": false,
+            "minutes": 595,
+            "shots": 19,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 13,
+            "tackles": 9,
+            "blocks": 0,
+            "crosses": 8,
+            "interceptions": 9,
+            "clearances": 5,
+            "dispossessed": 10,
+            "duels": 90,
+            "duels_won": 41,
+            "dribble_attempts": 26,
+            "dribbles": 11,
+            "pen_won": 1,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 178,
+            "key_passes": 9,
+            "woodwork": 0,
+            "xg": 2.69,
+            "xa": 0.21,
+            "pass_accuracy": 78.1
           }
         ]
       },
@@ -20818,6 +21436,42 @@
             "xg": 0.52,
             "xa": 0.81,
             "pass_accuracy": 79.7
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 1,
+            "assists": 2,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.77,
+            "injured": false,
+            "minutes": 321,
+            "shots": 10,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 2,
+            "tackles": 7,
+            "blocks": 0,
+            "crosses": 8,
+            "interceptions": 1,
+            "clearances": 2,
+            "dispossessed": 8,
+            "duels": 61,
+            "duels_won": 27,
+            "dribble_attempts": 24,
+            "dribbles": 9,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 139,
+            "key_passes": 10,
+            "woodwork": 0,
+            "xg": 0.52,
+            "xa": 0.81,
+            "pass_accuracy": 77.7
           }
         ]
       },
@@ -21504,6 +22158,42 @@
             "xg": 0.0,
             "xa": 0.04,
             "pass_accuracy": 63.5
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 7.04,
+            "injured": false,
+            "minutes": 975,
+            "shots": 0,
+            "goals_conceded": 24,
+            "saves": 41,
+            "inside_box_saves": 28,
+            "fouls": 0,
+            "tackles": 0,
+            "blocks": 0,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 8,
+            "dispossessed": 0,
+            "duels": 11,
+            "duels_won": 11,
+            "dribble_attempts": 0,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 405,
+            "key_passes": 3,
+            "woodwork": 0,
+            "xg": 0.0,
+            "xa": 0.04,
+            "pass_accuracy": 65.4
           }
         ]
       },
@@ -22472,6 +23162,42 @@
             "xg": 0.1,
             "xa": 0.62,
             "pass_accuracy": 86.7
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 0,
+            "assists": 1,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 6.53,
+            "injured": false,
+            "minutes": 820,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 8,
+            "tackles": 12,
+            "blocks": 2,
+            "crosses": 22,
+            "interceptions": 8,
+            "clearances": 20,
+            "dispossessed": 2,
+            "duels": 69,
+            "duels_won": 29,
+            "dribble_attempts": 9,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 498,
+            "key_passes": 9,
+            "woodwork": 0,
+            "xg": 0.14,
+            "xa": 0.79,
+            "pass_accuracy": 87.1
           }
         ]
       },
@@ -22783,6 +23509,42 @@
             "xg": 0.18,
             "xa": 0.47,
             "pass_accuracy": 82.7
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.64,
+            "injured": false,
+            "minutes": 417,
+            "shots": 5,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 5,
+            "tackles": 12,
+            "blocks": 0,
+            "crosses": 25,
+            "interceptions": 9,
+            "clearances": 10,
+            "dispossessed": 5,
+            "duels": 42,
+            "duels_won": 24,
+            "dribble_attempts": 2,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 221,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.21,
+            "xa": 0.49,
+            "pass_accuracy": 83.3
           }
         ]
       },
@@ -23151,6 +23913,42 @@
             "woodwork": 0,
             "xg": 1.59,
             "xa": 0.36,
+            "pass_accuracy": 88.9
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 14,
+            "goals": 2,
+            "assists": 0,
+            "yellow_cards": 5,
+            "red_cards": 0,
+            "rating": 6.8,
+            "injured": false,
+            "minutes": 1141,
+            "shots": 10,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 11,
+            "tackles": 12,
+            "blocks": 8,
+            "crosses": 0,
+            "interceptions": 12,
+            "clearances": 52,
+            "dispossessed": 0,
+            "duels": 85,
+            "duels_won": 55,
+            "dribble_attempts": 2,
+            "dribbles": 1,
+            "pen_won": 0,
+            "pen_committed": 1,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 889,
+            "key_passes": 2,
+            "woodwork": 0,
+            "xg": 1.66,
+            "xa": 0.37,
             "pass_accuracy": 88.9
           }
         ]
@@ -23917,6 +24715,42 @@
             "xg": 0.22,
             "xa": 0.1,
             "pass_accuracy": 86.0
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 0,
+            "assists": 1,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 6.86,
+            "injured": false,
+            "minutes": 947,
+            "shots": 6,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 5,
+            "tackles": 35,
+            "blocks": 9,
+            "crosses": 7,
+            "interceptions": 11,
+            "clearances": 38,
+            "dispossessed": 5,
+            "duels": 110,
+            "duels_won": 69,
+            "dribble_attempts": 13,
+            "dribbles": 8,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 470,
+            "key_passes": 4,
+            "woodwork": 0,
+            "xg": 0.22,
+            "xa": 0.11,
+            "pass_accuracy": 87.7
           }
         ]
       },
@@ -24551,6 +25385,42 @@
             "xg": 3.46,
             "xa": 2.67,
             "pass_accuracy": 78.3
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 15,
+            "goals": 6,
+            "assists": 2,
+            "yellow_cards": 3,
+            "red_cards": 0,
+            "rating": 7.46,
+            "injured": false,
+            "minutes": 1333,
+            "shots": 41,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 15,
+            "tackles": 21,
+            "blocks": 1,
+            "crosses": 43,
+            "interceptions": 3,
+            "clearances": 16,
+            "dispossessed": 32,
+            "duels": 228,
+            "duels_won": 98,
+            "dribble_attempts": 62,
+            "dribbles": 26,
+            "pen_won": 0,
+            "pen_committed": 1,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 533,
+            "key_passes": 29,
+            "woodwork": 0,
+            "xg": 3.57,
+            "xa": 2.74,
+            "pass_accuracy": 78.0
           }
         ]
       },
@@ -24972,6 +25842,42 @@
             "xg": 0.19,
             "xa": 0.66,
             "pass_accuracy": 90.9
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 11,
+            "goals": 1,
+            "assists": 1,
+            "yellow_cards": 3,
+            "red_cards": 0,
+            "rating": 7.39,
+            "injured": false,
+            "minutes": 810,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 15,
+            "tackles": 23,
+            "blocks": 5,
+            "crosses": 3,
+            "interceptions": 24,
+            "clearances": 13,
+            "dispossessed": 6,
+            "duels": 98,
+            "duels_won": 59,
+            "dribble_attempts": 11,
+            "dribbles": 5,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 744,
+            "key_passes": 10,
+            "woodwork": 1,
+            "xg": 0.19,
+            "xa": 0.83,
+            "pass_accuracy": 91.3
           }
         ]
       },
@@ -25364,6 +26270,42 @@
             "xg": 3.48,
             "xa": 1.84,
             "pass_accuracy": 85.0
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 15,
+            "goals": 4,
+            "assists": 3,
+            "yellow_cards": 5,
+            "red_cards": 1,
+            "rating": 7.4,
+            "injured": false,
+            "minutes": 1323,
+            "shots": 44,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 13,
+            "tackles": 17,
+            "blocks": 2,
+            "crosses": 28,
+            "interceptions": 7,
+            "clearances": 3,
+            "dispossessed": 22,
+            "duels": 138,
+            "duels_won": 64,
+            "dribble_attempts": 44,
+            "dribbles": 20,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 1,
+            "pen_missed": 0,
+            "passes": 574,
+            "key_passes": 31,
+            "woodwork": 0,
+            "xg": 3.67,
+            "xa": 1.92,
+            "pass_accuracy": 85.2
           }
         ]
       },
@@ -25517,6 +26459,42 @@
             "xg": 0.58,
             "xa": 0.23,
             "pass_accuracy": 87.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 6,
+            "goals": 0,
+            "assists": 1,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 6.56,
+            "injured": false,
+            "minutes": 131,
+            "shots": 4,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 5,
+            "tackles": 4,
+            "blocks": 0,
+            "crosses": 8,
+            "interceptions": 4,
+            "clearances": 0,
+            "dispossessed": 6,
+            "duels": 26,
+            "duels_won": 10,
+            "dribble_attempts": 1,
+            "dribbles": 0,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 130,
+            "key_passes": 3,
+            "woodwork": 0,
+            "xg": 0.75,
+            "xa": 0.3,
+            "pass_accuracy": 86.2
           }
         ]
       },
@@ -25831,6 +26809,42 @@
             "xg": 0.99,
             "xa": 0.26,
             "pass_accuracy": 89.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 1,
+            "assists": 1,
+            "yellow_cards": 2,
+            "red_cards": 0,
+            "rating": 7.22,
+            "injured": false,
+            "minutes": 898,
+            "shots": 7,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 11,
+            "tackles": 30,
+            "blocks": 3,
+            "crosses": 0,
+            "interceptions": 23,
+            "clearances": 10,
+            "dispossessed": 6,
+            "duels": 103,
+            "duels_won": 67,
+            "dribble_attempts": 14,
+            "dribbles": 5,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 623,
+            "key_passes": 7,
+            "woodwork": 0,
+            "xg": 0.99,
+            "xa": 0.3,
+            "pass_accuracy": 90.0
           }
         ]
       },
@@ -26222,6 +27236,42 @@
             "xg": 1.96,
             "xa": 2.58,
             "pass_accuracy": 84.9
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 15,
+            "goals": 3,
+            "assists": 5,
+            "yellow_cards": 4,
+            "red_cards": 0,
+            "rating": 7.44,
+            "injured": false,
+            "minutes": 1124,
+            "shots": 25,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 13,
+            "tackles": 25,
+            "blocks": 2,
+            "crosses": 66,
+            "interceptions": 8,
+            "clearances": 9,
+            "dispossessed": 6,
+            "duels": 130,
+            "duels_won": 65,
+            "dribble_attempts": 46,
+            "dribbles": 25,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 454,
+            "key_passes": 27,
+            "woodwork": 1,
+            "xg": 2.21,
+            "xa": 2.84,
+            "pass_accuracy": 85.7
           }
         ]
       },
@@ -26555,6 +27605,42 @@
             "xg": 0.38,
             "xa": 0.2,
             "pass_accuracy": 86.5
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.15,
+            "injured": false,
+            "minutes": 313,
+            "shots": 6,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 7,
+            "tackles": 2,
+            "blocks": 1,
+            "crosses": 0,
+            "interceptions": 0,
+            "clearances": 2,
+            "dispossessed": 7,
+            "duels": 26,
+            "duels_won": 6,
+            "dribble_attempts": 3,
+            "dribbles": 2,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 58,
+            "key_passes": 5,
+            "woodwork": 0,
+            "xg": 0.66,
+            "xa": 0.2,
+            "pass_accuracy": 87.9
           }
         ]
       },
@@ -26688,6 +27774,42 @@
             "xg": 2.84,
             "xa": 0.32,
             "pass_accuracy": 68.0
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 6,
+            "goals": 5,
+            "assists": 3,
+            "yellow_cards": 1,
+            "red_cards": 0,
+            "rating": 7.73,
+            "injured": false,
+            "minutes": 521,
+            "shots": 17,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 7,
+            "tackles": 2,
+            "blocks": 0,
+            "crosses": 5,
+            "interceptions": 0,
+            "clearances": 4,
+            "dispossessed": 8,
+            "duels": 89,
+            "duels_won": 46,
+            "dribble_attempts": 14,
+            "dribbles": 7,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 136,
+            "key_passes": 7,
+            "woodwork": 0,
+            "xg": 2.88,
+            "xa": 0.32,
+            "pass_accuracy": 66.9
           }
         ]
       },
@@ -27580,6 +28702,42 @@
             "xg": 0.63,
             "xa": 0.87,
             "pass_accuracy": 82.4
+          },
+          {
+            "date": "2026-12-22",
+            "appearances": 12,
+            "goals": 2,
+            "assists": 0,
+            "yellow_cards": 0,
+            "red_cards": 0,
+            "rating": 6.91,
+            "injured": false,
+            "minutes": 292,
+            "shots": 20,
+            "goals_conceded": 0,
+            "saves": 0,
+            "inside_box_saves": 0,
+            "fouls": 6,
+            "tackles": 11,
+            "blocks": 0,
+            "crosses": 33,
+            "interceptions": 3,
+            "clearances": 2,
+            "dispossessed": 5,
+            "duels": 78,
+            "duels_won": 36,
+            "dribble_attempts": 29,
+            "dribbles": 12,
+            "pen_won": 0,
+            "pen_committed": 0,
+            "pen_scored": 0,
+            "pen_missed": 0,
+            "passes": 143,
+            "key_passes": 8,
+            "woodwork": 0,
+            "xg": 0.8,
+            "xa": 0.94,
+            "pass_accuracy": 84.6
           }
         ]
       },
@@ -151137,7 +152295,7 @@
   },
   "io_stats": {
     "57": {
-      "fetched_at": "2026-12-21T01:25:38+00:00",
+      "fetched_at": "2026-12-22T03:25:22+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -151396,12 +152554,12 @@
           "won_per_match": 0.19,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "58": {
-      "fetched_at": "2026-12-21T01:25:39+00:00",
-      "played": 15,
+      "fetched_at": "2026-12-22T03:25:23+00:00",
+      "played": 16,
       "data": {
         "team": {
           "team_id": 142,
@@ -151425,17 +152583,17 @@
           "is_current": true
         },
         "summary": {
-          "matches_played": 15,
-          "wins": 5,
+          "matches_played": 16,
+          "wins": 6,
           "draws": 7,
           "losses": 3,
-          "goals_for": 27,
+          "goals_for": 29,
           "goals_against": 23,
-          "goal_difference": 4,
-          "win_percentage": 33,
-          "draw_percentage": 47,
-          "loss_percentage": 20,
-          "points_per_game": 1.47
+          "goal_difference": 6,
+          "win_percentage": 38,
+          "draw_percentage": 44,
+          "loss_percentage": 19,
+          "points_per_game": 1.56
         },
         "home_away": {
           "home": {
@@ -151448,111 +152606,111 @@
             "points_per_game": 1.25
           },
           "away": {
-            "matches_played": 7,
-            "wins": 3,
+            "matches_played": 8,
+            "wins": 4,
             "draws": 3,
             "losses": 1,
             "goals_for": null,
             "goals_against": null,
-            "points_per_game": 1.71
+            "points_per_game": 1.88
           }
         },
         "goals": {
-          "for_per_match": 1.8,
-          "against_per_match": 1.53,
-          "total_goals_per_match": 3.33,
-          "over_0_5_percentage": 87,
-          "over_1_5_percentage": 73,
-          "over_2_5_percentage": 67,
-          "over_3_5_percentage": 47,
-          "over_4_5_percentage": 27,
-          "over_5_5_percentage": 20,
-          "under_0_5_percentage": 13,
-          "under_1_5_percentage": 27,
-          "under_2_5_percentage": 33,
-          "under_3_5_percentage": 53,
-          "under_4_5_percentage": 73,
-          "under_5_5_percentage": 80
+          "for_per_match": 1.81,
+          "against_per_match": 1.44,
+          "total_goals_per_match": 3.25,
+          "over_0_5_percentage": 88,
+          "over_1_5_percentage": 75,
+          "over_2_5_percentage": 63,
+          "over_3_5_percentage": 44,
+          "over_4_5_percentage": 25,
+          "over_5_5_percentage": 19,
+          "under_0_5_percentage": 12,
+          "under_1_5_percentage": 25,
+          "under_2_5_percentage": 37,
+          "under_3_5_percentage": 56,
+          "under_4_5_percentage": 75,
+          "under_5_5_percentage": 81
         },
         "clean_sheets": {
-          "total": 4,
+          "total": 5,
           "home": 1,
-          "away": 3,
-          "percentage": 27,
+          "away": 4,
+          "percentage": 31,
           "home_percentage": 13,
-          "away_percentage": 43
+          "away_percentage": 50
         },
         "failed_to_score": {
           "total": 4,
           "home": 2,
           "away": 2,
-          "percentage": 27,
+          "percentage": 25,
           "home_percentage": 25,
-          "away_percentage": 29
+          "away_percentage": 25
         },
         "both_teams_to_score": {
           "total": 9,
           "home": 6,
           "away": 3,
-          "percentage": 60,
+          "percentage": 56,
           "home_percentage": 75,
-          "away_percentage": 43
+          "away_percentage": 38
         },
         "corners": {
-          "recorded_matches": 15,
+          "recorded_matches": 16,
           "for_total": 75,
-          "against_total": 68,
-          "for_per_match": 5,
-          "against_per_match": 4.53,
-          "total_per_match": 9.53,
-          "over_7_5_percentage": 67,
-          "over_8_5_percentage": 67,
-          "over_9_5_percentage": 47,
-          "over_10_5_percentage": 40,
-          "over_11_5_percentage": 27
+          "against_total": 76,
+          "for_per_match": 4.69,
+          "against_per_match": 4.75,
+          "total_per_match": 9.44,
+          "over_7_5_percentage": 69,
+          "over_8_5_percentage": 63,
+          "over_9_5_percentage": 44,
+          "over_10_5_percentage": 38,
+          "over_11_5_percentage": 25
         },
         "cards": {
-          "for_total": 34,
-          "against_total": 45,
-          "total": 79,
-          "for_per_match": 2.27,
-          "against_per_match": 3,
-          "total_per_match": 5.27,
+          "for_total": 39,
+          "against_total": 47,
+          "total": 86,
+          "for_per_match": 2.44,
+          "against_per_match": 2.94,
+          "total_per_match": 5.38,
           "over_1_5_percentage": 100,
-          "over_2_5_percentage": 87,
-          "over_3_5_percentage": 80,
-          "over_4_5_percentage": 53
+          "over_2_5_percentage": 88,
+          "over_3_5_percentage": 81,
+          "over_4_5_percentage": 56
         },
         "shots": {
-          "recorded_matches": 15,
-          "shots_total": 212,
-          "shots_per_match": 14.13,
-          "shots_on_target_total": 67,
-          "shots_on_target_per_match": 4.47,
+          "recorded_matches": 16,
+          "shots_total": 220,
+          "shots_per_match": 13.75,
+          "shots_on_target_total": 70,
+          "shots_on_target_per_match": 4.38,
           "shot_conversion_rate": 13
         },
         "xg": {
-          "xg_for": 23,
-          "xg_against": 24.3,
-          "xg_for_per_match": 1.53,
-          "xg_against_per_match": 1.62
+          "xg_for": 23.89,
+          "xg_against": 26.5,
+          "xg_for_per_match": 1.49,
+          "xg_against_per_match": 1.66
         },
         "possession": {
-          "average": 51,
+          "average": 50,
           "home_average": 53,
-          "away_average": 49
+          "away_average": 47
         },
         "fouls": {
-          "committed_total": 165,
-          "committed_per_match": 11,
-          "against_total": 207,
-          "against_per_match": 13.8
+          "committed_total": 189,
+          "committed_per_match": 11.81,
+          "against_total": 219,
+          "against_per_match": 13.69
         },
         "goal_timing": {
           "scored": {
-            "0_15": 5,
+            "0_15": 6,
             "16_30": 3,
-            "31_45": 3,
+            "31_45": 4,
             "46_60": 5,
             "61_75": 3,
             "76_90": 8
@@ -151567,43 +152725,43 @@
           }
         },
         "form": {
-          "overall": "lldlwdwwddddwdw",
+          "overall": "lldlwdwwddddwdww",
           "home": "lldwddwd",
-          "away": "ldwwddw"
+          "away": "ldwwddww"
         },
         "set_pieces": {
           "throw_ins": {
-            "per_match": 15.33,
+            "per_match": 15.13,
             "home_per_match": 16.63,
-            "away_per_match": 13.86,
-            "match_total_per_match": 30.27
+            "away_per_match": 13.63,
+            "match_total_per_match": 30.5
           },
           "free_kicks": {
-            "per_match": 16.4,
+            "per_match": 16.44,
             "home_per_match": 16.75,
-            "away_per_match": 16,
-            "match_total_per_match": 28.53
+            "away_per_match": 16.13,
+            "match_total_per_match": 29.31
           },
           "goal_kicks": {
-            "per_match": 8.67,
+            "per_match": 9,
             "home_per_match": 7.5,
-            "away_per_match": 10,
-            "match_total_per_match": 16.8
+            "away_per_match": 10.5,
+            "match_total_per_match": 16.94
           }
         },
         "offsides": {
-          "team_per_match": 1.2,
-          "match_total_per_match": 4.73,
-          "over_2_5_percentage": 73,
-          "over_3_5_percentage": 60,
-          "over_4_5_percentage": 47
+          "team_per_match": 1.13,
+          "match_total_per_match": 4.69,
+          "over_2_5_percentage": 75,
+          "over_3_5_percentage": 63,
+          "over_4_5_percentage": 44
         },
         "goal_timing_minutes": {
           "scored": {
-            "min_0_10": 3,
+            "min_0_10": 4,
             "min_11_20": 4,
             "min_21_30": 1,
-            "min_31_40": 2,
+            "min_31_40": 3,
             "min_41_50": 3,
             "min_51_60": 3,
             "min_61_70": 1,
@@ -151626,7 +152784,7 @@
           "match_total_goals": {
             "exactly_0": 2,
             "exactly_1": 2,
-            "exactly_2": 1,
+            "exactly_2": 2,
             "exactly_3": 3,
             "exactly_4": 3,
             "exactly_5": 1,
@@ -151636,35 +152794,35 @@
           "team_goals": {
             "exactly_0": 4,
             "exactly_1": 3,
-            "exactly_2": 4,
+            "exactly_2": 5,
             "exactly_3": 2
           }
         },
         "special_markets": {
-          "team_with_most_corners_win_percentage": 53,
-          "most_goals_in_1st_half_percentage": 20,
-          "most_goals_in_2nd_half_percentage": 40,
-          "most_corners_in_1st_half_percentage": 60,
-          "most_corners_in_2nd_half_percentage": 33,
-          "btts_and_win_percentage": 20,
-          "btts_and_draw_percentage": 33,
-          "btts_and_lose_percentage": 7,
-          "over_2_5_and_btts_percentage": 53
+          "team_with_most_corners_win_percentage": 50,
+          "most_goals_in_1st_half_percentage": 25,
+          "most_goals_in_2nd_half_percentage": 38,
+          "most_corners_in_1st_half_percentage": 63,
+          "most_corners_in_2nd_half_percentage": 31,
+          "btts_and_win_percentage": 19,
+          "btts_and_draw_percentage": 31,
+          "btts_and_lose_percentage": 6,
+          "over_2_5_and_btts_percentage": 50
         },
         "penalties": {
           "won": 1,
           "scored": 1,
           "missed": 0,
           "conceded": 1,
-          "won_per_match": 0.07,
-          "match_with_penalty_percentage": 7
+          "won_per_match": 0.06,
+          "match_with_penalty_percentage": 6
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "61": {
-      "fetched_at": "2026-12-21T01:25:40+00:00",
-      "played": 15,
+      "fetched_at": "2026-12-22T03:25:23+00:00",
+      "played": 16,
       "data": {
         "team": {
           "team_id": 136,
@@ -151688,27 +152846,27 @@
           "is_current": true
         },
         "summary": {
-          "matches_played": 15,
+          "matches_played": 16,
           "wins": 7,
           "draws": 2,
-          "losses": 6,
+          "losses": 7,
           "goals_for": 30,
-          "goals_against": 27,
-          "goal_difference": 3,
-          "win_percentage": 47,
+          "goals_against": 29,
+          "goal_difference": 1,
+          "win_percentage": 44,
           "draw_percentage": 13,
-          "loss_percentage": 40,
-          "points_per_game": 1.53
+          "loss_percentage": 44,
+          "points_per_game": 1.44
         },
         "home_away": {
           "home": {
-            "matches_played": 8,
+            "matches_played": 9,
             "wins": 5,
             "draws": 1,
-            "losses": 2,
+            "losses": 3,
             "goals_for": null,
             "goals_against": null,
-            "points_per_game": 2
+            "points_per_game": 1.78
           },
           "away": {
             "matches_played": 7,
@@ -151721,95 +152879,95 @@
           }
         },
         "goals": {
-          "for_per_match": 2,
-          "against_per_match": 1.8,
-          "total_goals_per_match": 3.8,
+          "for_per_match": 1.88,
+          "against_per_match": 1.81,
+          "total_goals_per_match": 3.69,
           "over_0_5_percentage": 100,
-          "over_1_5_percentage": 93,
-          "over_2_5_percentage": 73,
-          "over_3_5_percentage": 47,
-          "over_4_5_percentage": 40,
-          "over_5_5_percentage": 20,
+          "over_1_5_percentage": 94,
+          "over_2_5_percentage": 69,
+          "over_3_5_percentage": 44,
+          "over_4_5_percentage": 38,
+          "over_5_5_percentage": 19,
           "under_0_5_percentage": 0,
-          "under_1_5_percentage": 7,
-          "under_2_5_percentage": 27,
-          "under_3_5_percentage": 53,
-          "under_4_5_percentage": 60,
-          "under_5_5_percentage": 80
+          "under_1_5_percentage": 6,
+          "under_2_5_percentage": 31,
+          "under_3_5_percentage": 56,
+          "under_4_5_percentage": 62,
+          "under_5_5_percentage": 81
         },
         "clean_sheets": {
           "total": 3,
           "home": 2,
           "away": 1,
-          "percentage": 20,
-          "home_percentage": 25,
+          "percentage": 19,
+          "home_percentage": 22,
           "away_percentage": 14
         },
         "failed_to_score": {
-          "total": 3,
-          "home": 1,
+          "total": 4,
+          "home": 2,
           "away": 2,
-          "percentage": 20,
-          "home_percentage": 13,
+          "percentage": 25,
+          "home_percentage": 22,
           "away_percentage": 29
         },
         "both_teams_to_score": {
           "total": 9,
           "home": 5,
           "away": 4,
-          "percentage": 60,
-          "home_percentage": 63,
+          "percentage": 56,
+          "home_percentage": 56,
           "away_percentage": 57
         },
         "corners": {
-          "recorded_matches": 15,
-          "for_total": 84,
+          "recorded_matches": 16,
+          "for_total": 92,
           "against_total": 73,
-          "for_per_match": 5.6,
-          "against_per_match": 4.87,
-          "total_per_match": 10.47,
-          "over_7_5_percentage": 80,
-          "over_8_5_percentage": 67,
-          "over_9_5_percentage": 67,
-          "over_10_5_percentage": 47,
-          "over_11_5_percentage": 40
+          "for_per_match": 5.75,
+          "against_per_match": 4.56,
+          "total_per_match": 10.31,
+          "over_7_5_percentage": 81,
+          "over_8_5_percentage": 63,
+          "over_9_5_percentage": 63,
+          "over_10_5_percentage": 44,
+          "over_11_5_percentage": 38
         },
         "cards": {
-          "for_total": 35,
-          "against_total": 51,
-          "total": 86,
-          "for_per_match": 2.33,
-          "against_per_match": 3.4,
-          "total_per_match": 5.73,
+          "for_total": 37,
+          "against_total": 56,
+          "total": 93,
+          "for_per_match": 2.31,
+          "against_per_match": 3.5,
+          "total_per_match": 5.81,
           "over_1_5_percentage": 100,
-          "over_2_5_percentage": 93,
-          "over_3_5_percentage": 93,
-          "over_4_5_percentage": 73
+          "over_2_5_percentage": 94,
+          "over_3_5_percentage": 94,
+          "over_4_5_percentage": 75
         },
         "shots": {
-          "recorded_matches": 15,
-          "shots_total": 213,
-          "shots_per_match": 14.2,
-          "shots_on_target_total": 86,
-          "shots_on_target_per_match": 5.73,
-          "shot_conversion_rate": 14
+          "recorded_matches": 16,
+          "shots_total": 232,
+          "shots_per_match": 14.5,
+          "shots_on_target_total": 91,
+          "shots_on_target_per_match": 5.69,
+          "shot_conversion_rate": 13
         },
         "xg": {
-          "xg_for": 24.6,
-          "xg_against": 21.99,
-          "xg_for_per_match": 1.64,
-          "xg_against_per_match": 1.47
+          "xg_for": 26.79,
+          "xg_against": 22.89,
+          "xg_for_per_match": 1.67,
+          "xg_against_per_match": 1.43
         },
         "possession": {
-          "average": 52,
-          "home_average": 52,
+          "average": 53,
+          "home_average": 54,
           "away_average": 52
         },
         "fouls": {
-          "committed_total": 138,
-          "committed_per_match": 9.2,
-          "against_total": 203,
-          "against_per_match": 13.53
+          "committed_total": 150,
+          "committed_per_match": 9.38,
+          "against_total": 227,
+          "against_per_match": 14.19
         },
         "goal_timing": {
           "scored": {
@@ -151821,45 +152979,45 @@
             "76_90": 7
           },
           "conceded": {
-            "0_15": 1,
+            "0_15": 2,
             "16_30": 4,
-            "31_45": 3,
+            "31_45": 4,
             "46_60": 8,
             "61_75": 4,
             "76_90": 7
           }
         },
         "form": {
-          "overall": "wwldlwwlwlllwwd",
-          "home": "wdwlwlww",
+          "overall": "wwldlwwlwlllwwdl",
+          "home": "wdwlwlwwl",
           "away": "wllwlld"
         },
         "set_pieces": {
           "throw_ins": {
-            "per_match": 16.6,
-            "home_per_match": 17.75,
+            "per_match": 16.94,
+            "home_per_match": 18.22,
             "away_per_match": 15.29,
-            "match_total_per_match": 33.07
+            "match_total_per_match": 33.13
           },
           "free_kicks": {
-            "per_match": 15.27,
-            "home_per_match": 15.88,
+            "per_match": 15.81,
+            "home_per_match": 16.78,
             "away_per_match": 14.57,
-            "match_total_per_match": 25.67
+            "match_total_per_match": 26.63
           },
           "goal_kicks": {
-            "per_match": 6.47,
-            "home_per_match": 7.25,
+            "per_match": 6.38,
+            "home_per_match": 7,
             "away_per_match": 5.57,
-            "match_total_per_match": 14.13
+            "match_total_per_match": 14.44
           }
         },
         "offsides": {
-          "team_per_match": 1.2,
-          "match_total_per_match": 3.13,
-          "over_2_5_percentage": 60,
-          "over_3_5_percentage": 33,
-          "over_4_5_percentage": 20
+          "team_per_match": 1.38,
+          "match_total_per_match": 3.19,
+          "over_2_5_percentage": 63,
+          "over_3_5_percentage": 38,
+          "over_4_5_percentage": 19
         },
         "goal_timing_minutes": {
           "scored": {
@@ -151874,10 +153032,10 @@
             "min_81_90": 6
           },
           "conceded": {
-            "min_0_10": 1,
+            "min_0_10": 2,
             "min_11_20": 0,
             "min_21_30": 4,
-            "min_31_40": 3,
+            "min_31_40": 4,
             "min_41_50": 2,
             "min_51_60": 6,
             "min_61_70": 3,
@@ -151889,7 +153047,7 @@
           "match_total_goals": {
             "exactly_0": 0,
             "exactly_1": 1,
-            "exactly_2": 3,
+            "exactly_2": 4,
             "exactly_3": 4,
             "exactly_4": 1,
             "exactly_5": 3,
@@ -151897,36 +153055,36 @@
             "exactly_7": 1
           },
           "team_goals": {
-            "exactly_0": 3,
+            "exactly_0": 4,
             "exactly_1": 2,
             "exactly_2": 5,
             "exactly_3": 3
           }
         },
         "special_markets": {
-          "team_with_most_corners_win_percentage": 53,
-          "most_goals_in_1st_half_percentage": 33,
-          "most_goals_in_2nd_half_percentage": 67,
-          "most_corners_in_1st_half_percentage": 46,
-          "most_corners_in_2nd_half_percentage": 38,
-          "btts_and_win_percentage": 27,
+          "team_with_most_corners_win_percentage": 56,
+          "most_goals_in_1st_half_percentage": 38,
+          "most_goals_in_2nd_half_percentage": 63,
+          "most_corners_in_1st_half_percentage": 50,
+          "most_corners_in_2nd_half_percentage": 36,
+          "btts_and_win_percentage": 25,
           "btts_and_draw_percentage": 13,
-          "btts_and_lose_percentage": 20,
-          "over_2_5_and_btts_percentage": 60
+          "btts_and_lose_percentage": 19,
+          "over_2_5_and_btts_percentage": 56
         },
         "penalties": {
           "won": 1,
           "scored": 1,
           "missed": 0,
           "conceded": 3,
-          "won_per_match": 0.07,
-          "match_with_penalty_percentage": 27
+          "won_per_match": 0.06,
+          "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "62": {
-      "fetched_at": "2026-12-21T01:25:40+00:00",
+      "fetched_at": "2026-12-22T03:25:24+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -152099,10 +153257,10 @@
         },
         "set_pieces": {
           "throw_ins": {
-            "per_match": 17.94,
+            "per_match": 18,
             "home_per_match": 19.29,
-            "away_per_match": 16.89,
-            "match_total_per_match": 35.31
+            "away_per_match": 17,
+            "match_total_per_match": 35.38
           },
           "free_kicks": {
             "per_match": 12.56,
@@ -152185,11 +153343,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 0
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "63": {
-      "fetched_at": "2026-12-21T01:25:41+00:00",
+      "fetched_at": "2026-12-22T03:25:25+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -152448,11 +153606,11 @@
           "won_per_match": 0.06,
           "match_with_penalty_percentage": 13
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "64": {
-      "fetched_at": "2026-12-21T01:25:41+00:00",
+      "fetched_at": "2026-12-22T03:25:25+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -152711,11 +153869,11 @@
           "won_per_match": 0.06,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "65": {
-      "fetched_at": "2026-12-21T01:25:42+00:00",
+      "fetched_at": "2026-12-22T03:25:26+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -152974,11 +154132,11 @@
           "won_per_match": 0.06,
           "match_with_penalty_percentage": 13
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "66": {
-      "fetched_at": "2026-12-21T01:25:43+00:00",
+      "fetched_at": "2026-12-22T03:25:27+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -153237,11 +154395,11 @@
           "won_per_match": 0.19,
           "match_with_penalty_percentage": 31
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "67": {
-      "fetched_at": "2026-12-21T01:25:43+00:00",
+      "fetched_at": "2026-12-22T03:25:27+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -153500,11 +154658,11 @@
           "won_per_match": 0.06,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "71": {
-      "fetched_at": "2026-12-21T01:25:44+00:00",
+      "fetched_at": "2026-12-22T03:25:28+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -153763,11 +154921,11 @@
           "won_per_match": 0.25,
           "match_with_penalty_percentage": 31
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "73": {
-      "fetched_at": "2026-12-21T01:25:45+00:00",
+      "fetched_at": "2026-12-22T03:25:29+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -154026,11 +155184,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 6
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "322": {
-      "fetched_at": "2026-12-21T01:25:45+00:00",
+      "fetched_at": "2026-12-22T03:25:29+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -154289,11 +155447,11 @@
           "won_per_match": 0.19,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "341": {
-      "fetched_at": "2026-12-21T01:25:46+00:00",
+      "fetched_at": "2026-12-22T03:25:30+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -154552,11 +155710,11 @@
           "won_per_match": 0.13,
           "match_with_penalty_percentage": 13
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "349": {
-      "fetched_at": "2026-12-21T01:25:47+00:00",
+      "fetched_at": "2026-12-22T03:25:30+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -154689,7 +155847,7 @@
         },
         "xg": {
           "xg_for": 19.41,
-          "xg_against": 29.12,
+          "xg_against": 29.05,
           "xg_for_per_match": 1.21,
           "xg_against_per_match": 1.82
         },
@@ -154815,11 +155973,11 @@
           "won_per_match": 0.13,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "351": {
-      "fetched_at": "2026-12-21T01:25:47+00:00",
+      "fetched_at": "2026-12-22T03:25:31+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -154995,7 +156153,7 @@
             "per_match": 17.5,
             "home_per_match": 16.38,
             "away_per_match": 18.63,
-            "match_total_per_match": 34.88
+            "match_total_per_match": 34.94
           },
           "free_kicks": {
             "per_match": 12.13,
@@ -155078,11 +156236,11 @@
           "won_per_match": 0.13,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "354": {
-      "fetched_at": "2026-12-21T01:25:48+00:00",
+      "fetched_at": "2026-12-22T03:25:32+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -155341,11 +156499,11 @@
           "won_per_match": 0.06,
           "match_with_penalty_percentage": 6
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "397": {
-      "fetched_at": "2026-12-21T01:25:48+00:00",
+      "fetched_at": "2026-12-22T03:25:32+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -155472,12 +156630,12 @@
           "recorded_matches": 16,
           "shots_total": 285,
           "shots_per_match": 17.81,
-          "shots_on_target_total": 88,
-          "shots_on_target_per_match": 5.5,
+          "shots_on_target_total": 87,
+          "shots_on_target_per_match": 5.44,
           "shot_conversion_rate": 11
         },
         "xg": {
-          "xg_for": 30.72,
+          "xg_for": 30.65,
           "xg_against": 19.39,
           "xg_for_per_match": 1.92,
           "xg_against_per_match": 1.21
@@ -155604,11 +156762,11 @@
           "won_per_match": 0.13,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "402": {
-      "fetched_at": "2026-12-21T01:25:49+00:00",
+      "fetched_at": "2026-12-22T03:25:33+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -155867,11 +157025,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "1044": {
-      "fetched_at": "2026-12-21T01:25:50+00:00",
+      "fetched_at": "2026-12-22T03:25:34+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -156130,11 +157288,11 @@
           "won_per_match": 0,
           "match_with_penalty_percentage": 19
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     },
     "1076": {
-      "fetched_at": "2026-12-21T01:25:50+00:00",
+      "fetched_at": "2026-12-22T03:25:34+00:00",
       "played": 16,
       "data": {
         "team": {
@@ -156393,7 +157551,7 @@
           "won_per_match": 0.13,
           "match_with_penalty_percentage": 25
         },
-        "last_updated": "2026-12-21 01:00:25"
+        "last_updated": "2026-12-22 03:00:23"
       }
     }
   },
@@ -267728,6 +268886,642 @@
         }
       },
       "cards_ok": true
+    },
+    "m_1K4kuY": {
+      "event": {
+        "match_id": "m_1K4kuY",
+        "match_date": "2026-12-21",
+        "match_time": "20:00",
+        "match_status": "Finished",
+        "match_hometeam_id": "t_4R934X",
+        "match_awayteam_id": "t_4RqKpo",
+        "match_hometeam_name": "Chelsea",
+        "match_awayteam_name": "Aston Villa",
+        "match_hometeam_score": "0",
+        "match_awayteam_score": "2",
+        "match_hometeam_system": "4-2-3-1",
+        "match_awayteam_system": "4-2-3-1",
+        "lineup": {
+          "home": {
+            "starting_lineups": [
+              {
+                "lineup_player": "Emiliano Martínez",
+                "lineup_number": "1",
+                "lineup_position": "1",
+                "player_key": "p_2o1R3c"
+              },
+              {
+                "lineup_player": "Malo Gusto",
+                "lineup_number": "27",
+                "lineup_position": "2",
+                "player_key": "p_2xCANn"
+              },
+              {
+                "lineup_player": "Josh Acheampong",
+                "lineup_number": "34",
+                "lineup_position": "3",
+                "player_key": "p_4I5Jns"
+              },
+              {
+                "lineup_player": "Levi Colwill",
+                "lineup_number": "6",
+                "lineup_position": "4",
+                "player_key": "p_254nmd"
+              },
+              {
+                "lineup_player": "Pep Chavarría",
+                "lineup_number": "29",
+                "lineup_position": "5",
+                "player_key": "p_2nH2h2"
+              },
+              {
+                "lineup_player": "Moisés Caicedo",
+                "lineup_number": "25",
+                "lineup_position": "6",
+                "player_key": "p_3Q0HgU"
+              },
+              {
+                "lineup_player": "Roméo Lavia",
+                "lineup_number": "45",
+                "lineup_position": "7",
+                "player_key": "p_4ez1Ug"
+              },
+              {
+                "lineup_player": "Estêvão",
+                "lineup_number": "41",
+                "lineup_position": "8",
+                "player_key": "p_0noAr9"
+              },
+              {
+                "lineup_player": "Morgan Rogers",
+                "lineup_number": "17",
+                "lineup_position": "9",
+                "player_key": "p_1Hb4kD"
+              },
+              {
+                "lineup_player": "Pedro Neto",
+                "lineup_number": "7",
+                "lineup_position": "10",
+                "player_key": "p_1hk9Kg"
+              },
+              {
+                "lineup_player": "Danny Welbeck",
+                "lineup_number": "18",
+                "lineup_position": "11",
+                "player_key": "p_1Xu9qX"
+              }
+            ]
+          },
+          "away": {
+            "starting_lineups": [
+              {
+                "lineup_player": "Zion Suzuki",
+                "lineup_number": "1",
+                "lineup_position": "1",
+                "player_key": "p_3YwFnk"
+              },
+              {
+                "lineup_player": "Matty Cash",
+                "lineup_number": "2",
+                "lineup_position": "2",
+                "player_key": "p_4XqTah"
+              },
+              {
+                "lineup_player": "Taylor Harwood-Bellis",
+                "lineup_number": "4",
+                "lineup_position": "3",
+                "player_key": "p_0ClNLd"
+              },
+              {
+                "lineup_player": "Pau Torres",
+                "lineup_number": "14",
+                "lineup_position": "4",
+                "player_key": "p_0QgSKb"
+              },
+              {
+                "lineup_player": "Ian Maatsen",
+                "lineup_number": "22",
+                "lineup_position": "5",
+                "player_key": "p_05Kbzt"
+              },
+              {
+                "lineup_player": "Boubacar Kamara",
+                "lineup_number": "8",
+                "lineup_position": "6",
+                "player_key": "p_2zceWU"
+              },
+              {
+                "lineup_player": "João Gomes",
+                "lineup_number": "35",
+                "lineup_position": "7",
+                "player_key": "p_179WVr"
+              },
+              {
+                "lineup_player": "Alysson Edward",
+                "lineup_number": "47",
+                "lineup_position": "8",
+                "player_key": "p_3FRiNW"
+              },
+              {
+                "lineup_player": "John McGinn",
+                "lineup_number": "7",
+                "lineup_position": "9",
+                "player_key": "p_3gdecS"
+              },
+              {
+                "lineup_player": "Johan Manzambi",
+                "lineup_number": "44",
+                "lineup_position": "10",
+                "player_key": "p_4WMacA"
+              },
+              {
+                "lineup_player": "Nicolas Jackson",
+                "lineup_number": "11",
+                "lineup_position": "11",
+                "player_key": "p_3giUjN"
+              }
+            ]
+          }
+        },
+        "statistics": [
+          {
+            "type": "Ball Possession",
+            "home": "68%",
+            "away": "32%"
+          }
+        ],
+        "match_hometeam_coach": "Xabi Alonso",
+        "match_awayteam_coach": "Unai Emery"
+      },
+      "players": {
+        "p_1Xu9qX": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "fl": 1,
+          "dl": 3,
+          "ps": 6,
+          "pst": 6,
+          "kp": 1,
+          "xg": 0.28,
+          "no": "18"
+        },
+        "p_2R9Ynq": {
+          "t": "t_4R934X",
+          "no": "14"
+        },
+        "p_4d3Hv8": {
+          "t": "t_4RqKpo",
+          "no": "40"
+        },
+        "p_3COnIt": {
+          "t": "t_4RqKpo",
+          "tk": 1,
+          "dw": 2,
+          "dl": 1,
+          "ps": 1,
+          "pst": 1,
+          "no": "6"
+        },
+        "p_2o1R3c": {
+          "t": "t_4R934X",
+          "sv": 1,
+          "gc": 2,
+          "sib": 1,
+          "ps": 25,
+          "pst": 27,
+          "no": "1"
+        },
+        "p_3gdecS": {
+          "t": "t_4RqKpo",
+          "sh": 1,
+          "fl": 2,
+          "tk": 2,
+          "cl": 2,
+          "dp": 1,
+          "dw": 4,
+          "dl": 5,
+          "dba": 2,
+          "ps": 14,
+          "pst": 20,
+          "kp": 1,
+          "xg": 0.08,
+          "xa": 0.02,
+          "no": "7",
+          "c": 1,
+          "yc": 1
+        },
+        "p_4BuKXz": {
+          "t": "t_4RqKpo",
+          "in": 1,
+          "cl": 5,
+          "dw": 2,
+          "ps": 2,
+          "pst": 3,
+          "no": "5"
+        },
+        "p_49VLdA": {
+          "t": "t_4RqKpo",
+          "fl": 1,
+          "cl": 1,
+          "dw": 3,
+          "dl": 3,
+          "ps": 3,
+          "pst": 9,
+          "xa": 0.01,
+          "no": "10"
+        },
+        "p_4XqTah": {
+          "t": "t_4RqKpo",
+          "fl": 2,
+          "tk": 2,
+          "bl": 1,
+          "crt": 1,
+          "cl": 2,
+          "dw": 2,
+          "dl": 3,
+          "ps": 8,
+          "pst": 12,
+          "no": "2"
+        },
+        "p_2Z4si7": {
+          "t": "t_4RqKpo",
+          "tk": 2,
+          "in": 1,
+          "cl": 2,
+          "dw": 3,
+          "ps": 1,
+          "pst": 1,
+          "no": "29"
+        },
+        "p_0QgSKb": {
+          "t": "t_4RqKpo",
+          "fl": 1,
+          "tk": 3,
+          "bl": 1,
+          "in": 1,
+          "cl": 6,
+          "dw": 5,
+          "dl": 1,
+          "dbs": 1,
+          "dba": 1,
+          "ps": 31,
+          "pst": 37,
+          "no": "14"
+        },
+        "p_2zceWU": {
+          "t": "t_4RqKpo",
+          "fl": 2,
+          "tk": 1,
+          "bl": 1,
+          "in": 2,
+          "cl": 1,
+          "dp": 1,
+          "dw": 5,
+          "dl": 4,
+          "ps": 20,
+          "pst": 22,
+          "no": "8"
+        },
+        "p_1hk9Kg": {
+          "t": "t_4R934X",
+          "sh": 2,
+          "fl": 1,
+          "tk": 1,
+          "cr": 1,
+          "crt": 9,
+          "in": 1,
+          "dw": 5,
+          "dl": 2,
+          "dbs": 3,
+          "dba": 4,
+          "ps": 52,
+          "pst": 57,
+          "kp": 3,
+          "xg": 0.25,
+          "xa": 0.26,
+          "no": "7"
+        },
+        "p_1Hb4kD": {
+          "t": "t_4R934X",
+          "sh": 3,
+          "fl": 1,
+          "tk": 1,
+          "cr": 1,
+          "crt": 9,
+          "cl": 1,
+          "dp": 3,
+          "dw": 7,
+          "dl": 9,
+          "dbs": 3,
+          "dba": 5,
+          "ps": 31,
+          "pst": 41,
+          "kp": 2,
+          "xg": 0.11,
+          "xa": 0.07,
+          "no": "17"
+        },
+        "p_20dNlt": {
+          "t": "t_4R934X",
+          "no": "3"
+        },
+        "p_25ECZs": {
+          "t": "t_4R934X",
+          "no": "5"
+        },
+        "p_0ClNLd": {
+          "t": "t_4RqKpo",
+          "bl": 1,
+          "cl": 5,
+          "dw": 1,
+          "dl": 1,
+          "ps": 29,
+          "pst": 32,
+          "no": "4"
+        },
+        "p_05Kbzt": {
+          "t": "t_4RqKpo",
+          "sh": 1,
+          "fl": 2,
+          "tk": 4,
+          "bl": 3,
+          "cl": 3,
+          "dp": 2,
+          "dw": 6,
+          "dl": 8,
+          "dbs": 2,
+          "dba": 4,
+          "ps": 29,
+          "pst": 34,
+          "xg": 0.34,
+          "xa": 0.06,
+          "no": "22"
+        },
+        "p_2nH2h2": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "tk": 2,
+          "cr": 1,
+          "crt": 3,
+          "dw": 4,
+          "dl": 6,
+          "dba": 3,
+          "ps": 43,
+          "pst": 47,
+          "kp": 3,
+          "xg": 0.04,
+          "xa": 0.17,
+          "no": "29"
+        },
+        "p_48SKOM": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "crt": 2,
+          "dp": 1,
+          "dw": 2,
+          "dl": 3,
+          "dba": 1,
+          "ps": 6,
+          "pst": 11,
+          "xg": 0.04,
+          "no": "9"
+        },
+        "p_4S46R1": {
+          "t": "t_4RqKpo",
+          "no": "13"
+        },
+        "p_3YwFnk": {
+          "t": "t_4RqKpo",
+          "sv": 5,
+          "sib": 4,
+          "cl": 4,
+          "dw": 1,
+          "ps": 23,
+          "pst": 41,
+          "no": "1",
+          "yc": 1
+        },
+        "p_2t8CbN": {
+          "t": "t_4R934X",
+          "sh": 3,
+          "cr": 1,
+          "crt": 4,
+          "dp": 1,
+          "dl": 2,
+          "dba": 1,
+          "ps": 24,
+          "pst": 27,
+          "kp": 1,
+          "xg": 0.19,
+          "xa": 0.08,
+          "no": "10"
+        },
+        "p_254nmd": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "fl": 1,
+          "in": 1,
+          "cl": 1,
+          "dw": 2,
+          "dl": 1,
+          "ps": 59,
+          "pst": 67,
+          "xg": 0.07,
+          "xa": 0.01,
+          "no": "6",
+          "yc": 1
+        },
+        "p_3Q0HgU": {
+          "t": "t_4R934X",
+          "fl": 2,
+          "tk": 4,
+          "crt": 1,
+          "in": 1,
+          "dp": 3,
+          "dw": 8,
+          "dl": 6,
+          "dba": 1,
+          "ps": 78,
+          "pst": 83,
+          "kp": 1,
+          "xa": 0.17,
+          "no": "25",
+          "c": 1
+        },
+        "p_179WVr": {
+          "t": "t_4RqKpo",
+          "fl": 5,
+          "tk": 4,
+          "dw": 8,
+          "dl": 5,
+          "ps": 15,
+          "pst": 19,
+          "no": "35",
+          "yc": 2,
+          "rc": 1
+        },
+        "p_4ez1Ug": {
+          "t": "t_4R934X",
+          "tk": 2,
+          "in": 2,
+          "dw": 5,
+          "ps": 48,
+          "pst": 49,
+          "kp": 1,
+          "xa": 0.04,
+          "no": "45"
+        },
+        "p_2xCANn": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "fl": 3,
+          "tk": 1,
+          "cr": 1,
+          "crt": 3,
+          "in": 2,
+          "dp": 3,
+          "dw": 3,
+          "dl": 7,
+          "ps": 22,
+          "pst": 25,
+          "kp": 1,
+          "xg": 0.03,
+          "xa": 0.02,
+          "no": "27"
+        },
+        "p_3giUjN": {
+          "t": "t_4RqKpo",
+          "sh": 2,
+          "fl": 4,
+          "tk": 3,
+          "dp": 2,
+          "dw": 8,
+          "dl": 9,
+          "dbs": 1,
+          "dba": 2,
+          "ps": 16,
+          "pst": 22,
+          "kp": 3,
+          "xg": 0.12,
+          "xa": 0.2,
+          "no": "11"
+        },
+        "p_32i7Ki": {
+          "t": "t_4R934X",
+          "sh": 1,
+          "fl": 2,
+          "crt": 2,
+          "dl": 4,
+          "ps": 15,
+          "pst": 19,
+          "kp": 1,
+          "xg": 0.17,
+          "xa": 0.07,
+          "no": "4",
+          "yc": 1
+        },
+        "p_14wT5S": {
+          "t": "t_4R934X",
+          "no": "39"
+        },
+        "p_4I5Jns": {
+          "t": "t_4R934X",
+          "tk": 3,
+          "in": 1,
+          "cl": 3,
+          "dw": 8,
+          "dl": 8,
+          "ps": 61,
+          "pst": 62,
+          "xa": 0.01,
+          "no": "34"
+        },
+        "p_11XWgo": {
+          "t": "t_4R934X",
+          "no": "2"
+        },
+        "p_4WMacA": {
+          "t": "t_4RqKpo",
+          "a": 2,
+          "sh": 1,
+          "fl": 3,
+          "tk": 3,
+          "cr": 1,
+          "crt": 1,
+          "cl": 2,
+          "dp": 2,
+          "dw": 7,
+          "dl": 8,
+          "dbs": 1,
+          "dba": 3,
+          "ps": 8,
+          "pst": 12,
+          "kp": 2,
+          "xg": 0.02,
+          "xa": 0.31,
+          "no": "44"
+        },
+        "p_3BRyf4": {
+          "t": "t_4R934X",
+          "no": "23"
+        },
+        "p_0noAr9": {
+          "t": "t_4R934X",
+          "sh": 5,
+          "fl": 1,
+          "tk": 3,
+          "cr": 1,
+          "crt": 8,
+          "dp": 1,
+          "dw": 10,
+          "dl": 10,
+          "dbs": 2,
+          "dba": 7,
+          "ps": 32,
+          "pst": 35,
+          "kp": 1,
+          "xg": 0.17,
+          "xa": 0.07,
+          "no": "41"
+        },
+        "p_3xRkyt": {
+          "t": "t_4RqKpo",
+          "tk": 1,
+          "dw": 1,
+          "dl": 2,
+          "dba": 1,
+          "ps": 2,
+          "pst": 6,
+          "no": "19"
+        },
+        "p_3FRiNW": {
+          "t": "t_4RqKpo",
+          "g": 2,
+          "sh": 3,
+          "fl": 2,
+          "crt": 1,
+          "in": 1,
+          "dp": 1,
+          "dw": 3,
+          "dl": 4,
+          "dbs": 1,
+          "dba": 1,
+          "ps": 2,
+          "pst": 3,
+          "xg": 1.05,
+          "no": "47",
+          "yc": 1
+        },
+        "p_2Msq5E": {
+          "t": "t_4RqKpo",
+          "no": "48"
+        },
+        "p_2J3fmy": {
+          "t": "t_4RqKpo",
+          "no": "39"
+        }
+      },
+      "cards_ok": false
     }
   },
   "pitch_players": {
