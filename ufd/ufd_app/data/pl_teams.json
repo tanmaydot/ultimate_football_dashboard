@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-28T02:16:34+00:00",
+    "generated_at": "2026-12-29T04:18:48+00:00",
     "competition": {
       "code": "PL",
       "name": "Premier League"
@@ -9,7 +9,7 @@
     "season": {
       "start": "2026-08-21",
       "end": "2027-05-30",
-      "current_matchday": 17
+      "current_matchday": 18
     },
     "report": {
       "stages": [
@@ -31,12 +31,12 @@
         {
           "name": "finished matches (clean sheets)",
           "ok": true,
-          "detail": "167 matches, 0 new since the last build"
+          "detail": "170 matches, 3 new since the last build"
         },
         {
           "name": "pitchapi matches (lineups, formations, possession, player numbers)",
           "ok": true,
-          "detail": "170 finished: 3 new, 7 read again (3 new, 7 recent), 160 unchanged and not requested"
+          "detail": "170 finished: 0 new, 10 read again (10 recent), 160 unchanged and not requested"
         },
         {
           "name": "pitchapi team matching",
@@ -66,12 +66,12 @@
         {
           "name": "history",
           "ok": true,
-          "detail": "results stored 167, last match date 2026-12-27, pitch matches stored 170, team snapshots 445, player snapshots 4626"
+          "detail": "results stored 170, last match date 2026-12-27, pitch matches stored 170, team snapshots 446, player snapshots 4626"
         },
         {
           "name": "updated this run",
           "ok": true,
-          "detail": "0 new result(s); PitchAPI 3 new / 7 re-read / 160 untouched; footballdata.io 20 club(s) refreshed"
+          "detail": "3 new result(s); PitchAPI 0 new / 10 re-read / 160 untouched; footballdata.io 20 club(s) refreshed"
         }
       ],
       "unmatched_footballdata_io": [],
@@ -96,11 +96,11 @@
         "cards_not_reconciled": 32
       },
       "updates": {
-        "new_results": 0,
+        "new_results": 3,
         "pitchapi_matches": {
           "finished": 170,
-          "new": 3,
-          "refreshed": 7,
+          "new": 0,
+          "refreshed": 10,
           "unchanged": 160
         },
         "footballdata_io": {
@@ -110,10 +110,10 @@
       }
     },
     "history": {
-      "results_stored": 167,
+      "results_stored": 170,
       "last_match_date": "2026-12-27",
       "pitch_matches_stored": 170,
-      "team_snapshots": 445,
+      "team_snapshots": 446,
       "player_snapshots": 4626
     }
   },
@@ -2386,7 +2386,7 @@
               "won_per_match": 0.18,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -4536,7 +4536,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 6
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -6717,7 +6717,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 24
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -8520,7 +8520,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 0
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -10582,7 +10582,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 12
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -12905,7 +12905,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -14953,7 +14953,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 12
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -16540,7 +16540,7 @@
         "points": 14,
         "avg_points": 0.82,
         "form": null,
-        "clean_sheets": 0,
+        "clean_sheets": 1,
         "possession": 54.8,
         "possession_matches": 17,
         "possession_source": "pitchapi",
@@ -17179,7 +17179,7 @@
               "won_per_match": 0.18,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -19181,7 +19181,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 24
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -21429,7 +21429,7 @@
               "won_per_match": 0.24,
               "match_with_penalty_percentage": 28
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -23673,7 +23673,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 6
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -26189,7 +26189,7 @@
               "won_per_match": 0.18,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -28207,7 +28207,7 @@
               "won_per_match": 0.12,
               "match_with_penalty_percentage": 12
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -30388,7 +30388,7 @@
               "won_per_match": 0.12,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -32291,7 +32291,7 @@
               "won_per_match": 0.12,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -34461,7 +34461,7 @@
               "won_per_match": 0.06,
               "match_with_penalty_percentage": 6
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -36730,7 +36730,7 @@
               "won_per_match": 0.12,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -38950,7 +38950,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 24
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -41099,7 +41099,7 @@
               "won_per_match": 0,
               "match_with_penalty_percentage": 18
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
@@ -43354,7 +43354,7 @@
               "won_per_match": 0.12,
               "match_with_penalty_percentage": 24
             },
-            "last_updated": "2026-12-28 02:00:26"
+            "last_updated": "2026-12-29 04:00:23"
           }
         }
       }
