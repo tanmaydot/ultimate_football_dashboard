@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:14:10+00:00",
+  "generated_at": "2027-01-01T14:53:46+00:00",
   "team_model": {
     "test_seasons": [
       "2016-17",
@@ -14,7 +14,7 @@
       "2025-26",
       "2026-27"
     ],
-    "matches": 3920,
+    "matches": 3980,
     "params": {
       "half_life": 365.0,
       "window": 1460,
@@ -33,85 +33,85 @@
     },
     "scores": {
       "model": {
-        "n": 3920,
-        "rps": 0.1992,
-        "log_loss": 0.9691,
-        "brier": 0.5754,
-        "accuracy": 0.5395
+        "n": 3980,
+        "rps": 0.1989,
+        "log_loss": 0.9693,
+        "brier": 0.5755,
+        "accuracy": 0.5392
       },
       "constant_home_draw_away_rates": {
-        "n": 3920,
-        "rps": 0.2328,
-        "log_loss": 1.066,
-        "brier": 0.6449,
-        "accuracy": 0.4454
+        "n": 3980,
+        "rps": 0.2326,
+        "log_loss": 1.0666,
+        "brier": 0.6453,
+        "accuracy": 0.4445
       },
       "with_form_term": {
-        "n": 3920,
-        "rps": 0.1996,
-        "log_loss": 0.9705,
-        "brier": 0.5764,
-        "accuracy": 0.5408
-      },
-      "with_h2h_term": {
-        "n": 3920,
-        "rps": 0.1999,
+        "n": 3980,
+        "rps": 0.1994,
         "log_loss": 0.9708,
         "brier": 0.5766,
-        "accuracy": 0.5398
+        "accuracy": 0.5405
+      },
+      "with_h2h_term": {
+        "n": 3980,
+        "rps": 0.1996,
+        "log_loss": 0.9709,
+        "brier": 0.5767,
+        "accuracy": 0.5399
       },
       "without_dixon_coles": {
-        "n": 3920,
-        "rps": 0.1992,
-        "log_loss": 0.969,
-        "brier": 0.5753,
-        "accuracy": 0.539
+        "n": 3980,
+        "rps": 0.1989,
+        "log_loss": 0.9693,
+        "brier": 0.5755,
+        "accuracy": 0.5387
       },
       "without_time_decay": {
-        "n": 3920,
-        "rps": 0.2017,
+        "n": 3980,
+        "rps": 0.2013,
         "log_loss": 0.9761,
         "brier": 0.5803,
-        "accuracy": 0.5306
+        "accuracy": 0.5302
       },
       "without_shrinkage": {
-        "n": 3920,
-        "rps": 0.1999,
+        "n": 3980,
+        "rps": 0.1996,
         "log_loss": 0.9725,
-        "brier": 0.5766,
-        "accuracy": 0.5408
+        "brier": 0.5767,
+        "accuracy": 0.5405
       }
     },
     "rps_difference_vs": {
       "constant_home_draw_away_rates": {
-        "mean": -0.03358,
-        "low": -0.03751,
-        "high": -0.02983
+        "mean": -0.03371,
+        "low": -0.03754,
+        "high": -0.02997
       },
       "with_form_term": {
-        "mean": -0.00041,
-        "low": -0.00125,
-        "high": 0.00049
+        "mean": -0.00048,
+        "low": -0.00132,
+        "high": 0.0004
       },
       "with_h2h_term": {
-        "mean": -0.00067,
-        "low": -0.00114,
-        "high": -0.00019
+        "mean": -0.00064,
+        "low": -0.00111,
+        "high": -0.00017
       },
       "without_dixon_coles": {
-        "mean": 2e-05,
-        "low": -6e-05,
-        "high": 9e-05
+        "mean": 1e-05,
+        "low": -7e-05,
+        "high": 8e-05
       },
       "without_time_decay": {
-        "mean": -0.00245,
-        "low": -0.00339,
-        "high": -0.00147
+        "mean": -0.00238,
+        "low": -0.00333,
+        "high": -0.0014
       },
       "without_shrinkage": {
-        "mean": -0.00072,
-        "low": -0.00146,
-        "high": 5e-05
+        "mean": -0.00069,
+        "low": -0.00145,
+        "high": 8e-05
       }
     },
     "per_season": {
@@ -186,11 +186,11 @@
         "accuracy": 0.4658
       },
       "2026-27": {
-        "n": 120,
-        "rps": 0.2121,
-        "log_loss": 1.0358,
-        "brier": 0.6202,
-        "accuracy": 0.4833
+        "n": 180,
+        "rps": 0.2013,
+        "log_loss": 1.0174,
+        "brier": 0.6085,
+        "accuracy": 0.4944
       }
     },
     "per_season_constant": {
@@ -265,61 +265,61 @@
         "accuracy": 0.4263
       },
       "2026-27": {
-        "n": 120,
-        "rps": 0.2287,
-        "log_loss": 1.0857,
-        "brier": 0.6576,
-        "accuracy": 0.4167
+        "n": 180,
+        "rps": 0.2262,
+        "log_loss": 1.0926,
+        "brier": 0.6621,
+        "accuracy": 0.4056
       }
     },
     "calibration": [
       {
         "bin": "0.0-0.1",
-        "n": 342,
+        "n": 343,
         "predicted": 0.074,
         "observed": 0.082
       },
       {
         "bin": "0.1-0.2",
-        "n": 1549,
+        "n": 1567,
         "predicted": 0.159,
-        "observed": 0.134
+        "observed": 0.133
       },
       {
         "bin": "0.2-0.3",
-        "n": 4759,
+        "n": 4836,
         "predicted": 0.253,
         "observed": 0.252
       },
       {
         "bin": "0.3-0.4",
-        "n": 1786,
+        "n": 1822,
         "predicted": 0.346,
-        "observed": 0.343
+        "observed": 0.341
       },
       {
         "bin": "0.4-0.5",
-        "n": 1396,
+        "n": 1418,
         "predicted": 0.449,
-        "observed": 0.448
+        "observed": 0.449
       },
       {
         "bin": "0.5-0.6",
-        "n": 930,
+        "n": 944,
         "predicted": 0.546,
-        "observed": 0.554
+        "observed": 0.555
       },
       {
         "bin": "0.6-0.7",
-        "n": 593,
+        "n": 604,
         "predicted": 0.645,
-        "observed": 0.691
+        "observed": 0.69
       },
       {
         "bin": "0.7-0.8",
-        "n": 310,
+        "n": 311,
         "predicted": 0.742,
-        "observed": 0.774
+        "observed": 0.775
       },
       {
         "bin": "0.8-0.9",
@@ -335,11 +335,11 @@
       }
     ],
     "goals": {
-      "mean_predicted_home_goals": 1.545,
-      "mean_actual_home_goals": 1.556,
-      "mean_predicted_away_goals": 1.261,
-      "mean_actual_away_goals": 1.278,
-      "mae_total_goals": 1.306
+      "mean_predicted_home_goals": 1.544,
+      "mean_actual_home_goals": 1.553,
+      "mean_predicted_away_goals": 1.262,
+      "mean_actual_away_goals": 1.281,
+      "mae_total_goals": 1.304
     },
     "tuned_on_seasons": [
       "2005-06",
@@ -347,8 +347,8 @@
     ]
   },
   "player_model": {
-    "matches": 120,
-    "split_after_match": 69,
+    "matches": 180,
+    "split_after_match": 104,
     "params": {
       "k90": 2.0,
       "k90_xg": 3.0,
@@ -366,324 +366,324 @@
       "trend_margin": 0.35
     },
     "tuning_window": {
-      "matches": 66,
+      "matches": 101,
       "variants": {
         "model": {
-          "player_matches": 2770,
-          "goal_rate_actual": 0.0523,
+          "player_matches": 4643,
+          "goal_rate_actual": 0.0476,
           "goal": {
-            "brier": 0.04512,
-            "log_loss": 0.1772,
-            "auc": 0.806
-          },
-          "assist": {
-            "brier": 0.03732,
-            "log_loss": 0.1569,
-            "auc": 0.778
-          },
-          "goal_or_assist": {
-            "brier": 0.07123,
-            "log_loss": 0.2632,
-            "auc": 0.793
-          },
-          "top3_scorer_hit_rate": 0.643,
-          "top3_random_hit_rate": 0.21,
-          "rating": {
-            "n": 1443,
-            "mae": 0.619
-          }
-        },
-        "season_totals_only": {
-          "player_matches": 2770,
-          "goal_rate_actual": 0.0523,
-          "goal": {
-            "brier": 0.04735,
-            "log_loss": 0.1869,
-            "auc": 0.788
-          },
-          "assist": {
-            "brier": 0.03866,
-            "log_loss": 0.1684,
-            "auc": 0.759
-          },
-          "goal_or_assist": {
-            "brier": 0.07388,
-            "log_loss": 0.2754,
-            "auc": 0.783
-          },
-          "top3_scorer_hit_rate": 0.524,
-          "top3_random_hit_rate": 0.21,
-          "rating": {
-            "n": 1443,
-            "mae": 0.619
-          }
-        },
-        "without_xg": {
-          "player_matches": 2770,
-          "goal_rate_actual": 0.0523,
-          "goal": {
-            "brier": 0.04703,
-            "log_loss": 0.1854,
-            "auc": 0.79
-          },
-          "assist": {
-            "brier": 0.03837,
-            "log_loss": 0.1666,
-            "auc": 0.762
-          },
-          "goal_or_assist": {
-            "brier": 0.07342,
-            "log_loss": 0.2734,
-            "auc": 0.784
-          },
-          "top3_scorer_hit_rate": 0.524,
-          "top3_random_hit_rate": 0.21,
-          "rating": {
-            "n": 1443,
-            "mae": 0.619
-          }
-        },
-        "without_recent": {
-          "player_matches": 2770,
-          "goal_rate_actual": 0.0523,
-          "goal": {
-            "brier": 0.04512,
-            "log_loss": 0.1771,
-            "auc": 0.806
-          },
-          "assist": {
-            "brier": 0.03735,
-            "log_loss": 0.157,
-            "auc": 0.778
-          },
-          "goal_or_assist": {
-            "brier": 0.07124,
-            "log_loss": 0.2631,
-            "auc": 0.794
-          },
-          "top3_scorer_hit_rate": 0.631,
-          "top3_random_hit_rate": 0.21,
-          "rating": {
-            "n": 1443,
-            "mae": 0.619
-          }
-        },
-        "without_opponent_context": {
-          "player_matches": 2770,
-          "goal_rate_actual": 0.0523,
-          "goal": {
-            "brier": 0.04525,
-            "log_loss": 0.1776,
-            "auc": 0.805
-          },
-          "assist": {
-            "brier": 0.03729,
-            "log_loss": 0.1567,
-            "auc": 0.78
-          },
-          "goal_or_assist": {
-            "brier": 0.07138,
-            "log_loss": 0.2635,
-            "auc": 0.794
-          },
-          "top3_scorer_hit_rate": 0.643,
-          "top3_random_hit_rate": 0.21,
-          "rating": {
-            "n": 1443,
-            "mae": 0.631
-          }
-        }
-      },
-      "baselines": {
-        "constant_rate": {
-          "brier": 0.04972,
-          "log_loss": 0.2098,
-          "auc": 0.45
-        },
-        "season_goals_per_match": {
-          "brier": 0.06399,
-          "log_loss": 0.2687,
-          "auc": 0.385
-        },
-        "position_average": {
-          "brier": 0.0463,
-          "log_loss": 0.1826,
-          "auc": 0.788
-        },
-        "last_rating": {
-          "mae": 0.829,
-          "n": 1443
-        },
-        "season_mean_rating": {
-          "mae": 0.728,
-          "n": 1443
-        },
-        "position_mean_rating": {
-          "mae": 0.643,
-          "n": 1443
-        }
-      },
-      "scorers": 145
-    },
-    "holdout_window": {
-      "matches": 51,
-      "variants": {
-        "model": {
-          "player_matches": 2735,
-          "goal_rate_actual": 0.0435,
-          "goal": {
-            "brier": 0.0381,
-            "log_loss": 0.1497,
-            "auc": 0.827
-          },
-          "assist": {
-            "brier": 0.02883,
-            "log_loss": 0.1196,
-            "auc": 0.797
-          },
-          "goal_or_assist": {
-            "brier": 0.05765,
-            "log_loss": 0.2102,
-            "auc": 0.811
-          },
-          "top3_scorer_hit_rate": 0.657,
-          "top3_random_hit_rate": 0.184,
-          "rating": {
-            "n": 1353,
-            "mae": 0.613
-          }
-        },
-        "season_totals_only": {
-          "player_matches": 2735,
-          "goal_rate_actual": 0.0435,
-          "goal": {
-            "brier": 0.03956,
-            "log_loss": 0.1569,
-            "auc": 0.814
-          },
-          "assist": {
-            "brier": 0.02967,
-            "log_loss": 0.127,
-            "auc": 0.78
-          },
-          "goal_or_assist": {
-            "brier": 0.0598,
-            "log_loss": 0.2186,
-            "auc": 0.799
-          },
-          "top3_scorer_hit_rate": 0.671,
-          "top3_random_hit_rate": 0.184,
-          "rating": {
-            "n": 1353,
-            "mae": 0.613
-          }
-        },
-        "without_xg": {
-          "player_matches": 2735,
-          "goal_rate_actual": 0.0435,
-          "goal": {
-            "brier": 0.03922,
-            "log_loss": 0.1547,
+            "brier": 0.0411,
+            "log_loss": 0.1626,
             "auc": 0.817
           },
           "assist": {
-            "brier": 0.02942,
-            "log_loss": 0.1246,
+            "brier": 0.03238,
+            "log_loss": 0.1376,
             "auc": 0.783
           },
           "goal_or_assist": {
-            "brier": 0.05931,
-            "log_loss": 0.2163,
-            "auc": 0.801
+            "brier": 0.06354,
+            "log_loss": 0.2369,
+            "auc": 0.8
           },
-          "top3_scorer_hit_rate": 0.671,
-          "top3_random_hit_rate": 0.184,
+          "top3_scorer_hit_rate": 0.664,
+          "top3_random_hit_rate": 0.197,
           "rating": {
-            "n": 1353,
-            "mae": 0.613
+            "n": 2364,
+            "mae": 0.616
+          }
+        },
+        "season_totals_only": {
+          "player_matches": 4643,
+          "goal_rate_actual": 0.0476,
+          "goal": {
+            "brier": 0.04325,
+            "log_loss": 0.1728,
+            "auc": 0.795
+          },
+          "assist": {
+            "brier": 0.03361,
+            "log_loss": 0.1465,
+            "auc": 0.767
+          },
+          "goal_or_assist": {
+            "brier": 0.06639,
+            "log_loss": 0.2487,
+            "auc": 0.785
+          },
+          "top3_scorer_hit_rate": 0.565,
+          "top3_random_hit_rate": 0.197,
+          "rating": {
+            "n": 2364,
+            "mae": 0.616
+          }
+        },
+        "without_xg": {
+          "player_matches": 4643,
+          "goal_rate_actual": 0.0476,
+          "goal": {
+            "brier": 0.04291,
+            "log_loss": 0.171,
+            "auc": 0.798
+          },
+          "assist": {
+            "brier": 0.03332,
+            "log_loss": 0.1447,
+            "auc": 0.77
+          },
+          "goal_or_assist": {
+            "brier": 0.06588,
+            "log_loss": 0.2465,
+            "auc": 0.787
+          },
+          "top3_scorer_hit_rate": 0.565,
+          "top3_random_hit_rate": 0.197,
+          "rating": {
+            "n": 2364,
+            "mae": 0.616
           }
         },
         "without_recent": {
-          "player_matches": 2735,
-          "goal_rate_actual": 0.0435,
+          "player_matches": 4643,
+          "goal_rate_actual": 0.0476,
           "goal": {
-            "brier": 0.03817,
-            "log_loss": 0.15,
-            "auc": 0.826
+            "brier": 0.04112,
+            "log_loss": 0.1626,
+            "auc": 0.818
           },
           "assist": {
-            "brier": 0.02887,
-            "log_loss": 0.1196,
-            "auc": 0.797
+            "brier": 0.03242,
+            "log_loss": 0.1377,
+            "auc": 0.783
           },
           "goal_or_assist": {
-            "brier": 0.05773,
-            "log_loss": 0.2104,
-            "auc": 0.811
+            "brier": 0.06358,
+            "log_loss": 0.2369,
+            "auc": 0.8
           },
-          "top3_scorer_hit_rate": 0.657,
-          "top3_random_hit_rate": 0.184,
+          "top3_scorer_hit_rate": 0.649,
+          "top3_random_hit_rate": 0.197,
           "rating": {
-            "n": 1353,
-            "mae": 0.613
+            "n": 2364,
+            "mae": 0.616
           }
         },
         "without_opponent_context": {
-          "player_matches": 2735,
-          "goal_rate_actual": 0.0435,
+          "player_matches": 4643,
+          "goal_rate_actual": 0.0476,
           "goal": {
-            "brier": 0.0383,
-            "log_loss": 0.1508,
-            "auc": 0.823
+            "brier": 0.04129,
+            "log_loss": 0.1635,
+            "auc": 0.815
           },
           "assist": {
-            "brier": 0.02887,
-            "log_loss": 0.1201,
-            "auc": 0.794
+            "brier": 0.03236,
+            "log_loss": 0.1376,
+            "auc": 0.783
           },
           "goal_or_assist": {
-            "brier": 0.05789,
-            "log_loss": 0.2112,
-            "auc": 0.808
+            "brier": 0.06378,
+            "log_loss": 0.2378,
+            "auc": 0.799
           },
-          "top3_scorer_hit_rate": 0.657,
-          "top3_random_hit_rate": 0.184,
+          "top3_scorer_hit_rate": 0.664,
+          "top3_random_hit_rate": 0.197,
           "rating": {
-            "n": 1353,
-            "mae": 0.621
+            "n": 2364,
+            "mae": 0.626
           }
         }
       },
       "baselines": {
         "constant_rate": {
-          "brier": 0.042,
-          "log_loss": 0.1845,
-          "auc": 0.473
+          "brier": 0.0454,
+          "log_loss": 0.1941,
+          "auc": 0.483
         },
         "season_goals_per_match": {
-          "brier": 0.04444,
-          "log_loss": 0.1857,
-          "auc": 0.572
+          "brier": 0.05545,
+          "log_loss": 0.235,
+          "auc": 0.431
         },
         "position_average": {
-          "brier": 0.03859,
-          "log_loss": 0.1524,
-          "auc": 0.817
+          "brier": 0.04207,
+          "log_loss": 0.1672,
+          "auc": 0.803
         },
         "last_rating": {
           "mae": 0.823,
-          "n": 1353
+          "n": 2364
         },
         "season_mean_rating": {
-          "mae": 0.652,
-          "n": 1353
+          "mae": 0.697,
+          "n": 2364
         },
         "position_mean_rating": {
-          "mae": 0.637,
-          "n": 1353
+          "mae": 0.638,
+          "n": 2364
         }
       },
-      "scorers": 119
+      "scorers": 221
+    },
+    "holdout_window": {
+      "matches": 76,
+      "variants": {
+        "model": {
+          "player_matches": 4253,
+          "goal_rate_actual": 0.0437,
+          "goal": {
+            "brier": 0.03847,
+            "log_loss": 0.1501,
+            "auc": 0.819
+          },
+          "assist": {
+            "brier": 0.03014,
+            "log_loss": 0.1231,
+            "auc": 0.817
+          },
+          "goal_or_assist": {
+            "brier": 0.05965,
+            "log_loss": 0.2134,
+            "auc": 0.818
+          },
+          "top3_scorer_hit_rate": 0.58,
+          "top3_random_hit_rate": 0.171,
+          "rating": {
+            "n": 1233,
+            "mae": 0.59
+          }
+        },
+        "season_totals_only": {
+          "player_matches": 4253,
+          "goal_rate_actual": 0.0437,
+          "goal": {
+            "brier": 0.03917,
+            "log_loss": 0.1577,
+            "auc": 0.812
+          },
+          "assist": {
+            "brier": 0.03092,
+            "log_loss": 0.1328,
+            "auc": 0.795
+          },
+          "goal_or_assist": {
+            "brier": 0.06045,
+            "log_loss": 0.2209,
+            "auc": 0.814
+          },
+          "top3_scorer_hit_rate": 0.598,
+          "top3_random_hit_rate": 0.171,
+          "rating": {
+            "n": 1233,
+            "mae": 0.59
+          }
+        },
+        "without_xg": {
+          "player_matches": 4253,
+          "goal_rate_actual": 0.0437,
+          "goal": {
+            "brier": 0.03895,
+            "log_loss": 0.155,
+            "auc": 0.814
+          },
+          "assist": {
+            "brier": 0.03076,
+            "log_loss": 0.1299,
+            "auc": 0.799
+          },
+          "goal_or_assist": {
+            "brier": 0.06016,
+            "log_loss": 0.2181,
+            "auc": 0.816
+          },
+          "top3_scorer_hit_rate": 0.607,
+          "top3_random_hit_rate": 0.171,
+          "rating": {
+            "n": 1233,
+            "mae": 0.59
+          }
+        },
+        "without_recent": {
+          "player_matches": 4253,
+          "goal_rate_actual": 0.0437,
+          "goal": {
+            "brier": 0.03853,
+            "log_loss": 0.1505,
+            "auc": 0.818
+          },
+          "assist": {
+            "brier": 0.03014,
+            "log_loss": 0.1231,
+            "auc": 0.818
+          },
+          "goal_or_assist": {
+            "brier": 0.05972,
+            "log_loss": 0.2137,
+            "auc": 0.818
+          },
+          "top3_scorer_hit_rate": 0.607,
+          "top3_random_hit_rate": 0.171,
+          "rating": {
+            "n": 1233,
+            "mae": 0.59
+          }
+        },
+        "without_opponent_context": {
+          "player_matches": 4253,
+          "goal_rate_actual": 0.0437,
+          "goal": {
+            "brier": 0.03859,
+            "log_loss": 0.1501,
+            "auc": 0.819
+          },
+          "assist": {
+            "brier": 0.03025,
+            "log_loss": 0.1237,
+            "auc": 0.814
+          },
+          "goal_or_assist": {
+            "brier": 0.05979,
+            "log_loss": 0.2137,
+            "auc": 0.818
+          },
+          "top3_scorer_hit_rate": 0.58,
+          "top3_random_hit_rate": 0.171,
+          "rating": {
+            "n": 1233,
+            "mae": 0.609
+          }
+        }
+      },
+      "baselines": {
+        "constant_rate": {
+          "brier": 0.04193,
+          "log_loss": 0.1829,
+          "auc": 0.46
+        },
+        "season_goals_per_match": {
+          "brier": 0.04149,
+          "log_loss": 0.173,
+          "auc": 0.635
+        },
+        "position_average": {
+          "brier": 0.03903,
+          "log_loss": 0.152,
+          "auc": 0.812
+        },
+        "last_rating": {
+          "mae": 0.806,
+          "n": 1233
+        },
+        "season_mean_rating": {
+          "mae": 0.622,
+          "n": 1233
+        },
+        "position_mean_rating": {
+          "mae": 0.625,
+          "n": 1233
+        }
+      },
+      "scorers": 186
     }
   },
   "notes": [

@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2027-01-01T02:59:48+00:00",
+    "generated_at": "2027-01-01T14:54:19+00:00",
     "as_of": "2027-01-01",
     "season": "2026-27",
     "model": {
@@ -58,17 +58,17 @@
       }
     },
     "validation": {
-      "generated_at": "2026-12-02T02:14:10+00:00",
+      "generated_at": "2027-01-01T14:53:46+00:00",
       "test_seasons": [
         "2016-17",
         "2026-27"
       ],
-      "matches": 3920,
-      "accuracy": 0.5395,
-      "baseline_accuracy": 0.4454,
-      "rps": 0.1992,
-      "baseline_rps": 0.2328,
-      "log_loss": 0.9691
+      "matches": 3980,
+      "accuracy": 0.5392,
+      "baseline_accuracy": 0.4445,
+      "rps": 0.1989,
+      "baseline_rps": 0.2326,
+      "log_loss": 0.9693
     },
     "not_available": [
       "Bookmaker odds (no free open source): the forecasts cannot be compared with the market.",
